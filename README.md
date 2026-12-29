@@ -16,7 +16,7 @@
 - **Propuestas comunitarias sin backend**: el formulario de *Sugerir nota* abre un borrador prellenado en GitHub Issues de este repositorio.
 - **Base lista para automatización RSS**: incluye `data/sources.json`, `scripts/fetch_feeds.py` (sin dependencias externas) y el flujo de GitHub Actions `.github/workflows/update-news.yml`.
 
-> **Nota sobre el contenido actual:** Las 6 historias iniciales en `data/stories.json` son una **edición de muestra** creada para validar el diseño editorial, las traducciones y el estudio de tarjetas compartibles.
+> **Regla editorial estricta:** La portada principal (`index.html`) lee directamente **`data/verified_inbox.json`** y muestra **únicamente noticias reales confirmadas por al menos 2 medios independientes** (sin textos inventados ni notas de un solo medio).
 
 ---
 

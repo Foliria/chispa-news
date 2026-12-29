@@ -3,18 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chispa — Farándula, curiosidades, ternura y mascotas</title>
+  <title>Chispa — Noticias verificadas por ≥2 medios independientes</title>
   <meta
     name="description"
-    content="Medio agregador multilingüe con las noticias más simpáticas de farándula, curiosidades del mundo, notas tiernas y mascotas, listas para compartir en español, inglés, portugués y francés."
+    content="Agregador multilingüe (ES, EN, PT, FR) de farándula, curiosidades, buenas noticias y animales. Solo publica hechos confirmados por al menos 2 medios independientes, sin inventar información."
   />
-  <meta property="og:title" content="Chispa — Historias bonitas y curiosas para compartir en tu idioma" />
+  <meta property="og:title" content="Chispa — Agregador multilingüe verificado (≥2 medios)" />
   <meta
     property="og:description"
-    content="Farándula, curiosidades del mundo, notas tiernas y mascotas con tarjetas listas para compartir en WhatsApp, X, Telegram e Instagram."
+    content="Farándula, cultura, curiosidades y ciencia confirmadas por al menos dos medios independientes, con enlaces originales y tarjetas listas para compartir."
   />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://foliria.github.io/chispa-news/assets/images/shiba-cafe.jpg" />
   <meta name="theme-color" content="#faf7f2" />
 
   <link
@@ -50,6 +49,15 @@
           <button type="button" class="lang-btn" data-lang="fr" id="lang-fr">FR</button>
         </div>
 
+        <button type="button" class="btn-ghost-sm" id="open-sources-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 11a9 9 0 0 1 9 9"></path>
+            <path d="M4 4a16 16 0 0 1 16 16"></path>
+            <circle cx="5" cy="19" r="1"></circle>
+          </svg>
+          <span class="hide-mobile" data-i18n="sourcesBtn">Fuentes (38)</span>
+        </button>
+
         <button type="button" class="btn-ghost-sm" id="open-submit-btn">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="12" y1="5" x2="12" y2="19"></line>
@@ -63,15 +71,26 @@
 
   <main class="container feed-section">
     <section class="masthead">
-      <p class="masthead-eyebrow" id="masthead-eyebrow" data-i18n="eyebrow">
-        Edición Global · ES · EN · PT · FR
+      <p class="masthead-eyebrow" data-i18n="eyebrow">
+        Prensa real verificada · ES · EN · PT · FR
       </p>
       <h1 class="masthead-title" data-i18n="heroTitle">
-        Buenas noticias, curiosidades y mascotas listas para dar la vuelta al mundo.
+        Noticias reales confirmadas por al menos dos medios independientes.
       </h1>
       <p class="masthead-subtitle" data-i18n="heroSubtitle">
-        Curaduría breve y amable de farándula, momentos tiernos y hallazgos curiosos, con traducción instantánea y tarjetas diseñadas para compartir.
+        Farándula, cultura, curiosidades y ciencia tomadas literalmente de feeds RSS verificados. Prohibido inventar: las notas de un solo medio permanecen en cuarentena.
       </p>
+
+      <div class="trust-strip" id="trust-strip" aria-live="polite">
+        <span class="trust-item"><strong id="stat-feeds">38</strong> <span data-i18n="statFeedsLabel">feeds RSS activos</span></span>
+        <span class="trust-sep" aria-hidden="true">·</span>
+        <span class="trust-item"><strong id="stat-scanned">0</strong> <span data-i18n="statScannedLabel">titulares escaneados</span></span>
+        <span class="trust-sep" aria-hidden="true">·</span>
+        <span class="trust-item is-verified"><strong id="stat-verified">0</strong> <span data-i18n="statVerifiedLabel">confirmadas (≥2 medios)</span></span>
+        <span class="trust-sep" aria-hidden="true">·</span>
+        <span class="trust-item"><strong id="stat-quarantined">0</strong> <span data-i18n="statQuarantinedLabel">en cuarentena (1 medio)</span></span>
+      </div>
+      <p class="updated-meta" id="updated-meta"></p>
     </section>
 
     <nav class="controls-bar" aria-label="Categorías y filtros">
@@ -82,15 +101,19 @@
         </button>
         <button type="button" class="tab-btn" data-cat="entertainment" role="tab" aria-selected="false" id="tab-entertainment">
           <span data-i18n="catEntertainment">Farándula</span>
+          <span class="tab-count" id="count-entertainment">0</span>
         </button>
         <button type="button" class="tab-btn" data-cat="curiosities" role="tab" aria-selected="false" id="tab-curiosities">
           <span data-i18n="catCuriosities">Curiosidades</span>
+          <span class="tab-count" id="count-curiosities">0</span>
         </button>
         <button type="button" class="tab-btn" data-cat="heartwarming" role="tab" aria-selected="false" id="tab-heartwarming">
           <span data-i18n="catHeartwarming">Notas tiernas</span>
+          <span class="tab-count" id="count-heartwarming">0</span>
         </button>
         <button type="button" class="tab-btn" data-cat="pets" role="tab" aria-selected="false" id="tab-pets">
           <span data-i18n="catPets">Mascotas</span>
+          <span class="tab-count" id="count-pets">0</span>
         </button>
         <button type="button" class="tab-btn" data-cat="saved" role="tab" aria-selected="false" id="tab-saved">
           <span data-i18n="catSaved">Guardados</span>
@@ -99,6 +122,8 @@
       </div>
 
       <div class="filter-right">
+        <button type="button" class="lang-filter-chip" id="lang-only-btn" aria-pressed="false"></button>
+
         <label class="search-box" for="search-input">
           <span class="sr-only" data-i18n="searchPlaceholder">Buscar historias...</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -116,44 +141,49 @@
         </label>
 
         <select id="sort-select" class="sort-select" aria-label="Ordenar historias">
-          <option value="trending" data-i18n="sortTrending">Tendencias</option>
+          <option value="sources" data-i18n="sortSources">Más confirmadas</option>
           <option value="recent" data-i18n="sortRecent">Más recientes</option>
-          <option value="tender" data-i18n="sortTender">Más tiernas</option>
         </select>
       </div>
     </nav>
 
     <div id="feed-container" class="feed-fade" aria-live="polite">
-      <!-- Stories rendered dynamically by app.js -->
+      <!-- Verified stories rendered dynamically by app.js -->
     </div>
 
     <section class="callout-banner" aria-labelledby="callout-heading">
       <div class="callout-copy">
-        <h2 id="callout-heading" data-i18n="calloutTitle">¿Encontraste una historia curiosa o tierna?</h2>
+        <h2 id="callout-heading" data-i18n="calloutTitle">Transparencia total en cada titular</h2>
         <p data-i18n="calloutBody">
-          Chispa está abierto a la comunidad: sugiere un enlace en cualquier idioma y lo sumamos con atribución clara a la fuente original.
+          No inventamos textos ni publicamos rumores de un solo portal. Consulta las 38 fuentes RSS activas o propón un nuevo medio confiable para sumarlo al verificador.
         </p>
       </div>
-      <button type="button" class="btn-primary" id="callout-submit-btn" data-i18n="calloutCta">
-        Proponer una historia
-      </button>
+      <div class="callout-actions">
+        <button type="button" class="btn-secondary" id="callout-sources-btn" data-i18n="calloutSourcesCta">
+          Ver las 38 fuentes
+        </button>
+        <button type="button" class="btn-primary" id="callout-submit-btn" data-i18n="calloutCta">
+          Proponer un medio o nota
+        </button>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-note" data-i18n="footerNote">
-        Chispa es un prototipo de agregación editorial ética: resúmenes propios, traducción multilingüe y enlace visible a cada fuente. Los datos actuales son una edición de muestra.
+        Chispa muestra únicamente titulares y fragmentos literales confirmados por al menos 2 medios independientes (distinto grupo editorial), con enlace directo a cada fuente original.
       </p>
       <div class="footer-links">
         <a href="https://github.com/Foliria/chispa-news" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="data/stories.json" target="_blank" rel="noopener noreferrer" data-i18n="footerJson">Feed JSON</a>
+        <a href="data/verified_inbox.json" target="_blank" rel="noopener noreferrer" data-i18n="footerJson">Feed verificado JSON</a>
+        <a href="data/sources.json" target="_blank" rel="noopener noreferrer" data-i18n="footerSources">Fuentes JSON</a>
         <span>© <span id="footer-year">2026</span> Foliria</span>
       </div>
     </div>
   </footer>
 
-  <!-- Reader Modal -->
+  <!-- Verified Story Reader Modal -->
   <div class="modal-backdrop" id="story-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" aria-hidden="true">
     <div class="modal-dialog">
       <button type="button" class="modal-close" data-close-modal="story-modal" id="close-reader-btn" aria-label="Cerrar">
@@ -162,32 +192,27 @@
           <line x1="6" y1="6" x2="18" y2="18"></line>
         </svg>
       </button>
-      <div class="reader-cover">
-        <img id="reader-image" src="" alt="" />
+      <div class="reader-cover" id="reader-cover">
+        <img id="reader-image" src="" alt="" referrerpolicy="no-referrer" />
       </div>
       <div class="reader-content">
         <div class="story-meta-top">
           <span class="cat-badge" id="reader-cat"></span>
-          <span class="country-meta" id="reader-country"></span>
+          <span class="verified-badge" id="reader-verified-badge"></span>
         </div>
         <h2 class="reader-title" id="reader-title"></h2>
         <div class="reader-meta" id="reader-meta"></div>
-        <div class="reader-prose" id="reader-prose"></div>
-        <div class="share-hook-box">
-          <span class="share-hook-label" data-i18n="hookLabel">Para compartir en una frase</span>
-          <span id="reader-hook"></span>
-        </div>
-        <div class="tags-row" id="reader-tags"></div>
-        <div class="reactions-bar" id="reader-reactions"></div>
+
+        <p class="reader-section-label" data-i18n="readerSourcesHeading">
+          Fuentes independientes que confirman este hecho
+        </p>
+        <div class="confirming-sources-list" id="reader-sources-list"></div>
+
         <div class="reader-actions">
           <button type="button" class="btn-primary" id="reader-share-btn" data-i18n="createCardBtn">
             Crear tarjeta para compartir
           </button>
           <button type="button" class="btn-secondary" id="reader-save-btn"></button>
-          <a href="#" id="reader-source-link" class="btn-secondary" target="_blank" rel="noopener noreferrer">
-            <span data-i18n="readSourceBtn">Ver fuente original</span>
-            <span aria-hidden="true">↗</span>
-          </a>
         </div>
       </div>
     </div>
@@ -204,9 +229,9 @@
       </button>
       <div class="studio-body">
         <div class="studio-header">
-          <h2 id="studio-title" data-i18n="studioTitle">Estudio de tarjetas compartibles</h2>
+          <h2 id="studio-title" data-i18n="studioTitle">Estudio de tarjetas verificadas</h2>
           <p data-i18n="studioSubtitle">
-            Descarga la imagen lista en el idioma seleccionado o envíala directo con el enlace a la nota.
+            La tarjeta cita literalmente el titular y todos los medios independientes que confirman la noticia.
           </p>
         </div>
 
@@ -250,7 +275,35 @@
     </div>
   </div>
 
-  <!-- Suggest Story Modal -->
+  <!-- Verified Sources Modal -->
+  <div class="modal-backdrop" id="sources-modal" role="dialog" aria-modal="true" aria-labelledby="sources-title" aria-hidden="true">
+    <div class="modal-dialog is-wide">
+      <button type="button" class="modal-close" data-close-modal="sources-modal" id="close-sources-btn" aria-label="Cerrar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="studio-body">
+        <div class="studio-header">
+          <h2 id="sources-title" data-i18n="sourcesModalTitle">Fuentes RSS verificadas en vivo</h2>
+          <p data-i18n="sourcesModalSubtitle">
+            Cada medio tiene un grupo editorial independiente (outletGroup) para impedir que dos secciones del mismo diario cuenten como doble confirmación.
+          </p>
+        </div>
+        <div class="sources-filter-row" id="sources-lang-filters">
+          <button type="button" class="tab-btn is-active" data-src-lang="all" data-i18n="catAll">Todo</button>
+          <button type="button" class="tab-btn" data-src-lang="es">ES</button>
+          <button type="button" class="tab-btn" data-src-lang="en">EN</button>
+          <button type="button" class="tab-btn" data-src-lang="pt">PT</button>
+          <button type="button" class="tab-btn" data-src-lang="fr">FR</button>
+        </div>
+        <div class="sources-grid" id="sources-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Suggest Story / Source Modal -->
   <div class="modal-backdrop" id="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-title" aria-hidden="true">
     <div class="modal-dialog is-narrow">
       <button type="button" class="modal-close" data-close-modal="submit-modal" id="close-submit-btn" aria-label="Cerrar">
@@ -260,32 +313,32 @@
         </svg>
       </button>
       <div class="submit-body">
-        <h2 id="submit-title" data-i18n="submitModalTitle">Sugerir una historia</h2>
+        <h2 id="submit-title" data-i18n="submitModalTitle">Proponer una fuente o historia verificada</h2>
         <p data-i18n="submitModalSubtitle">
-          Al enviar, abrimos un borrador en GitHub Issues de este repositorio para revisarla, resumirla y traducirla.
+          Para respetar la regla editorial, incluye enlaces de al menos dos medios independientes que confirmen el hecho (o la URL RSS oficial del medio).
         </p>
 
         <form id="submit-story-form">
           <div class="form-field">
-            <label for="sub-title" data-i18n="formTitleLabel">Titular o idea</label>
-            <input type="text" id="sub-title" required data-i18n-placeholder="formTitlePh" placeholder="Ej. Un pato que acompaña al cartero cada mañana" />
+            <label for="sub-title" data-i18n="formTitleLabel">Titular o nombre del medio</label>
+            <input type="text" id="sub-title" required data-i18n-placeholder="formTitlePh" placeholder="Ej. Dos medios confirman..." />
           </div>
           <div class="form-field">
-            <label for="sub-url" data-i18n="formUrlLabel">Enlace de la fuente original</label>
+            <label for="sub-url" data-i18n="formUrlLabel">Fuente 1 (URL original o RSS)</label>
             <input type="url" id="sub-url" required placeholder="https://..." />
+          </div>
+          <div class="form-field">
+            <label for="sub-url-2" data-i18n="formUrl2Label">Fuente 2 independiente (opcional si es un RSS)</label>
+            <input type="url" id="sub-url-2" placeholder="https://..." />
           </div>
           <div class="form-field">
             <label for="sub-cat" data-i18n="formCatLabel">Categoría</label>
             <select id="sub-cat">
-              <option value="pets" data-i18n="catPets">Mascotas</option>
-              <option value="heartwarming" data-i18n="catHeartwarming">Notas tiernas</option>
-              <option value="curiosities" data-i18n="catCuriosities">Curiosidades</option>
               <option value="entertainment" data-i18n="catEntertainment">Farándula</option>
+              <option value="curiosities" data-i18n="catCuriosities">Curiosidades</option>
+              <option value="heartwarming" data-i18n="catHeartwarming">Notas tiernas</option>
+              <option value="pets" data-i18n="catPets">Mascotas</option>
             </select>
-          </div>
-          <div class="form-field">
-            <label for="sub-notes" data-i18n="formNotesLabel">¿Por qué vale la pena compartirla?</label>
-            <textarea id="sub-notes" data-i18n-placeholder="formNotesPh" placeholder="Cuéntanos en una frase qué la hace tierna, divertida o curiosa..."></textarea>
           </div>
           <button type="submit" class="btn-primary full-width" data-i18n="formSubmitBtn">
             Abrir propuesta en GitHub

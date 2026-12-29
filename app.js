@@ -1,6 +1,6 @@
 /* ============================================================================
-   CHISPA NEWS — Client-side multilingual aggregator & shareable card studio
-   Zero dependencies · localStorage persistence · Deep-link support (?lang=&story=)
+   CHISPA NEWS — Verified Multi-Source RSS Aggregator & Shareable Card Studio
+   Editorial rule: NO invention · ONLY stories confirmed by >=2 distinct outlets
    ============================================================================ */
 
 (() => {
@@ -9,278 +9,333 @@
   const REPO_URL = "https://github.com/Foliria/chispa-news";
   const STORAGE_KEYS = {
     lang: "chispa_lang",
-    saved: "chispa_saved_ids",
-    reactions: "chispa_user_reactions",
+    saved: "chispa_verified_saved_ids",
   };
 
   const I18N = {
     es: {
-      pageTitle: "Chispa — Farándula, curiosidades, ternura y mascotas",
+      pageTitle: "Chispa — Noticias verificadas por ≥2 medios independientes",
       metaDesc:
-        "Medio agregador multilingüe con las noticias más simpáticas de farándula, curiosidades del mundo, notas tiernas y mascotas, listas para compartir.",
-      eyebrow: "Edición Global · ES · EN · PT · FR",
+        "Agregador multilingüe (ES, EN, PT, FR) de farándula, curiosidades, buenas noticias y animales. Solo publica hechos confirmados por al menos 2 medios independientes.",
+      eyebrow: "Prensa real verificada · ES · EN · PT · FR",
       heroTitle:
-        "Buenas noticias, curiosidades y mascotas listas para dar la vuelta al mundo.",
+        "Noticias reales confirmadas por al menos dos medios independientes.",
       heroSubtitle:
-        "Curaduría breve y amable de farándula, momentos tiernos y hallazgos curiosos, con traducción instantánea y tarjetas diseñadas para compartir.",
+        "Farándula, cultura, curiosidades y ciencia tomadas literalmente de feeds RSS verificados. Prohibido inventar: las notas de un solo medio permanecen en cuarentena.",
+      sourcesBtn: "Fuentes ({n})",
       suggestBtn: "Sugerir nota",
+      statFeedsLabel: "feeds RSS activos",
+      statScannedLabel: "titulares escaneados",
+      statVerifiedLabel: "confirmadas (≥2 medios)",
+      statQuarantinedLabel: "en cuarentena (1 medio)",
+      updatedPrefix: "Última verificación:",
       catAll: "Todo",
       catEntertainment: "Farándula",
       catCuriosities: "Curiosidades",
       catHeartwarming: "Notas tiernas",
       catPets: "Mascotas",
       catSaved: "Guardados",
-      searchPlaceholder: "Buscar historias...",
-      sortTrending: "Tendencias",
+      onlyLangBtn: "Solo con fuente en ES",
+      searchPlaceholder: "Buscar noticias o medios...",
+      sortSources: "Más confirmadas",
       sortRecent: "Más recientes",
-      sortTender: "Más tiernas",
-      minRead: "min de lectura",
+      outletsBadge: "✓ {n} medios independientes",
+      originalTag: "{lang} · Original",
       shareBtn: "Compartir",
       saveAria: "Guardar historia",
       savedBtn: "Guardado",
       saveBtn: "Guardar",
-      sourceLabel: "Fuente",
-      hookLabel: "Para compartir en una frase",
+      readMoreBtn: "Ver fuentes ({n})",
+      readerSourcesHeading: "Fuentes independientes que confirman este hecho",
+      openOutletBtn: "Leer en {outlet}",
       createCardBtn: "Crear tarjeta para compartir",
-      readSourceBtn: "Ver fuente original",
-      studioTitle: "Estudio de tarjetas compartibles",
+      studioTitle: "Estudio de tarjetas verificadas",
       studioSubtitle:
-        "Descarga la imagen lista en el idioma seleccionado o envíala directo con el enlace a la nota.",
+        "La tarjeta cita literalmente el titular y todos los medios independientes que confirman la noticia.",
       studioFormatLabel: "Formato visual",
       formatSquare: "Feed 1:1",
       formatStory: "Historia 9:16",
       studioCopyLabel: "Texto sugerido",
       copyLinkBtn: "Copiar texto",
       downloadPngBtn: "Descargar tarjeta PNG",
-      calloutTitle: "¿Encontraste una historia curiosa o tierna?",
+      sourcesModalTitle: "Fuentes RSS verificadas en vivo",
+      sourcesModalSubtitle:
+        "Cada medio tiene un grupo editorial independiente (outletGroup) para impedir que dos secciones del mismo diario cuenten como doble confirmación.",
+      calloutTitle: "Transparencia total en cada titular",
       calloutBody:
-        "Chispa está abierto a la comunidad: sugiere un enlace en cualquier idioma y lo sumamos con atribución clara a la fuente original.",
-      calloutCta: "Proponer una historia",
+        "No inventamos textos ni publicamos rumores de un solo portal. Consulta las fuentes RSS activas o propón un nuevo medio confiable para sumarlo al verificador.",
+      calloutSourcesCta: "Ver fuentes RSS",
+      calloutCta: "Proponer medio o nota",
       footerNote:
-        "Chispa es un prototipo de agregación editorial ética: resúmenes propios, traducción multilingüe y enlace visible a cada fuente. Los datos actuales son una edición de muestra.",
-      footerJson: "Feed JSON",
-      emptyTitle: "No encontramos historias con ese filtro",
-      emptyBody: "Prueba otra palabra clave o regresa a todas las categorías.",
-      emptySavedTitle: "Aún no tienes historias guardadas",
-      emptySavedBody: "Toca el marcador en cualquier tarjeta para tenerla a mano.",
-      resetBtn: "Ver todas",
-      submitModalTitle: "Sugerir una historia",
+        "Chispa muestra únicamente titulares y fragmentos literales confirmados por al menos 2 medios independientes (distinto grupo editorial), con enlace directo a cada fuente original.",
+      footerJson: "Feed verificado JSON",
+      footerSources: "Fuentes JSON",
+      emptyTitle: "Sin noticias confirmadas en este filtro",
+      emptyBody:
+        "Ninguna historia de esta categoría o idioma alcanzó 2 medios independientes en el corte actual. Preferimos no mostrar nada antes que publicar notas sin verificar o inventadas.",
+      emptySavedTitle: "Aún no tienes noticias guardadas",
+      emptySavedBody: "Toca el marcador en cualquier tarjeta verificada para guardarla aquí.",
+      resetBtn: "Ver todas las verificadas",
+      submitModalTitle: "Proponer una fuente o historia verificada",
       submitModalSubtitle:
-        "Al enviar, abrimos un borrador en GitHub Issues de este repositorio para revisarla, resumirla y traducirla.",
-      formTitleLabel: "Titular o idea",
-      formTitlePh: "Ej. Un pato que acompaña al cartero cada mañana",
-      formUrlLabel: "Enlace de la fuente original",
+        "Incluye enlaces de al menos dos medios independientes que confirmen el hecho (o la URL RSS oficial de un medio confiable).",
+      formTitleLabel: "Titular o nombre del medio",
+      formTitlePh: "Ej. Dos medios confirman...",
+      formUrlLabel: "Fuente 1 (URL original o RSS)",
+      formUrl2Label: "Fuente 2 independiente (opcional si es un RSS)",
       formCatLabel: "Categoría",
-      formNotesLabel: "¿Por qué vale la pena compartirla?",
-      formNotesPh: "Cuéntanos en una frase qué la hace tierna, divertida o curiosa...",
       formSubmitBtn: "Abrir propuesta en GitHub",
-      toastCopied: "¡Texto y enlace copiados!",
+      toastCopied: "¡Texto verificado copiado!",
       toastDownloaded: "Tarjeta PNG descargada ✨",
-      toastSaved: "Historia guardada",
+      toastSaved: "Noticia guardada",
       toastUnsaved: "Eliminada de guardados",
-      toastLang: "Idioma cambiado a Español",
-      toastLoadError: "No se pudo cargar data/stories.json",
+      toastLang: "Interfaz cambiada a Español",
+      toastLoadError: "No se pudo cargar data/verified_inbox.json",
+      cardConfirmedLabel: "CONFIRMADO POR {n} MEDIOS",
+      cardSourcesLabel: "Fuentes:",
     },
     en: {
-      pageTitle: "Chispa — Pop culture, curiosities, heartwarming stories & pets",
+      pageTitle: "Chispa — News verified by ≥2 independent outlets",
       metaDesc:
-        "Multilingual news aggregator featuring feel-good celebrity moments, world curiosities, heartwarming notes, and pets ready to share.",
-      eyebrow: "Global Edition · ES · EN · PT · FR",
+        "Multilingual aggregator (ES, EN, PT, FR) for entertainment, curiosities, heartwarming news, and animals. Only publishes facts confirmed by at least 2 independent outlets.",
+      eyebrow: "Verified real press · ES · EN · PT · FR",
       heroTitle:
-        "Feel-good stories, curiosities, and pets built to travel across languages.",
+        "Real stories confirmed by at least two independent news outlets.",
       heroSubtitle:
-        "Bite-sized curation of pop culture, sweet neighborhood moments, and curious finds—with instant translation and ready-to-share cards.",
-      suggestBtn: "Suggest story",
+        "Entertainment, culture, curiosities, and science pulled verbatim from live-verified RSS feeds. Zero invention: single-source reports stay quarantined.",
+      sourcesBtn: "Sources ({n})",
+      suggestBtn: "Suggest",
+      statFeedsLabel: "active RSS feeds",
+      statScannedLabel: "headlines scanned",
+      statVerifiedLabel: "verified (≥2 outlets)",
+      statQuarantinedLabel: "quarantined (1 outlet)",
+      updatedPrefix: "Last checked:",
       catAll: "All",
       catEntertainment: "Pop & Celeb",
       catCuriosities: "Curiosities",
       catHeartwarming: "Heartwarming",
       catPets: "Pets",
       catSaved: "Saved",
-      searchPlaceholder: "Search stories...",
-      sortTrending: "Trending",
+      onlyLangBtn: "Only with EN source",
+      searchPlaceholder: "Search stories or outlets...",
+      sortSources: "Most confirmed",
       sortRecent: "Latest",
-      sortTender: "Sweetest",
-      minRead: "min read",
+      outletsBadge: "✓ {n} independent outlets",
+      originalTag: "{lang} · Verbatim",
       shareBtn: "Share",
       saveAria: "Bookmark story",
       savedBtn: "Saved",
       saveBtn: "Save",
-      sourceLabel: "Source",
-      hookLabel: "One-line share caption",
-      createCardBtn: "Create shareable card",
-      readSourceBtn: "Read original source",
-      studioTitle: "Shareable card studio",
+      readMoreBtn: "View sources ({n})",
+      readerSourcesHeading: "Independent outlets confirming this story",
+      openOutletBtn: "Read on {outlet}",
+      createCardBtn: "Create verified card",
+      studioTitle: "Verified share card studio",
       studioSubtitle:
-        "Download a ready-to-post PNG in the active language or send it directly with a link back to the story.",
+        "Cards quote the verbatim headline and cite every independent outlet confirming the story.",
       studioFormatLabel: "Visual format",
       formatSquare: "Feed 1:1",
       formatStory: "Story 9:16",
       studioCopyLabel: "Suggested caption",
       copyLinkBtn: "Copy caption",
       downloadPngBtn: "Download PNG card",
-      calloutTitle: "Spotted a curious or heartwarming story?",
+      sourcesModalTitle: "Live-verified RSS sources",
+      sourcesModalSubtitle:
+        "Each outlet belongs to an independent outletGroup so two sections of the same paper never count as double confirmation.",
+      calloutTitle: "Full transparency on every headline",
       calloutBody:
-        "Chispa welcomes community tips: suggest a link in any language and we’ll add it with clear attribution to the original source.",
-      calloutCta: "Suggest a story",
+        "No invented copy and no single-outlet rumors. Inspect all active RSS sources or propose a trusted outlet to add to the verifier.",
+      calloutSourcesCta: "View RSS sources",
+      calloutCta: "Suggest outlet or story",
       footerNote:
-        "Chispa is an ethical editorial aggregation starter: original summaries, multilingual translation, and clear source links. Current stories are a sample edition.",
-      footerJson: "JSON Feed",
-      emptyTitle: "No stories match that filter",
-      emptyBody: "Try another keyword or return to all categories.",
+        "Chispa displays only verbatim headlines and snippets confirmed by at least 2 independent outlets, with direct links to every original source.",
+      footerJson: "Verified JSON Feed",
+      footerSources: "Sources JSON",
+      emptyTitle: "No verified stories match this filter",
+      emptyBody:
+        "No story in this category or language reached 2 independent outlets in the latest run. We stay empty rather than publishing unverified or invented copy.",
       emptySavedTitle: "No saved stories yet",
-      emptySavedBody: "Tap the bookmark icon on any card to save it for later.",
-      resetBtn: "Show all",
-      submitModalTitle: "Suggest a story",
+      emptySavedBody: "Tap the bookmark icon on any verified card to keep it here.",
+      resetBtn: "Show all verified",
+      submitModalTitle: "Suggest a verified source or story",
       submitModalSubtitle:
-        "Submitting opens a pre-filled GitHub Issue draft in this repository so it can be reviewed and translated.",
-      formTitleLabel: "Headline or idea",
-      formTitlePh: "E.g. A duck who walks with the morning mail carrier",
-      formUrlLabel: "Original source link",
+        "Include links from at least two independent outlets confirming the story (or an official RSS feed URL).",
+      formTitleLabel: "Headline or outlet name",
+      formTitlePh: "E.g. Two outlets confirm...",
+      formUrlLabel: "Source 1 (article or RSS URL)",
+      formUrl2Label: "Independent source 2 (optional for RSS)",
       formCatLabel: "Category",
-      formNotesLabel: "Why is it worth sharing?",
-      formNotesPh: "Tell us in one sentence what makes it sweet, funny, or curious...",
       formSubmitBtn: "Open draft on GitHub",
-      toastCopied: "Caption & link copied!",
+      toastCopied: "Verified caption copied!",
       toastDownloaded: "PNG card downloaded ✨",
       toastSaved: "Story saved",
       toastUnsaved: "Removed from saved",
-      toastLang: "Switched to English",
-      toastLoadError: "Could not load data/stories.json",
+      toastLang: "Switched interface to English",
+      toastLoadError: "Could not load data/verified_inbox.json",
+      cardConfirmedLabel: "CONFIRMED BY {n} OUTLETS",
+      cardSourcesLabel: "Sources:",
     },
     pt: {
-      pageTitle: "Chispa — Fama, curiosidades, histórias fofas e pets",
+      pageTitle: "Chispa — Notícias verificadas por ≥2 veículos independentes",
       metaDesc:
-        "Agregador multilíngue com as notícias mais leves de famosos, curiosidades do mundo, histórias fofas e pets prontas para compartilhar.",
-      eyebrow: "Edição Global · ES · EN · PT · FR",
+        "Agregador multilíngue (ES, EN, PT, FR) de fama, curiosidades, boas notícias e animais. Publica apenas fatos confirmados por pelo menos 2 veículos independentes.",
+      eyebrow: "Imprensa real verificada · ES · EN · PT · FR",
       heroTitle:
-        "Boas notícias, curiosidades e pets prontos para rodar o mundo em vários idiomas.",
+        "Notícias reais confirmadas por pelo menos dois veículos independentes.",
       heroSubtitle:
-        "Curadoria leve de cultura pop, momentos gentis e achados curiosos, com tradução instantânea e cartões prontos para compartilhar.",
-      suggestBtn: "Sugerir pauta",
+        "Fama, cultura, curiosidades e ciência extraídas literalmente de feeds RSS verificados. Proibido inventar: pautas de fonte única ficam em quarentena.",
+      sourcesBtn: "Fontes ({n})",
+      suggestBtn: "Sugerir",
+      statFeedsLabel: "feeds RSS ativos",
+      statScannedLabel: "manchetes lidas",
+      statVerifiedLabel: "confirmadas (≥2 veículos)",
+      statQuarantinedLabel: "em quarentena (1 fonte)",
+      updatedPrefix: "Última verificação:",
       catAll: "Tudo",
       catEntertainment: "Fama",
       catCuriosities: "Curiosidades",
       catHeartwarming: "Fofuras",
       catPets: "Pets",
       catSaved: "Salvos",
-      searchPlaceholder: "Buscar histórias...",
-      sortTrending: "Em alta",
+      onlyLangBtn: "Só com fonte em PT",
+      searchPlaceholder: "Buscar notícias ou veículos...",
+      sortSources: "Mais confirmadas",
       sortRecent: "Mais recentes",
-      sortTender: "Mais fofas",
-      minRead: "min de leitura",
+      outletsBadge: "✓ {n} veículos independentes",
+      originalTag: "{lang} · Original",
       shareBtn: "Compartilhar",
       saveAria: "Salvar história",
       savedBtn: "Salvo",
       saveBtn: "Salvar",
-      sourceLabel: "Fonte",
-      hookLabel: "Frase pronta para compartilhar",
-      createCardBtn: "Criar cartão para compartilhar",
-      readSourceBtn: "Ver fonte original",
-      studioTitle: "Estúdio de cartões compartilháveis",
+      readMoreBtn: "Ver fontes ({n})",
+      readerSourcesHeading: "Fontes independentes que confirmam este fato",
+      openOutletBtn: "Ler em {outlet}",
+      createCardBtn: "Criar cartão verificado",
+      studioTitle: "Estúdio de cartões verificados",
       studioSubtitle:
-        "Baixe a imagem pronta no idioma atual ou envie direto com o link da história.",
+        "O cartão cita literalmente a manchete e todos os veículos independentes que confirmam a notícia.",
       studioFormatLabel: "Formato visual",
       formatSquare: "Feed 1:1",
       formatStory: "Story 9:16",
       studioCopyLabel: "Texto sugerido",
       copyLinkBtn: "Copiar texto",
       downloadPngBtn: "Baixar cartão PNG",
-      calloutTitle: "Viu uma história curiosa ou emocionante?",
+      sourcesModalTitle: "Fontes RSS verificadas ao vivo",
+      sourcesModalSubtitle:
+        "Cada veículo pertence a um grupo editorial (outletGroup) distinto para impedir dupla confirmação do mesmo jornal.",
+      calloutTitle: "Transparência total em cada manchete",
       calloutBody:
-        "O Chispa é aberto à comunidade: sugira um link em qualquer idioma e publicamos com crédito claro à fonte original.",
-      calloutCta: "Propor uma história",
+        "Não inventamos textos nem publicamos rumores de uma única fonte. Veja os feeds ativos ou sugira um novo veículo confiável.",
+      calloutSourcesCta: "Ver fontes RSS",
+      calloutCta: "Sugerir fonte ou pauta",
       footerNote:
-        "Chispa é um projeto inicial de agregação ética: resumos próprios, tradução multilíngue e link visível para cada fonte. Os dados atuais são uma amostra.",
-      footerJson: "Feed JSON",
-      emptyTitle: "Nenhuma história encontrada",
-      emptyBody: "Tente outra palavra-chave ou volte para todas as categorias.",
-      emptySavedTitle: "Você ainda não salvou histórias",
-      emptySavedBody: "Toque no ícone de salvar em qualquer cartão para ler depois.",
-      resetBtn: "Ver todas",
-      submitModalTitle: "Sugerir uma história",
+        "Chispa exibe apenas manchetes e trechos literais confirmados por no mínimo 2 veículos independentes, com link direto para cada original.",
+      footerJson: "Feed verificado JSON",
+      footerSources: "Fontes JSON",
+      emptyTitle: "Nenhuma notícia verificada neste filtro",
+      emptyBody:
+        "Nenhuma história desta categoria ou idioma atingiu 2 veículos independentes na coleta atual. Preferimos ficar vazios a inventar ou publicar sem checagem.",
+      emptySavedTitle: "Você ainda não salvou notícias",
+      emptySavedBody: "Toque no marcador em qualquer cartão verificado para salvar aqui.",
+      resetBtn: "Ver todas as verificadas",
+      submitModalTitle: "Sugerir fonte ou história verificada",
       submitModalSubtitle:
-        "Ao enviar, abrimos um rascunho no GitHub Issues deste repositório para revisão e tradução.",
-      formTitleLabel: "Título ou ideia",
-      formTitlePh: "Ex. Um pato que acompanha o carteiro toda manhã",
-      formUrlLabel: "Link da fonte original",
+        "Inclua links de ao menos dois veículos independentes confirmando o fato (ou o RSS oficial do veículo).",
+      formTitleLabel: "Título ou nome do veículo",
+      formTitlePh: "Ex. Dois veículos confirmam...",
+      formUrlLabel: "Fonte 1 (URL original ou RSS)",
+      formUrl2Label: "Fonte 2 independente (opcional para RSS)",
       formCatLabel: "Categoria",
-      formNotesLabel: "Por que vale compartilhar?",
-      formNotesPh: "Conte em uma frase o que torna essa história fofa ou curiosa...",
       formSubmitBtn: "Abrir proposta no GitHub",
-      toastCopied: "Texto e link copiados!",
+      toastCopied: "Texto verificado copiado!",
       toastDownloaded: "Cartão PNG baixado ✨",
-      toastSaved: "História salva",
+      toastSaved: "Notícia salva",
       toastUnsaved: "Removida dos salvos",
-      toastLang: "Idioma alterado para Português",
-      toastLoadError: "Não foi possível carregar data/stories.json",
+      toastLang: "Interface alterada para Português",
+      toastLoadError: "Não foi possível carregar data/verified_inbox.json",
+      cardConfirmedLabel: "CONFIRMADO POR {n} FONTES",
+      cardSourcesLabel: "Fontes:",
     },
     fr: {
-      pageTitle: "Chispa — People, curiosités du monde, douceurs et animaux",
+      pageTitle: "Chispa — Actualités vérifiées par ≥2 médias indépendants",
       metaDesc:
-        "Agrégateur multilingue d’actualités people légères, de curiosités du monde, d’histoires tendres et d’animaux prêtes à partager.",
-      eyebrow: "Édition Globale · ES · EN · PT · FR",
+        "Agrégateur multilingue (ES, EN, PT, FR) de people, curiosités, bonnes nouvelles et animaux. Uniquement des faits confirmés par au moins 2 médias indépendants.",
+      eyebrow: "Presse réelle vérifiée · ES · EN · PT · FR",
       heroTitle:
-        "De belles histoires, des curiosités et des animaux faits pour voyager d’une langue à l’autre.",
+        "Des actualités réelles confirmées par au moins deux médias indépendants.",
       heroSubtitle:
-        "Une sélection légère de culture pop, de moments tendres et de trouvailles insolites, traduite instantanément avec cartes prêtes à partager.",
+        "People, culture, curiosités et sciences repris littéralement de flux RSS vérifiés. Zéro invention : les notes à source unique restent en quarantaine.",
+      sourcesBtn: "Sources ({n})",
       suggestBtn: "Suggérer",
+      statFeedsLabel: "flux RSS actifs",
+      statScannedLabel: "titres analysés",
+      statVerifiedLabel: "confirmées (≥2 médias)",
+      statQuarantinedLabel: "en quarantaine (1 média)",
+      updatedPrefix: "Dernière vérification :",
       catAll: "Tout",
       catEntertainment: "People",
       catCuriosities: "Curiosités",
       catHeartwarming: "Douceurs",
       catPets: "Animaux",
       catSaved: "Favoris",
+      onlyLangBtn: "Avec source en FR",
       searchPlaceholder: "Rechercher...",
-      sortTrending: "Tendances",
+      sortSources: "Plus confirmées",
       sortRecent: "Récentes",
-      sortTender: "Plus tendres",
-      minRead: "min de lecture",
+      outletsBadge: "✓ {n} médias indépendants",
+      originalTag: "{lang} · Original",
       shareBtn: "Partager",
-      saveAria: "Enregistrer l'histoire",
+      saveAria: "Enregistrer",
       savedBtn: "Enregistré",
       saveBtn: "Sauvegarder",
-      sourceLabel: "Source",
-      hookLabel: "Légende prête à partager",
-      createCardBtn: "Créer une carte à partager",
-      readSourceBtn: "Voir la source originale",
-      studioTitle: "Studio de cartes à partager",
+      readMoreBtn: "Voir sources ({n})",
+      readerSourcesHeading: "Médias indépendants confirmant ce fait",
+      openOutletBtn: "Lire sur {outlet}",
+      createCardBtn: "Créer une carte vérifiée",
+      studioTitle: "Studio de cartes vérifiées",
       studioSubtitle:
-        "Téléchargez l’image dans la langue choisie ou partagez-la directement avec son lien.",
+        "La carte cite littéralement le titre et tous les médias indépendants qui confirment l’information.",
       studioFormatLabel: "Format visuel",
       formatSquare: "Post 1:1",
       formatStory: "Story 9:16",
       studioCopyLabel: "Texte suggéré",
       copyLinkBtn: "Copier le texte",
       downloadPngBtn: "Télécharger la carte PNG",
-      calloutTitle: "Repéré une histoire insolite ou attendrissante ?",
+      sourcesModalTitle: "Flux RSS vérifiés en direct",
+      sourcesModalSubtitle:
+        "Chaque média possède un groupe éditorial (outletGroup) distinct afin que deux rubriques d’un même journal ne comptent pas double.",
+      calloutTitle: "Transparence totale sur chaque titre",
       calloutBody:
-        "Chispa accueille vos suggestions : proposez un lien dans n’importe quelle langue et nous créditons toujours la source originale.",
-      calloutCta: "Proposer une histoire",
+        "Nous n’inventons aucun texte et ne publions aucune rumeur à source unique. Consultez les flux actifs ou proposez un média fiable.",
+      calloutSourcesCta: "Voir les flux RSS",
+      calloutCta: "Proposer une source",
       footerNote:
-        "Chispa est un modèle d’agrégation éditoriale éthique : résumés originaux, traduction multilingue et lien direct vers chaque source.",
-      footerJson: "Flux JSON",
-      emptyTitle: "Aucune histoire ne correspond",
-      emptyBody: "Essayez un autre mot-clé ou affichez toutes les catégories.",
-      emptySavedTitle: "Aucun favori pour le moment",
-      emptySavedBody: "Touchez le signet sur une carte pour la retrouver ici.",
+        "Chispa affiche uniquement des titres et extraits littéraux confirmés par au moins 2 médias indépendants, avec liens directs vers chaque source.",
+      footerJson: "Flux vérifié JSON",
+      footerSources: "Sources JSON",
+      emptyTitle: "Aucune actualité vérifiée pour ce filtre",
+      emptyBody:
+        "Aucune histoire de cette catégorie ou langue n’a atteint 2 médias indépendants lors du dernier relevé.",
+      emptySavedTitle: "Aucun favori pour l’instant",
+      emptySavedBody: "Touchez le signet sur une carte vérifiée pour la retrouver ici.",
       resetBtn: "Tout afficher",
-      submitModalTitle: "Suggérer une histoire",
+      submitModalTitle: "Proposer une source ou actualité vérifiée",
       submitModalSubtitle:
-        "L’envoi ouvre un brouillon GitHub Issue dans ce dépôt afin de relire et traduire l’histoire.",
-      formTitleLabel: "Titre ou idée",
-      formTitlePh: "Ex. Un canard qui accompagne le facteur chaque matin",
-      formUrlLabel: "Lien de la source originale",
+        "Ajoutez les liens d’au moins deux médias indépendants confirmant le fait (ou le flux RSS officiel d’un média).",
+      formTitleLabel: "Titre ou nom du média",
+      formTitlePh: "Ex. Deux médias confirment...",
+      formUrlLabel: "Source 1 (URL ou RSS)",
+      formUrl2Label: "Source 2 indépendante (facultatif pour un RSS)",
       formCatLabel: "Catégorie",
-      formNotesLabel: "Pourquoi la partager ?",
-      formNotesPh: "Dites-nous en une phrase ce qui la rend drôle, tendre ou insolite...",
       formSubmitBtn: "Ouvrir sur GitHub",
-      toastCopied: "Texte et lien copiés !",
+      toastCopied: "Texte vérifié copié !",
       toastDownloaded: "Carte PNG téléchargée ✨",
       toastSaved: "Ajouté aux favoris",
       toastUnsaved: "Retiré des favoris",
-      toastLang: "Langue changée en Français",
-      toastLoadError: "Impossible de charger data/stories.json",
+      toastLang: "Interface passée en Français",
+      toastLoadError: "Impossible de charger data/verified_inbox.json",
+      cardConfirmedLabel: "CONFIRMÉ PAR {n} MÉDIAS",
+      cardSourcesLabel: "Sources :",
     },
   };
 
@@ -291,27 +346,23 @@
     pets: { fg: "#396649", bg: "#ebf3ee" },
   };
 
-  const REACTIONS = [
-    { key: "love", emoji: "❤️" },
-    { key: "aww", emoji: "🥹" },
-    { key: "wow", emoji: "🤯" },
-    { key: "paw", emoji: "🐾" },
-  ];
-
   const state = {
     stories: [],
+    stats: {},
+    updatedAt: "",
+    feeds: [],
     lang: "es",
     category: "all",
+    onlyActiveLang: false,
+    sourcesLangFilter: "all",
     search: "",
-    sort: "trending",
+    sort: "sources",
     saved: new Set(),
-    userReactions: {},
     activeStoryId: null,
     shareFormat: "square",
     toastTimer: null,
   };
 
-  // DOM shortcuts
   const $ = (sel) => document.querySelector(sel);
   const $$ = (sel) => Array.from(document.querySelectorAll(sel));
 
@@ -323,22 +374,33 @@
     $("#footer-year").textContent = String(new Date().getFullYear());
 
     try {
-      const res = await fetch("./data/stories.json", { cache: "no-cache" });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = await res.json();
-      state.stories = Array.isArray(data.stories) ? data.stories : [];
+      const [inboxRes, sourcesRes] = await Promise.all([
+        fetch("./data/verified_inbox.json", { cache: "no-cache" }),
+        fetch("./data/sources.json", { cache: "no-cache" }),
+      ]);
+      if (!inboxRes.ok) throw new Error(`HTTP ${inboxRes.status}`);
+      const inbox = await inboxRes.json();
+      state.stories = Array.isArray(inbox.verifiedStories) ? inbox.verifiedStories : [];
+      state.stats = inbox.stats || {};
+      state.updatedAt = inbox.updatedAt || "";
+
+      if (sourcesRes.ok) {
+        const srcData = await sourcesRes.json();
+        state.feeds = Array.isArray(srcData.feeds) ? srcData.feeds : [];
+      }
     } catch (err) {
       console.error(err);
       showToast(t("toastLoadError"));
     }
 
     applyLanguage(state.lang, false);
+    renderStats();
     renderFeed();
+    renderSourcesDirectory();
 
-    // Support direct shared link ?story=<id>
     const params = new URLSearchParams(window.location.search);
     const storyParam = params.get("story");
-    if (storyParam && state.stories.some((s) => s.id === storyParam)) {
+    if (storyParam && findStory(storyParam)) {
       openReader(storyParam, false);
     }
   }
@@ -348,24 +410,14 @@
     const urlLang = params.get("lang");
     const savedLang = safeGet(STORAGE_KEYS.lang);
 
-    if (urlLang && I18N[urlLang]) {
-      state.lang = urlLang;
-    } else if (savedLang && I18N[savedLang]) {
-      state.lang = savedLang;
-    }
+    if (urlLang && I18N[urlLang]) state.lang = urlLang;
+    else if (savedLang && I18N[savedLang]) state.lang = savedLang;
 
     try {
-      const savedIds = JSON.parse(safeGet(STORAGE_KEYS.saved) || "[]");
-      if (Array.isArray(savedIds)) state.saved = new Set(savedIds);
+      const ids = JSON.parse(safeGet(STORAGE_KEYS.saved) || "[]");
+      if (Array.isArray(ids)) state.saved = new Set(ids);
     } catch {
       state.saved = new Set();
-    }
-
-    try {
-      const reactions = JSON.parse(safeGet(STORAGE_KEYS.reactions) || "{}");
-      if (reactions && typeof reactions === "object") state.userReactions = reactions;
-    } catch {
-      state.userReactions = {};
     }
   }
 
@@ -381,12 +433,16 @@
     try {
       localStorage.setItem(key, val);
     } catch {
-      // Ignore storage quota / privacy mode restrictions
+      // Ignore storage restrictions
     }
   }
 
-  function t(key) {
-    return (I18N[state.lang] && I18N[state.lang][key]) || I18N.es[key] || key;
+  function t(key, vars = {}) {
+    let str = (I18N[state.lang] && I18N[state.lang][key]) || I18N.es[key] || key;
+    Object.entries(vars).forEach(([k, v]) => {
+      str = str.replaceAll(`{${k}}`, String(v));
+    });
+    return str;
   }
 
   function getCategoryLabel(cat) {
@@ -397,24 +453,67 @@
     return t("catAll");
   }
 
-  function getLocalized(story) {
-    return (
-      (story.translations && story.translations[state.lang]) ||
-      (story.translations && story.translations.es) ||
-      {}
-    );
+  function pickDisplaySource(story) {
+    const sources = Array.isArray(story.sources) ? story.sources : [];
+    // Prefer a confirming outlet in the active UI language — NEVER fabricate a translation
+    const exact = sources.find((s) => s.sourceLang === state.lang);
+    return exact || sources[0] || {};
+  }
+
+  function getUniqueOutletNames(story) {
+    const seen = new Set();
+    const out = [];
+    for (const s of story.sources || []) {
+      const key = s.outletGroup || s.sourceName;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push(s);
+    }
+    return out;
+  }
+
+  function formatRelativeDate(isoStr) {
+    if (!isoStr) return "";
+    const date = new Date(isoStr);
+    if (Number.isNaN(date.getTime())) return isoStr;
+    try {
+      return new Intl.DateTimeFormat(state.lang, {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      }).format(date);
+    } catch {
+      return isoStr.slice(0, 10);
+    }
+  }
+
+  function formatTimestamp(isoStr) {
+    if (!isoStr) return "";
+    const date = new Date(isoStr);
+    if (Number.isNaN(date.getTime())) return "";
+    try {
+      return new Intl.DateTimeFormat(state.lang, {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      }).format(date);
+    } catch {
+      return isoStr;
+    }
   }
 
   // ── Events ─────────────────────────────────────────────────────────────────
 
   function bindEvents() {
-    // Language switcher
     $$(".lang-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         const nextLang = btn.dataset.lang;
         if (nextLang && nextLang !== state.lang) {
           applyLanguage(nextLang, true);
-          syncUrl();
+          renderStats();
+          syncUrl(state.activeStoryId && $("#story-modal").classList.contains("is-open") ? state.activeStoryId : null);
           renderFeed(true);
           if ($("#story-modal").classList.contains("is-open") && state.activeStoryId) {
             populateReader(state.activeStoryId);
@@ -426,8 +525,7 @@
       });
     });
 
-    // Category tabs
-    $$(".tab-btn").forEach((btn) => {
+    $$(".tab-btn[data-cat]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.category = btn.dataset.cat || "all";
         updateActiveTab();
@@ -435,34 +533,51 @@
       });
     });
 
-    // Brand click resets view
+    $("#lang-only-btn").addEventListener("click", () => {
+      state.onlyActiveLang = !state.onlyActiveLang;
+      $("#lang-only-btn").classList.toggle("is-active", state.onlyActiveLang);
+      $("#lang-only-btn").setAttribute("aria-pressed", String(state.onlyActiveLang));
+      renderFeed(true);
+    });
+
     $("#brand-home").addEventListener("click", (e) => {
       e.preventDefault();
       state.category = "all";
+      state.onlyActiveLang = false;
       state.search = "";
       $("#search-input").value = "";
+      $("#lang-only-btn").classList.remove("is-active");
+      $("#lang-only-btn").setAttribute("aria-pressed", "false");
       updateActiveTab();
       renderFeed(true);
       window.scrollTo({ top: 0, behavior: "smooth" });
     });
 
-    // Search
     $("#search-input").addEventListener("input", (e) => {
       state.search = e.target.value.trim().toLowerCase();
       renderFeed();
     });
 
-    // Sort
     $("#sort-select").addEventListener("change", (e) => {
       state.sort = e.target.value;
       renderFeed(true);
     });
 
-    // Open submit modal
     $("#open-submit-btn").addEventListener("click", () => openModal("submit-modal"));
     $("#callout-submit-btn").addEventListener("click", () => openModal("submit-modal"));
+    $("#open-sources-btn").addEventListener("click", () => openModal("sources-modal"));
+    $("#callout-sources-btn").addEventListener("click", () => openModal("sources-modal"));
 
-    // Close modals via button or backdrop
+    $$("#sources-lang-filters [data-src-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.sourcesLangFilter = btn.dataset.srcLang || "all";
+        $$("#sources-lang-filters [data-src-lang]").forEach((b) =>
+          b.classList.toggle("is-active", b === btn)
+        );
+        renderSourcesDirectory();
+      });
+    });
+
     $$("[data-close-modal]").forEach((btn) => {
       btn.addEventListener("click", () => closeModal(btn.dataset.closeModal));
     });
@@ -479,11 +594,8 @@
       }
     });
 
-    // Reader buttons
     $("#reader-share-btn").addEventListener("click", () => {
-      if (state.activeStoryId) {
-        openShareStudio(state.activeStoryId);
-      }
+      if (state.activeStoryId) openShareStudio(state.activeStoryId);
     });
 
     $("#reader-save-btn").addEventListener("click", () => {
@@ -493,19 +605,15 @@
       }
     });
 
-    // Share studio format buttons
     $$(".format-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.shareFormat = btn.dataset.format || "square";
         $$(".format-btn").forEach((b) => b.classList.toggle("is-active", b === btn));
-        if (state.activeStoryId) {
-          const story = findStory(state.activeStoryId);
-          if (story) drawShareCard(story);
-        }
+        const story = findStory(state.activeStoryId);
+        if (story) drawShareCard(story);
       });
     });
 
-    // Copy share caption
     $("#copy-share-btn").addEventListener("click", async () => {
       const text = $("#share-text-input").value;
       try {
@@ -519,32 +627,33 @@
       }
     });
 
-    // Download PNG card
     $("#download-card-btn").addEventListener("click", () => {
       const canvas = $("#share-canvas");
       const story = findStory(state.activeStoryId);
       if (!canvas || !story) return;
-      const link = document.createElement("a");
-      link.download = `chispa-${story.id}-${state.lang}-${state.shareFormat}.png`;
-      link.href = canvas.toDataURL("image/png");
-      link.click();
-      showToast(t("toastDownloaded"));
+      try {
+        const link = document.createElement("a");
+        link.download = `chispa-verificado-${story.id}-${state.shareFormat}.png`;
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+        showToast(t("toastDownloaded"));
+      } catch (err) {
+        console.error(err);
+        drawShareCard(story, true);
+      }
     });
 
-    // Suggest story form -> pre-filled GitHub Issue
     $("#submit-story-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const title = $("#sub-title").value.trim();
-      const url = $("#sub-url").value.trim();
+      const url1 = $("#sub-url").value.trim();
+      const url2 = $("#sub-url-2").value.trim();
       const cat = $("#sub-cat").value;
-      const notes = $("#sub-notes").value.trim();
       const issueTitle = `[${cat.toUpperCase()}] ${title}`;
       const issueBody = [
-        `**Categoría / Category:** ${cat}`,
-        `**Idioma detectado:** ${state.lang.toUpperCase()}`,
-        `**Fuente original:** ${url}`,
-        "",
-        notes ? `**Por qué compartirla:**\n${notes}` : "",
+        `**Categoría:** ${cat}`,
+        `**Fuente 1:** ${url1}`,
+        url2 ? `**Fuente 2 independiente:** ${url2}` : "**Tipo:** Propuesta de RSS",
       ].join("\n");
       const target = `${REPO_URL}/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
       window.open(target, "_blank", "noopener,noreferrer");
@@ -553,14 +662,14 @@
     });
   }
 
-  // ── Language & SEO Sync ────────────────────────────────────────────────────
+  // ── Language & Stats ───────────────────────────────────────────────────────
 
   function applyLanguage(lang, notify) {
     state.lang = lang;
     safeSet(STORAGE_KEYS.lang, lang);
-
     document.documentElement.lang = lang;
     document.title = t("pageTitle");
+
     const descMeta = $('meta[name="description"]');
     if (descMeta) descMeta.setAttribute("content", t("metaDesc"));
 
@@ -569,26 +678,34 @@
     });
 
     $$("[data-i18n]").forEach((el) => {
-      el.textContent = t(el.dataset.i18n);
+      const key = el.dataset.i18n;
+      el.textContent = t(key, { n: state.feeds.length || 38 });
     });
 
     $$("[data-i18n-placeholder]").forEach((el) => {
       el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder));
     });
 
+    $("#lang-only-btn").textContent = t("onlyLangBtn");
+
     if (notify) showToast(t("toastLang"));
+  }
+
+  function renderStats() {
+    $("#stat-feeds").textContent = String(state.stats.feedsOk ?? state.feeds.length ?? 0);
+    $("#stat-scanned").textContent = String(state.stats.totalItemsScanned ?? 0);
+    $("#stat-verified").textContent = String(state.stats.verifiedStoriesCount ?? state.stories.length);
+    $("#stat-quarantined").textContent = String(state.stats.quarantinedSingleSourceCount ?? 0);
+    const ts = formatTimestamp(state.updatedAt);
+    $("#updated-meta").textContent = ts ? `${t("updatedPrefix")} ${ts}` : "";
   }
 
   function syncUrl(storyId = null) {
     const params = new URLSearchParams(window.location.search);
     params.set("lang", state.lang);
-    if (storyId) {
-      params.set("story", storyId);
-    } else {
-      params.delete("story");
-    }
-    const nextUrl = `${window.location.pathname}?${params.toString()}`;
-    window.history.replaceState({}, "", nextUrl);
+    if (storyId) params.set("story", storyId);
+    else params.delete("story");
+    window.history.replaceState({}, "", `${window.location.pathname}?${params.toString()}`);
   }
 
   function getStoryShareUrl(storyId) {
@@ -600,7 +717,7 @@
   }
 
   function updateActiveTab() {
-    $$(".tab-btn").forEach((b) => {
+    $$(".tab-btn[data-cat]").forEach((b) => {
       const active = b.dataset.cat === state.category;
       b.classList.toggle("is-active", active);
       b.setAttribute("aria-selected", String(active));
@@ -608,7 +725,14 @@
   }
 
   function updateCounts() {
+    const catCount = (cat) =>
+      state.stories.filter((s) => s.primaryCategory === cat || (s.categories || []).includes(cat)).length;
+
     $("#count-all").textContent = String(state.stories.length);
+    $("#count-entertainment").textContent = String(catCount("entertainment"));
+    $("#count-curiosities").textContent = String(catCount("curiosities"));
+    $("#count-heartwarming").textContent = String(catCount("heartwarming"));
+    $("#count-pets").textContent = String(catCount("pets"));
     $("#count-saved").textContent = String(state.saved.size);
   }
 
@@ -620,24 +744,25 @@
       if (
         state.category !== "all" &&
         state.category !== "saved" &&
-        story.category !== state.category
+        story.primaryCategory !== state.category &&
+        !(story.categories || []).includes(state.category)
       ) {
         return false;
       }
 
+      if (state.onlyActiveLang && !(story.languagesFound || []).includes(state.lang)) {
+        return false;
+      }
+
       if (state.search) {
-        const loc = getLocalized(story);
-        const haystack = [
-          loc.title,
-          loc.excerpt,
-          loc.country,
-          story.sourceName,
-          ...(loc.tags || []),
-          getCategoryLabel(story.category),
+        const hay = [
+          story.referenceTitle,
+          ...(story.sources || []).map((s) => `${s.title} ${s.snippet} ${s.sourceName}`),
+          getCategoryLabel(story.primaryCategory),
         ]
           .join(" ")
           .toLowerCase();
-        if (!haystack.includes(state.search)) return false;
+        if (!hay.includes(state.search)) return false;
       }
 
       return true;
@@ -645,19 +770,15 @@
 
     const sorted = [...list];
     if (state.sort === "recent") {
-      sorted.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    } else if (state.sort === "tender") {
-      sorted.sort((a, b) => (b.tendernessScore || 0) - (a.tendernessScore || 0));
+      sorted.sort((a, b) => (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || ""));
     } else {
       sorted.sort((a, b) => {
-        if (state.category === "all" && !state.search) {
-          if (a.featured !== b.featured) return a.featured ? -1 : 1;
-          if (a.spotlight !== b.spotlight) return a.spotlight ? -1 : 1;
+        if (b.independentOutletCount !== a.independentOutletCount) {
+          return b.independentOutletCount - a.independentOutletCount;
         }
-        return (b.shareScore || 0) - (a.shareScore || 0);
+        return (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || "");
       });
     }
-
     return sorted;
   }
 
@@ -683,17 +804,19 @@
       `;
       $("#empty-reset-btn").addEventListener("click", () => {
         state.category = "all";
+        state.onlyActiveLang = false;
         state.search = "";
         $("#search-input").value = "";
+        $("#lang-only-btn").classList.remove("is-active");
+        $("#lang-only-btn").setAttribute("aria-pressed", "false");
         updateActiveTab();
         renderFeed(true);
       });
       return;
     }
 
-    // In default "All" unfiltered view with >= 4 stories, show asymmetrical editorial lead pair + 2x2 grid
     const useLeadLayout =
-      state.category === "all" && !state.search && items.length >= 4 && state.sort === "trending";
+      state.category === "all" && !state.search && !state.onlyActiveLang && items.length >= 3 && state.sort === "sources";
 
     if (useLeadLayout) {
       const hero = items[0];
@@ -717,44 +840,99 @@
       `;
     }
 
+    // Upgrade any broken external thumbnail gracefully to a clean typographic card
+    container.querySelectorAll(".story-media img").forEach((img) => {
+      img.addEventListener("error", () => {
+        const media = img.closest(".story-media");
+        const card = img.closest(".story-card");
+        if (media) media.remove();
+        if (card) card.classList.add("is-text-only");
+      });
+    });
+
     bindCardActions(container);
   }
 
   function renderCardHtml(story, modifierClass) {
-    const loc = getLocalized(story);
+    const primary = pickDisplaySource(story);
+    const outlets = getUniqueOutletNames(story);
     const saved = state.saved.has(story.id);
+    const hasImg = Boolean(story.imageUrl);
+    const cardClasses = [
+      "story-card",
+      modifierClass,
+      hasImg ? "" : "is-text-only",
+    ]
+      .filter(Boolean)
+      .join(" ");
     const bookmarkFill = saved ? "currentColor" : "none";
+    const dateLabel = formatRelativeDate(story.latestPublishedAt || primary.publishedIso);
+    const origLang = (primary.sourceLang || "en").toUpperCase();
+    const showOrigTag = primary.sourceLang !== state.lang;
 
-    return `
-      <article class="story-card ${modifierClass}" data-story-id="${escapeAttr(story.id)}">
+    const mediaHtml = hasImg
+      ? `
         <div class="story-media" data-action="read" data-id="${escapeAttr(story.id)}">
           <img
-            src="${escapeAttr(story.image)}"
-            alt="${escapeAttr(loc.imageAlt || loc.title)}"
+            src="${escapeAttr(story.imageUrl)}"
+            alt="${escapeAttr(primary.title || story.referenceTitle)}"
             loading="${modifierClass === "is-hero" ? "eager" : "lazy"}"
+            referrerpolicy="no-referrer"
           />
         </div>
+      `
+      : "";
+
+    const sourceChips = outlets
+      .slice(0, 4)
+      .map(
+        (s) => `
+        <a
+          class="source-chip"
+          href="${escapeAttr(s.sourceUrl)}"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="${escapeAttr(s.title)}"
+        >
+          <span>${escapeHtml(s.sourceName)}</span>
+          <span class="source-chip-lang">${escapeHtml((s.sourceLang || "").toUpperCase())}</span>
+        </a>
+      `
+      )
+      .join("");
+
+    return `
+      <article class="${cardClasses}" data-story-id="${escapeAttr(story.id)}">
+        ${mediaHtml}
         <div class="story-body">
           <div class="story-meta-top">
-            <span class="cat-badge" data-cat="${escapeAttr(story.category)}">
-              ${escapeHtml(getCategoryLabel(story.category))}
+            <span class="cat-badge" data-cat="${escapeAttr(story.primaryCategory)}">
+              ${escapeHtml(getCategoryLabel(story.primaryCategory))}
             </span>
-            <span class="country-meta">
-              <span aria-hidden="true">${escapeHtml(story.flag || "")}</span>
-              ${escapeHtml(loc.country || "")}
+            <span class="verified-badge">
+              ${escapeHtml(t("outletsBadge", { n: story.independentOutletCount }))}
             </span>
           </div>
 
           <h2 class="story-title" data-action="read" data-id="${escapeAttr(story.id)}">
-            ${escapeHtml(loc.title)}
+            ${escapeHtml(primary.title || story.referenceTitle)}
           </h2>
-          <p class="story-excerpt">${escapeHtml(loc.excerpt)}</p>
+          ${
+            primary.snippet
+              ? `<p class="story-excerpt">${escapeHtml(primary.snippet)}</p>`
+              : `<p class="story-excerpt"></p>`
+          }
+
+          <div class="source-chips-row">${sourceChips}</div>
 
           <div class="story-footer">
             <div class="story-date-row">
-              <span>${escapeHtml(loc.dateLabel || story.date)}</span>
-              <span aria-hidden="true">·</span>
-              <span>${story.readMinutes} ${escapeHtml(t("minRead"))}</span>
+              <span>${escapeHtml(dateLabel)}</span>
+              ${
+                showOrigTag
+                  ? `<span class="lang-chip">${escapeHtml(t("originalTag", { lang: origLang }))}</span>`
+                  : ""
+              }
             </div>
 
             <div class="card-actions">
@@ -820,7 +998,7 @@
     renderFeed();
   }
 
-  // ── Reader Modal ───────────────────────────────────────────────────────────
+  // ── Reader Modal (All Confirming Sources) ──────────────────────────────────
 
   function openReader(storyId, updateUrl = true) {
     state.activeStoryId = storyId;
@@ -832,69 +1010,76 @@
   function populateReader(storyId) {
     const story = findStory(storyId);
     if (!story) return;
-    const loc = getLocalized(story);
+    const primary = pickDisplaySource(story);
     const saved = state.saved.has(story.id);
-
+    const cover = $("#reader-cover");
     const img = $("#reader-image");
-    img.src = story.image;
-    img.alt = loc.imageAlt || loc.title;
+
+    if (story.imageUrl) {
+      cover.classList.remove("is-hidden");
+      img.onerror = () => cover.classList.add("is-hidden");
+      img.src = story.imageUrl;
+      img.alt = primary.title || story.referenceTitle;
+    } else {
+      cover.classList.add("is-hidden");
+      img.src = "";
+    }
 
     const catEl = $("#reader-cat");
-    catEl.dataset.cat = story.category;
-    catEl.textContent = getCategoryLabel(story.category);
+    catEl.dataset.cat = story.primaryCategory;
+    catEl.textContent = getCategoryLabel(story.primaryCategory);
 
-    $("#reader-country").textContent = `${story.flag || ""} ${loc.country || ""}`.trim();
-    $("#reader-title").textContent = loc.title;
+    $("#reader-verified-badge").textContent = t("outletsBadge", {
+      n: story.independentOutletCount,
+    });
+
+    $("#reader-title").textContent = primary.title || story.referenceTitle;
     $("#reader-meta").innerHTML = `
-      <span>${escapeHtml(loc.dateLabel || story.date)}</span>
-      <span>${story.readMinutes} ${escapeHtml(t("minRead"))}</span>
-      <span>${escapeHtml(t("sourceLabel"))}: <strong>${escapeHtml(story.sourceName)}</strong></span>
+      <span>${escapeHtml(formatTimestamp(story.latestPublishedAt))}</span>
+      <span>${escapeHtml((story.languagesFound || []).map((l) => l.toUpperCase()).join(" · "))}</span>
     `;
 
-    $("#reader-prose").innerHTML = (loc.body || [loc.excerpt])
-      .map((p) => `<p>${escapeHtml(p)}</p>`)
-      .join("");
+    // Show every confirming outlet verbatim so the reader can verify independently
+    const sortedSources = [...(story.sources || [])].sort((a, b) => {
+      if (a.sourceLang === state.lang && b.sourceLang !== state.lang) return -1;
+      if (b.sourceLang === state.lang && a.sourceLang !== state.lang) return 1;
+      return (b.publishedIso || "").localeCompare(a.publishedIso || "");
+    });
 
-    $("#reader-hook").textContent = `“${loc.shareHook || loc.excerpt}”`;
-    $("#reader-tags").innerHTML = (loc.tags || [])
-      .map((tag) => `<span class="tag-pill">#${escapeHtml(tag)}</span>`)
+    $("#reader-sources-list").innerHTML = sortedSources
+      .map(
+        (src) => `
+        <div class="confirming-source-card">
+          <div class="confirming-source-head">
+            <span class="confirming-source-name">
+              <span class="lang-chip">${escapeHtml((src.sourceLang || "").toUpperCase())}</span>
+              ${escapeHtml(src.sourceName)}
+            </span>
+            <span class="confirming-source-date">${escapeHtml(formatRelativeDate(src.publishedIso))}</span>
+          </div>
+          <h3 class="confirming-source-title">${escapeHtml(src.title)}</h3>
+          ${
+            src.snippet
+              ? `<p class="confirming-source-snippet">${escapeHtml(src.snippet)}</p>`
+              : ""
+          }
+          <a
+            class="confirming-source-link"
+            href="${escapeAttr(src.sourceUrl)}"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            ${escapeHtml(t("openOutletBtn", { outlet: src.sourceName }))} <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      `
+      )
       .join("");
 
     $("#reader-save-btn").textContent = saved ? `★ ${t("savedBtn")}` : `☆ ${t("saveBtn")}`;
-    $("#reader-source-link").href = story.sourceUrl || "#";
-
-    renderReactions(story);
   }
 
-  function renderReactions(story) {
-    const bar = $("#reader-reactions");
-    const chosen = state.userReactions[story.id] || [];
-    bar.innerHTML = REACTIONS.map(({ key, emoji }) => {
-      const base = (story.baseReactions && story.baseReactions[key]) || 0;
-      const active = chosen.includes(key);
-      const total = base + (active ? 1 : 0);
-      return `
-        <button type="button" class="reaction-btn ${active ? "is-active" : ""}" data-react="${key}">
-          <span aria-hidden="true">${emoji}</span>
-          <span>${total}</span>
-        </button>
-      `;
-    }).join("");
-
-    bar.querySelectorAll("[data-react]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const key = btn.dataset.react;
-        const curr = new Set(state.userReactions[story.id] || []);
-        if (curr.has(key)) curr.delete(key);
-        else curr.add(key);
-        state.userReactions[story.id] = [...curr];
-        safeSet(STORAGE_KEYS.reactions, JSON.stringify(state.userReactions));
-        renderReactions(story);
-      });
-    });
-  }
-
-  // ── Share Studio & Canvas Generator ────────────────────────────────────────
+  // ── Share Studio (Photo if CORS-safe, otherwise Typographic Verified Card) ─
 
   function openShareStudio(storyId) {
     state.activeStoryId = storyId;
@@ -905,110 +1090,186 @@
   function populateShareStudio(storyId) {
     const story = findStory(storyId);
     if (!story) return;
-    const loc = getLocalized(story);
+    const primary = pickDisplaySource(story);
+    const outlets = getUniqueOutletNames(story).map((s) => s.sourceName);
     const shareUrl = getStoryShareUrl(story.id);
-    const caption = `${story.flag || "✨"} ${loc.title}\n\n${loc.shareHook || loc.excerpt}\n\n${shareUrl}`;
+    const badge = t("outletsBadge", { n: story.independentOutletCount });
+    const caption = `${badge}\n${primary.title || story.referenceTitle}\n\n${t("cardSourcesLabel")} ${outlets.join(", ")}\n${shareUrl}`;
 
     $("#share-text-input").value = caption;
     $("#share-whatsapp").href = `https://wa.me/?text=${encodeURIComponent(caption)}`;
-    $("#share-telegram").href = `https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(`${story.flag || ""} ${loc.title}`)}`;
-    $("#share-x").href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${story.flag || ""} ${loc.title}`)}&url=${encodeURIComponent(shareUrl)}`;
+    $("#share-telegram").href = `https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(primary.title || story.referenceTitle)}`;
+    $("#share-x").href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${primary.title || story.referenceTitle} (${outlets.slice(0, 2).join(" + ")})`)}&url=${encodeURIComponent(shareUrl)}`;
 
     drawShareCard(story);
   }
 
-  function drawShareCard(story) {
+  function drawShareCard(story, forceTypographic = false) {
     const canvas = $("#share-canvas");
     if (!canvas) return;
     const ctx = canvas.getContext("2d");
-    const loc = getLocalized(story);
     const isStory = state.shareFormat === "story";
     const W = 1080;
     const H = isStory ? 1920 : 1080;
     canvas.width = W;
     canvas.height = H;
 
-    // Warm paper background
+    if (!forceTypographic && story.imageUrl) {
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+      img.onload = () => {
+        try {
+          paintCard(ctx, W, H, isStory, story, img);
+          // Test CORS cleanliness so Download PNG never fails silently
+          canvas.toDataURL("image/png");
+        } catch {
+          paintCard(ctx, W, H, isStory, story, null);
+        }
+      };
+      img.onerror = () => paintCard(ctx, W, H, isStory, story, null);
+      img.src = story.imageUrl;
+      // Immediate crisp typographic preview while image resolves
+      paintCard(ctx, W, H, isStory, story, null);
+    } else {
+      paintCard(ctx, W, H, isStory, story, null);
+    }
+  }
+
+  function paintCard(ctx, W, H, isStory, story, img) {
+    const primary = pickDisplaySource(story);
+    const outlets = getUniqueOutletNames(story).map((s) => s.sourceName);
+    const pad = isStory ? 72 : 60;
+
+    // Warm editorial paper background
     ctx.fillStyle = "#faf7f2";
     ctx.fillRect(0, 0, W, H);
 
-    const img = new Image();
-    img.crossOrigin = "anonymous";
-    img.onload = () => {
-      const pad = isStory ? 68 : 56;
-      const imgH = isStory ? 990 : 570;
-      const imgW = W - pad * 2;
-      const imgX = pad;
-      const imgY = isStory ? 170 : 132;
+    // Subtle hairline editorial frame
+    ctx.strokeStyle = "rgba(31,25,22,0.08)";
+    ctx.lineWidth = 2;
+    roundRect(ctx, 26, 26, W - 52, H - 52, 28);
+    ctx.stroke();
 
-      // Top brand bar
-      ctx.fillStyle = "#1f1916";
-      ctx.font = '700 44px "Fraunces", Georgia, serif';
-      ctx.textBaseline = "middle";
-      ctx.fillText("Chispa.", pad, isStory ? 100 : 78);
+    // Brand header
+    ctx.fillStyle = "#1f1916";
+    ctx.font = '700 44px "Fraunces", Georgia, serif';
+    ctx.textBaseline = "middle";
+    ctx.fillText("Chispa.", pad, isStory ? 110 : 86);
 
-      ctx.fillStyle = "#7c6d63";
-      ctx.font = '600 24px "Plus Jakarta Sans", sans-serif';
-      ctx.textAlign = "right";
-      ctx.fillText(`${state.lang.toUpperCase()} · ${loc.country || ""}`, W - pad, isStory ? 100 : 78);
-      ctx.textAlign = "left";
+    // Verified green pill top right
+    const badgeText = t("cardConfirmedLabel", { n: story.independentOutletCount });
+    ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
+    const badgeW = ctx.measureText(badgeText).width + 42;
+    ctx.fillStyle = "#ebf3ee";
+    roundRect(ctx, W - pad - badgeW, (isStory ? 110 : 86) - 24, badgeW, 48, 24);
+    ctx.fill();
+    ctx.fillStyle = "#265437";
+    ctx.textAlign = "right";
+    ctx.fillText(badgeText, W - pad - 21, isStory ? 111 : 87);
+    ctx.textAlign = "left";
 
-      // Rounded image frame
+    const catColor = CAT_COLOR_MAP[story.primaryCategory] || { fg: "#1f1916", bg: "#eee7dc" };
+    const catText = getCategoryLabel(story.primaryCategory).toUpperCase();
+
+    if (img) {
+      const imgY = isStory ? 185 : 146;
+      const imgH = isStory ? 890 : 480;
       ctx.save();
-      roundRect(ctx, imgX, imgY, imgW, imgH, 30);
+      roundRect(ctx, pad, imgY, W - pad * 2, imgH, 26);
       ctx.clip();
-      drawCoverImage(ctx, img, imgX, imgY, imgW, imgH);
+      drawCoverImage(ctx, img, pad, imgY, W - pad * 2, imgH);
       ctx.restore();
 
-      // Category pill
-      const catColor = CAT_COLOR_MAP[story.category] || { fg: "#1f1916", bg: "#eee7dc" };
-      const catText = getCategoryLabel(story.category).toUpperCase();
-      ctx.font = '700 24px "Plus Jakarta Sans", sans-serif';
-      const pillW = ctx.measureText(catText).width + 44;
-      const pillY = imgY + imgH + (isStory ? 64 : 40);
+      const pillY = imgY + imgH + (isStory ? 60 : 38);
+      ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
+      const pw = ctx.measureText(catText).width + 38;
       ctx.fillStyle = catColor.bg;
-      roundRect(ctx, pad, pillY, pillW, 50, 25);
+      roundRect(ctx, pad, pillY, pw, 44, 22);
+      ctx.fill();
+      ctx.fillStyle = catColor.fg;
+      ctx.fillText(catText, pad + 19, pillY + 23);
+
+      ctx.fillStyle = "#1f1916";
+      ctx.font = isStory
+        ? '600 62px "Fraunces", Georgia, serif'
+        : '600 44px "Fraunces", Georgia, serif';
+      wrapText(
+        ctx,
+        primary.title || story.referenceTitle,
+        pad,
+        pillY + (isStory ? 112 : 90),
+        W - pad * 2,
+        isStory ? 76 : 54,
+        isStory ? 5 : 3
+      );
+    } else {
+      // Elevated typographic press-brief layout
+      const pillY = isStory ? 340 : 210;
+      ctx.font = '700 24px "Plus Jakarta Sans", sans-serif';
+      const pw = ctx.measureText(catText).width + 44;
+      ctx.fillStyle = catColor.bg;
+      roundRect(ctx, pad, pillY, pw, 50, 25);
       ctx.fill();
       ctx.fillStyle = catColor.fg;
       ctx.fillText(catText, pad + 22, pillY + 26);
 
-      // Headline wrapped cleanly
-      const titleY = pillY + (isStory ? 122 : 94);
       ctx.fillStyle = "#1f1916";
       ctx.font = isStory
-        ? '600 66px "Fraunces", Georgia, serif'
-        : '600 48px "Fraunces", Georgia, serif';
-      const lineHeight = isStory ? 80 : 58;
-      const maxLines = isStory ? 4 : 3;
-      const lastY = wrapText(ctx, loc.title, pad, titleY, W - pad * 2, lineHeight, maxLines);
+        ? '600 72px "Fraunces", Georgia, serif'
+        : '600 54px "Fraunces", Georgia, serif';
+      const afterTitleY = wrapText(
+        ctx,
+        primary.title || story.referenceTitle,
+        pad,
+        pillY + (isStory ? 128 : 112),
+        W - pad * 2,
+        isStory ? 88 : 66,
+        isStory ? 6 : 4
+      );
 
-      // Share hook line on story format
-      if (isStory && loc.shareHook) {
+      if (primary.snippet) {
         ctx.fillStyle = "#5e5047";
-        ctx.font = '500 34px "Plus Jakarta Sans", sans-serif';
-        wrapText(ctx, `“${loc.shareHook}”`, pad, lastY + 76, W - pad * 2, 48, 3);
+        ctx.font = isStory
+          ? '400 34px "Plus Jakarta Sans", sans-serif'
+          : '400 26px "Plus Jakarta Sans", sans-serif';
+        wrapText(
+          ctx,
+          primary.snippet,
+          pad,
+          afterTitleY + (isStory ? 84 : 62),
+          W - pad * 2,
+          isStory ? 48 : 38,
+          isStory ? 5 : 3
+        );
       }
+    }
 
-      // Footer rule & attribution
-      const footerY = H - (isStory ? 96 : 62);
-      ctx.strokeStyle = "rgba(31,25,22,0.12)";
-      ctx.lineWidth = 2;
-      ctx.beginPath();
-      ctx.moveTo(pad, footerY - 36);
-      ctx.lineTo(W - pad, footerY - 36);
-      ctx.stroke();
+    // Footer with ALL confirming outlets cited
+    const footerY = H - (isStory ? 112 : 76);
+    ctx.strokeStyle = "rgba(31,25,22,0.12)";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(pad, footerY - 46);
+    ctx.lineTo(W - pad, footerY - 46);
+    ctx.stroke();
 
-      ctx.fillStyle = "#66584f";
-      ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
-      ctx.fillText(`${t("sourceLabel")}: ${story.sourceName}`, pad, footerY);
+    ctx.fillStyle = "#5e5047";
+    ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
+    wrapText(
+      ctx,
+      `${t("cardSourcesLabel")} ${outlets.join(" · ")}`,
+      pad,
+      footerY - 6,
+      W - pad * 2 - 280,
+      30,
+      2
+    );
 
-      ctx.fillStyle = "#c24932";
-      ctx.textAlign = "right";
-      ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
-      ctx.fillText("foliria.github.io/chispa-news", W - pad, footerY);
-      ctx.textAlign = "left";
-    };
-    img.src = story.image;
+    ctx.fillStyle = "#c24932";
+    ctx.textAlign = "right";
+    ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
+    ctx.fillText("foliria.github.io/chispa-news", W - pad, footerY - 6);
+    ctx.textAlign = "left";
   }
 
   function drawCoverImage(ctx, img, x, y, w, h) {
@@ -1018,7 +1279,6 @@
     let sh = img.naturalHeight;
     let sx = 0;
     let sy = 0;
-
     if (imgRatio > boxRatio) {
       sw = sh * boxRatio;
       sx = (img.naturalWidth - sw) / 2;
@@ -1040,17 +1300,17 @@
   }
 
   function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
-    const words = String(text || "").split(" ");
+    const words = String(text || "").split(/\s+/);
     let line = "";
-    let lineCount = 0;
+    let count = 0;
     let curY = y;
 
     for (let i = 0; i < words.length; i++) {
       const testLine = line ? `${line} ${words[i]}` : words[i];
       if (ctx.measureText(testLine).width > maxWidth && line) {
-        lineCount++;
-        if (lineCount >= maxLines) {
-          ctx.fillText(`${line.slice(0, -1)}…`, x, curY);
+        count++;
+        if (count >= maxLines) {
+          ctx.fillText(`${line.trim()}…`, x, curY);
           return curY;
         }
         ctx.fillText(line, x, curY);
@@ -1062,6 +1322,32 @@
     }
     if (line) ctx.fillText(line, x, curY);
     return curY;
+  }
+
+  // ── Verified Sources Directory ─────────────────────────────────────────────
+
+  function renderSourcesDirectory() {
+    const grid = $("#sources-grid");
+    if (!grid) return;
+    const filtered = state.feeds.filter(
+      (f) => state.sourcesLangFilter === "all" || f.lang === state.sourcesLangFilter
+    );
+
+    grid.innerHTML = filtered
+      .map(
+        (f) => `
+        <a class="source-dir-card" href="${escapeAttr(f.url)}" target="_blank" rel="noopener noreferrer">
+          <div class="source-dir-top">
+            <span class="source-dir-name">${escapeHtml(f.name)}</span>
+            <span class="lang-chip">${escapeHtml((f.lang || "").toUpperCase())}</span>
+          </div>
+          <span class="source-dir-meta">
+            ${escapeHtml(getCategoryLabel(f.category))} · outletGroup: ${escapeHtml(f.outletGroup)}
+          </span>
+        </a>
+      `
+      )
+      .join("");
   }
 
   // ── Modal & Toast Helpers ──────────────────────────────────────────────────
@@ -1090,9 +1376,7 @@
     el.textContent = msg;
     el.classList.add("is-visible");
     clearTimeout(state.toastTimer);
-    state.toastTimer = setTimeout(() => {
-      el.classList.remove("is-visible");
-    }, 2600);
+    state.toastTimer = setTimeout(() => el.classList.remove("is-visible"), 2600);
   }
 
   function escapeHtml(str) {
@@ -1108,7 +1392,6 @@
     return escapeHtml(str);
   }
 
-  // Boot
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else {

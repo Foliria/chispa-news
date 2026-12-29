@@ -1,21 +1,26 @@
 {
-  "updatedAt": "2026-12-29T02:02:35.412138+00:00",
+  "updatedAt": "2026-12-29T12:38:50.865457+00:00",
   "policy": {
     "minIndependentOutlets": 2,
     "noInvention": true,
-    "note": "SOLO contiene hechos confirmados por al menos 2 medios independientes (distinto outletGroup). Todo texto proviene literalmente de los RSS originales."
+    "note": "SOLO contiene hechos confirmados por al menos 2 medios independientes (distinto outletGroup). Todo titular, fragmento e imagen proviene literalmente de los RSS originales."
   },
   "stats": {
     "feedsOk": 38,
     "feedsWarn": 0,
-    "totalItemsScanned": 611,
+    "totalItemsScanned": 687,
     "verifiedStoriesCount": 13,
-    "quarantinedSingleSourceCount": 577
+    "quarantinedSingleSourceCount": 655
   },
   "verifiedStories": [
     {
+      "id": "david-ellison-praises-record-breaking-harry-potter-hbo-premiere-",
       "status": "verified",
       "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
       "independentOutletCount": 4,
       "outletGroups": [
         "deadline",
@@ -23,606 +28,696 @@
         "thr",
         "variety"
       ],
-      "categories": [
-        "entertainment"
-      ],
       "languagesFound": [
         "en",
         "es"
       ],
+      "latestPublishedAt": "2026-12-29T01:33:36+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Paramount-Pictures-Invites-you-to-an-Exclusive-Presentation-Highlighting-its-Upcoming-Slate-1000.jpg",
       "referenceTitle": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
       "sources": [
         {
           "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
           "sourceUrl": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
           "snippet": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their histo",
+          "imageUrl": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Paramount-Pictures-Invites-you-to-an-Exclusive-Presentation-Highlighting-its-Upcoming-Slate-1000.jpg",
           "publishedRaw": "Tue, 29 Dec 2026 01:33:36 +0000",
+          "publishedIso": "2026-12-29T01:33:36+00:00",
           "sourceName": "Variety",
           "outletGroup": "variety",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.107749+00:00"
-        },
-        {
-          "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
-          "sourceUrl": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
-          "snippet": "After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million crossplatform global viewers in its first three days of availability — a record for HBO and HBO Max, which also boasted “unpre",
-          "publishedRaw": "Mon, 28 Dec 2026 20:03:47 +0000",
-          "sourceName": "Variety",
-          "outletGroup": "variety",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.110938+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.180485+00:00"
         },
         {
           "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
           "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574/",
           "snippet": "The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec. 25.",
+          "imageUrl": "",
           "publishedRaw": "Tue, 29 Dec 2026 00:45:52 +0000",
+          "publishedIso": "2026-12-29T00:45:52+00:00",
           "sourceName": "The Hollywood Reporter",
           "outletGroup": "thr",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.301563+00:00"
-        },
-        {
-          "title": "‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max",
-          "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/",
-          "snippet": "The streamer claims a three-day average of 45 million viewers for the series' first two episodes.",
-          "publishedRaw": "Mon, 28 Dec 2026 20:20:59 +0000",
-          "sourceName": "The Hollywood Reporter",
-          "outletGroup": "thr",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.302433+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.328144+00:00"
         },
         {
           "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
           "sourceUrl": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
           "snippet": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it.",
+          "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/David-Ellison-Harry-Potter.jpg",
           "publishedRaw": "Mon, 28 Dec 2026 23:44:14 +0000",
+          "publishedIso": "2026-12-28T23:44:14+00:00",
           "sourceName": "Deadline",
           "outletGroup": "deadline",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.511240+00:00"
-        },
-        {
-          "title": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
-          "sourceUrl": "https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303/",
-          "snippet": "HBO’s bet on Harry Potter seems to have paid off. The series premiere of Harry Potter and the Philosopher’s Stone summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max, Skydance revealed Monday using a combination of Nielsen metrics and internal data. Impressively,",
-          "publishedRaw": "Mon, 28 Dec 2026 20:13:50 +0000",
-          "sourceName": "Deadline",
-          "outletGroup": "deadline",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.513743+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.511765+00:00"
         },
         {
           "title": "Harry Potter: el estreno de la serie fue el más visto de la historia de HBO Max y superó todas las expectativas",
           "sourceUrl": "https://www.lanacion.com.ar/espectaculos/series-de-tv/harry-potter-el-estreno-de-la-serie-fue-el-mas-visto-de-la-historia-de-hbo-max-y-supero-todas-las-nid28122026/",
           "snippet": "La nueva adaptación de las novelas de J. K. Rowling podría superar el récord de la última temporada de Game of Thrones, la más vista de la señal",
+          "imageUrl": "https://resizer.glanacion.com/resizer/v2/WIEPS77WNNFUNO7UCIEAGA4T2I.JPG?auth=35538e5798eff4d69bbfef256efe6a3008324ef26d08e5729e0afb323da0df76&smart=true&width=1158&height=772",
           "publishedRaw": "Mon, 28 Dec 2026 23:31:07 +0000",
+          "publishedIso": "2026-12-28T23:31:07+00:00",
           "sourceName": "La Nación Espectáculos",
           "outletGroup": "lanacion",
           "category": "entertainment",
           "sourceLang": "es",
-          "fetchedAt": "2026-12-29T02:02:27.666162+00:00"
+          "fetchedAt": "2026-12-29T12:38:42.258649+00:00"
         }
       ]
     },
     {
+      "id": "louis-garrel-epris-d-italie-a-l-affiche-des-nouveaux-films-de-na",
       "status": "verified",
       "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
       "independentOutletCount": 3,
       "outletGroups": [
         "franceinfo",
         "lefigaro",
         "lemonde"
       ],
-      "categories": [
-        "entertainment"
-      ],
       "languagesFound": [
         "fr"
       ],
-      "referenceTitle": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
+      "latestPublishedAt": "2026-12-29T12:00:07+00:00",
+      "imageUrl": "https://img.lemde.fr/2026/12/18/400/0/3543/1771/644/322/60/0/8b25d53_upload-1-wvnd8csenlux-les-coeurs-affames-31-sqn1-63267-alberto-novelli.jpg",
+      "referenceTitle": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
       "sources": [
         {
-          "title": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
-          "sourceUrl": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html",
-          "snippet": "Après plusieurs années de discussions avec les héritiers de Charles de Gaulle, le ministère de la culture a obtenu le classement du domaine de la Boisserie, qui restera la propriété des trois petits-fils du général.",
-          "publishedRaw": "Sun, 27 Dec 2026 13:05:19 +0100",
+          "title": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
+          "sourceUrl": "https://www.lemonde.fr/culture/article/2026/12/29/louis-garrel-epris-d-italie-a-l-affiche-des-nouveaux-films-de-nanni-moretti-et-de-marco-bellocchio_6826248_3246.html",
+          "snippet": "Très apprécié de l’autre côté des Alpes, l’acteur joue dans « Les Cœurs affamés », en salle le 30 décembre, et « Falcon », qui devrait être prêt au printemps 2027.",
+          "imageUrl": "https://img.lemde.fr/2026/12/18/400/0/3543/1771/644/322/60/0/8b25d53_upload-1-wvnd8csenlux-les-coeurs-affames-31-sqn1-63267-alberto-novelli.jpg",
+          "publishedRaw": "Tue, 29 Dec 2026 13:00:07 +0100",
+          "publishedIso": "2026-12-29T12:00:07+00:00",
           "sourceName": "Le Monde Culture",
           "outletGroup": "lemonde",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T02:02:30.019631+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.432838+00:00"
         },
         {
-          "title": "Entre mémoire nationale et querelle familiale, la demeure du général de Gaulle, à Colombey-les-Deux-Églises, classée monument historique",
-          "sourceUrl": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/entre-memoire-nationale-et-querelle-familiale-la-demeure-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_8319873.html#xtor=RSS-3-%5Bculture%5D",
-          "snippet": "Les héritiers ont accepté la proposition du gouvernement pour protéger la maison familiale de Haute-Marne qui abrite un morceau de l'histoire de France.",
-          "publishedRaw": "Mon, 28 Dec 2026 11:00:04 +0100",
+          "title": "Les Cœurs affamés, une romance tendre, joyeuse et mélancolique signée Nanni Moretti",
+          "sourceUrl": "https://www.lefigaro.fr/cinema/les-coeurs-affames-une-romance-tendre-joyeuse-et-melancolique-signee-nanni-moretti-20261229",
+          "snippet": "CRITIQUE - Le réalisateur italien met en scène Louis Garrel et Jasmine Trinca en amants passionnés. Sans doute son film le moins nostalgique.",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/29/d076b058c11bb21d55f7799061f6edfc4ba4e6e9aca9882fc9ac56a29b266c52.jpg",
+          "publishedRaw": "Tue, 29 Dec 2026 08:30:35 +0100",
+          "publishedIso": "2026-12-29T07:30:35+00:00",
+          "sourceName": "Le Figaro Culture",
+          "outletGroup": "lefigaro",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T12:38:45.006159+00:00"
+        },
+        {
+          "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
+          "sourceUrl": "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html",
+          "snippet": "Le cinéaste italien livre, dans son nouveau film, le récit sur près de vingt ans d’un amour qui n’adviendra jamais vraiment, entre Matteo (Louis Garrel), libraire à Rome, et Greta (Jasmine Trinca), comédienne.",
+          "imageUrl": "https://img.lemde.fr/2026/12/18/149/0/3543/1771/644/322/60/0/a6db0b9_upload-1-xncoxka15yee-les-coeurs-affames-sqn1-73116-alberto-novelli.jpg",
+          "publishedRaw": "Tue, 29 Dec 2026 06:22:16 +0100",
+          "publishedIso": "2026-12-29T05:22:16+00:00",
+          "sourceName": "Le Monde Culture",
+          "outletGroup": "lemonde",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T12:38:44.433169+00:00"
+        },
+        {
+          "title": "\"Les Cœurs affamés\" : Nanni Moretti de retour avec une comédie romantique enflammée portée par Louis Garrel",
+          "sourceUrl": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/les-c-urs-affames-nanni-moretti-de-retour-avec-une-comedie-romantique-enflammee-portee-par-louis-garrel_8312853.html#xtor=RSS-3-%5Bculture%5D",
+          "snippet": "Le réalisateur italien revient à la fiction pure pour nous raconter une histoire d'amour faite de rendez-vous manqués.",
+          "imageUrl": "https://www.franceinfo.fr/pictures/oSGAmJfnR-SR3R5fP6IuC23MPXE/0x87:3543x2080/432x243/filters:format(jpg)/2026/12/03/6b118fb88a201069171014.jpg",
+          "publishedRaw": "Mon, 28 Dec 2026 11:59:17 +0100",
+          "publishedIso": "2026-12-28T10:59:17+00:00",
           "sourceName": "Franceinfo Culture",
           "outletGroup": "franceinfo",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T02:02:30.320018+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.713310+00:00"
+        }
+      ]
+    },
+    {
+      "id": "entre-memoire-nationale-et-querelle-familiale-la-demeure-du-gene",
+      "status": "verified",
+      "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
+      "independentOutletCount": 3,
+      "outletGroups": [
+        "franceinfo",
+        "lefigaro",
+        "lemonde"
+      ],
+      "languagesFound": [
+        "fr"
+      ],
+      "latestPublishedAt": "2026-12-28T10:00:04+00:00",
+      "imageUrl": "https://www.franceinfo.fr/pictures/PutWPxRltNZ_BvIRbCXJAnWCaQo/0x279:5500x3373/432x243/filters:format(jpg)/2026/12/28/6b3231a2dab29586481900.jpg",
+      "referenceTitle": "Entre mémoire nationale et querelle familiale, la demeure du général de Gaulle, à Colombey-les-Deux-Églises, classée monument historique",
+      "sources": [
+        {
+          "title": "Entre mémoire nationale et querelle familiale, la demeure du général de Gaulle, à Colombey-les-Deux-Églises, classée monument historique",
+          "sourceUrl": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/entre-memoire-nationale-et-querelle-familiale-la-demeure-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_8319873.html#xtor=RSS-3-%5Bculture%5D",
+          "snippet": "Les héritiers ont accepté la proposition du gouvernement pour protéger la maison familiale de Haute-Marne qui abrite un morceau de l'histoire de France.",
+          "imageUrl": "https://www.franceinfo.fr/pictures/PutWPxRltNZ_BvIRbCXJAnWCaQo/0x279:5500x3373/432x243/filters:format(jpg)/2026/12/28/6b3231a2dab29586481900.jpg",
+          "publishedRaw": "Mon, 28 Dec 2026 11:00:04 +0100",
+          "publishedIso": "2026-12-28T10:00:04+00:00",
+          "sourceName": "Franceinfo Culture",
+          "outletGroup": "franceinfo",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T12:38:44.713418+00:00"
+        },
+        {
+          "title": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
+          "sourceUrl": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html",
+          "snippet": "Après plusieurs années de discussions avec les héritiers de Charles de Gaulle, le ministère de la culture a obtenu le classement du domaine de la Boisserie, qui restera la propriété des trois petits-fils du général.",
+          "imageUrl": "https://img.lemde.fr/2010/11/04/434/0/4320/2160/644/322/60/0/ill_1435244_7946_000_par3302967.jpg",
+          "publishedRaw": "Sun, 27 Dec 2026 13:05:19 +0100",
+          "publishedIso": "2026-12-27T12:05:19+00:00",
+          "sourceName": "Le Monde Culture",
+          "outletGroup": "lemonde",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T12:38:44.434259+00:00"
         },
         {
           "title": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
           "sourceUrl": "https://www.lefigaro.fr/culture/patrimoine/charles-de-gaulle-la-maison-du-general-a-colombey-classee-monument-historique-20261227",
           "snippet": "Le domaine de la Boisserie, en Haute-Marne, faisait jusqu’alors l’objet de tractations en vue de son rachat par l’État ou le département.",
+          "imageUrl": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/27/d7e685c66c8fa46d6921f19606bb073bd0d15e8d8c2525407725b6b9030fca68.JPG",
           "publishedRaw": "Sun, 27 Dec 2026 12:28:41 +0100",
+          "publishedIso": "2026-12-27T11:28:41+00:00",
           "sourceName": "Le Figaro Culture",
           "outletGroup": "lefigaro",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T02:02:30.515531+00:00"
+          "fetchedAt": "2026-12-29T12:38:45.006500+00:00"
         }
       ]
     },
     {
+      "id": "marlin-boots-southerland-dies-yellowstone-star-was-80",
       "status": "verified",
       "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "guardian",
-        "smithsonian"
-      ],
-      "categories": [
-        "curiosities"
-      ],
-      "languagesFound": [
-        "en"
-      ],
-      "referenceTitle": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
-      "sources": [
-        {
-          "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
-          "sourceUrl": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
-          "snippet": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate",
-          "publishedRaw": "Wed, 23 Dec 2026 21:24:19 +0000",
-          "sourceName": "Smithsonian Smart News",
-          "outletGroup": "smithsonian",
-          "category": "curiosities",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:31.246041+00:00"
-        },
-        {
-          "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-          "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
-          "snippet": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surv",
-          "publishedRaw": "Tue, 22 Dec 2026 11:19:18 GMT",
-          "sourceName": "The Guardian Science",
-          "outletGroup": "guardian",
-          "category": "curiosities",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:31.468634+00:00"
-        }
-      ]
-    },
-    {
-      "status": "verified",
-      "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "bbc",
-        "guardian"
-      ],
+      "primaryCategory": "entertainment",
       "categories": [
         "entertainment"
       ],
-      "languagesFound": [
-        "en"
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "deadline",
+        "folha"
       ],
-      "referenceTitle": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+      "languagesFound": [
+        "en",
+        "pt"
+      ],
+      "latestPublishedAt": "2026-12-29T11:37:40+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2024/12/Yellowstone.jpg",
+      "referenceTitle": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Star Was 80",
       "sources": [
         {
-          "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
-          "snippet": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
-          "publishedRaw": "Thu, 24 Dec 2026 03:00:39 GMT",
-          "sourceName": "BBC Entertainment & Arts",
-          "outletGroup": "bbc",
+          "title": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Star Was 80",
+          "sourceUrl": "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-star-80-1237259543/",
+          "snippet": "Marlin “Boots” Southerland, who played Wade Morrow in Yellowstone, has died aged 80. His sister confirmed the news on Facebook and said Southerland “passed away peacefully” on Christmas Day. “Today, Christmas Day of 2026, at 3:07 p.m., my father, the infamous cowboy, Marlin “Boots” Southerland, passed away peacefully a",
+          "imageUrl": "https://deadline.com/wp-content/uploads/2024/12/Yellowstone.jpg",
+          "publishedRaw": "Tue, 29 Dec 2026 11:37:40 +0000",
+          "publishedIso": "2026-12-29T11:37:40+00:00",
+          "sourceName": "Deadline",
+          "outletGroup": "deadline",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:24.923852+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.511035+00:00"
         },
         {
-          "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
-          "sourceUrl": "https://www.theguardian.com/film/video/2026/dec/23/a-giant-of-american-cinema-the-life-of-clint-eastwood-video-obituary",
-          "snippet": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international stardom in Sergio Leone’s Man With No Name trilogy. His Hollywo",
-          "publishedRaw": "Wed, 23 Dec 2026 15:08:49 GMT",
-          "sourceName": "The Guardian Film",
-          "outletGroup": "guardian",
+          "title": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
+          "sourceUrl": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marlin-boots-southerland-que-viveu-vilao-em-yellowstone-aos-80.shtml",
+          "snippet": "O ator e dublê Marlin \"Boots\" Southerland, que interpretou o vilão Wade Morrow em \"Yellowstone\" , morreu aos 80 anos, na última sexta-feira (25). Sua filha, Tara Danielle, anunciou a morte no Facebook. Leia mais (12/28/2026 - 14h32)",
+          "imageUrl": "",
+          "publishedRaw": "28 Dec 2026 14:32:00 -0300",
+          "publishedIso": "2026-12-28T17:32:00+00:00",
+          "sourceName": "Folha Ilustrada",
+          "outletGroup": "folha",
           "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:26.214636+00:00"
-        },
-        {
-          "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
-          "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-          "snippet": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a l",
-          "publishedRaw": "Wed, 23 Dec 2026 02:07:09 GMT",
-          "sourceName": "The Guardian Culture",
-          "outletGroup": "guardian",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:26.380277+00:00"
+          "sourceLang": "pt",
+          "fetchedAt": "2026-12-29T12:38:44.088704+00:00"
         }
       ]
     },
     {
+      "id": "dabiz-munoz-cumple-la-tradicion-de-enfundarse-en-el-minivestido-",
       "status": "verified",
       "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "20minutos",
+        "elpais"
+      ],
+      "languagesFound": [
+        "es"
+      ],
+      "latestPublishedAt": "2026-12-29T11:29:23+00:00",
+      "imageUrl": "https://imagenes.elpais.com/resizer/v2/BQWHVJ5N6BDQ5FF6MIOMEVPIB4.jpg?auth=fa111611298a6dde5bdd10501bfabd20e9469b4cdbe5265f7c70bb6756077eed",
+      "referenceTitle": "Dabiz Muñoz cumple la tradición de enfundarse en el minivestido de las Campanadas de Cristina Pedroche",
+      "sources": [
+        {
+          "title": "Dabiz Muñoz cumple la tradición de enfundarse en el minivestido de las Campanadas de Cristina Pedroche",
+          "sourceUrl": "https://elpais.com/gente/2026-12-29/dabiz-munoz-cumple-la-tradicion-de-enfundarse-en-el-minivestido-de-las-campanadas-de-cristina-pedroche.html",
+          "snippet": "Con esta ya son 12 las veces que el cocinero ha compartido en Instagram una imagen vistiendo el traje de la anterior Nochevieja de su mujer a pocos días de la gran noche de la presentadora, que vuelve a despedir el año en Antena 3, La Sexta y Atresplayer",
+          "imageUrl": "https://imagenes.elpais.com/resizer/v2/BQWHVJ5N6BDQ5FF6MIOMEVPIB4.jpg?auth=fa111611298a6dde5bdd10501bfabd20e9469b4cdbe5265f7c70bb6756077eed",
+          "publishedRaw": "Tue, 29 Dec 2026 11:29:23 GMT",
+          "publishedIso": "2026-12-29T11:29:23+00:00",
+          "sourceName": "El País Gente",
+          "outletGroup": "elpais",
+          "category": "entertainment",
+          "sourceLang": "es",
+          "fetchedAt": "2026-12-29T12:38:40.570880+00:00"
+        },
+        {
+          "title": "Dabiz Muñoz cumple con la tradición y se pone el vestido de las Campanadas de Cristina Pedroche: \"Algunas ganan con el tiempo\"",
+          "sourceUrl": "https://www.20minutos.es/gente/dabiz-munoz-cumple-con-tradicion-se-pone-vestido-las-campanadas-cristina-pedroche-algunas-ganan-con-tiempo_7078655_0.html",
+          "snippet": "El chef vuelve a enfundarse el vestido de su mujer, en esta ocasión el que portó para la Nochevieja de 2025.",
+          "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b339d6694ae87-05806952.webp",
+          "publishedRaw": "Tue, 29 Dec 2026 11:56:11 +0100",
+          "publishedIso": "2026-12-29T10:56:11+00:00",
+          "sourceName": "20minutos Gente",
+          "outletGroup": "20minutos",
+          "category": "entertainment",
+          "sourceLang": "es",
+          "fetchedAt": "2026-12-29T12:38:42.707662+00:00"
+        }
+      ]
+    },
+    {
+      "id": "adam-schiff-vows-to-bring-back-hollywood-tax-credit-bill-in-2027",
+      "status": "verified",
+      "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
       "independentOutletCount": 2,
       "outletGroups": [
         "thr",
         "variety"
       ],
-      "categories": [
-        "entertainment"
-      ],
       "languagesFound": [
         "en"
       ],
-      "referenceTitle": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+      "latestPublishedAt": "2026-12-29T10:00:00+00:00",
+      "imageUrl": "https://variety.com/wp-content/uploads/2026/10/Adam-Schiff-Film-TV-Revitalization-Act.jpg",
+      "referenceTitle": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
       "sources": [
         {
-          "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
-          "sourceUrl": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/",
-          "snippet": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. “Craig Baldwin, our dear friend and comrade, died this morning in San Francisco after a long struggle with cancer,” read a statement shared to Baldwin’s Facebook page. “Craig was",
-          "publishedRaw": "Mon, 28 Dec 2026 23:40:48 +0000",
+          "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+          "sourceUrl": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
+          "snippet": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027. In a statement, Schiff quoted “The Princess Bride” to make the point that the bill can be revived. “I am disappointed that we were not able [",
+          "imageUrl": "https://variety.com/wp-content/uploads/2026/10/Adam-Schiff-Film-TV-Revitalization-Act.jpg",
+          "publishedRaw": "Tue, 29 Dec 2026 10:00:00 +0000",
+          "publishedIso": "2026-12-29T10:00:00+00:00",
           "sourceName": "Variety",
           "outletGroup": "variety",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.110566+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.179898+00:00"
         },
         {
-          "title": "Craig Baldwin, Influential Collage Filmmaker, Dies at 74",
-          "sourceUrl": "https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/",
-          "snippet": "Based in San Francisco, he employed found footage to make ‘Wild Gunman,’ ‘RocketKitKongoKit,’ ‘Tribulation 99’ and more.",
-          "publishedRaw": "Mon, 28 Dec 2026 22:38:42 +0000",
+          "title": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff",
+          "sourceUrl": "https://www.hollywoodreporter.com/business/business-news/sen-adam-schiff-federal-film-tv-tax-credit-push-continue-1236786518/",
+          "snippet": "\"We will be back at it in January,” the California lawmaker promised ahead of a Democrat majority taking control of Congress in 2027.",
+          "imageUrl": "",
+          "publishedRaw": "Tue, 29 Dec 2026 10:00:00 +0000",
+          "publishedIso": "2026-12-29T10:00:00+00:00",
           "sourceName": "The Hollywood Reporter",
           "outletGroup": "thr",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.301745+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.327888+00:00"
         }
       ]
     },
     {
+      "id": "olivia-rodrigo-makes-billboard-chart-history-with-take-me-home-4",
       "status": "verified",
       "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "billboard",
+        "rollingstone"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "latestPublishedAt": "2026-12-29T08:14:17+00:00",
+      "imageUrl": "",
+      "referenceTitle": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+      "sources": [
+        {
+          "title": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+          "sourceUrl": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/",
+          "snippet": "The track became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts",
+          "imageUrl": "",
+          "publishedRaw": "Tue, 29 Dec 2026 08:14:17 +0000",
+          "publishedIso": "2026-12-29T08:14:17+00:00",
+          "sourceName": "Rolling Stone",
+          "outletGroup": "rollingstone",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:39.677661+00:00"
+        },
+        {
+          "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
+          "sourceUrl": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
+          "snippet": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
+          "imageUrl": "",
+          "publishedRaw": "Mon, 28 Dec 2026 22:56:47 +0000",
+          "publishedIso": "2026-12-28T22:56:47+00:00",
+          "sourceName": "Billboard",
+          "outletGroup": "billboard",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:39.901786+00:00"
+        }
+      ]
+    },
+    {
+      "id": "muere-ana-gabriela-amato-la-mujer-del-futbolista-julian-quinones",
+      "status": "verified",
+      "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "20minutos",
+        "eltiempo"
+      ],
+      "languagesFound": [
+        "es"
+      ],
+      "latestPublishedAt": "2026-12-29T06:37:46+00:00",
+      "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b3370bc34d855-15834689.webp",
+      "referenceTitle": "Muere Ana Gabriela Amato, la mujer del futbolista Julián Quiñones",
+      "sources": [
+        {
+          "title": "Muere Ana Gabriela Amato, la mujer del futbolista Julián Quiñones",
+          "sourceUrl": "https://www.20minutos.es/gente/muere-ana-gabriela-amato-mujer-futbolista-julian-quinones_7078547_0.html",
+          "snippet": "La modelo y fotógrafa tenía dos hijos, uno junto al jugador mexicano.",
+          "imageUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b3370bc34d855-15834689.webp",
+          "publishedRaw": "Tue, 29 Dec 2026 07:37:46 +0100",
+          "publishedIso": "2026-12-29T06:37:46+00:00",
+          "sourceName": "20minutos Gente",
+          "outletGroup": "20minutos",
+          "category": "entertainment",
+          "sourceLang": "es",
+          "fetchedAt": "2026-12-29T12:38:42.708487+00:00"
+        },
+        {
+          "title": "El último post de Ana Gabriela Amato, esposa de Julián Quiñones, antes de su muerte: 'Que Jesús siempre viva en sus corazones'",
+          "sourceUrl": "https://www.eltiempo.com/cultura/gente/el-ultimo-post-de-ana-gabriela-amato-esposa-de-julian-quinones-antes-de-su-muerte-que-jesus-siempre-viva-en-sus-corazones-3612400",
+          "snippet": "Las imágenes estuvieron acompañadas de unas palabras relacionadas con la fe que ahora han despertado diferentes reacciones en redes sociales.",
+          "imageUrl": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/28/6b32fa09639e1.r_d.800-150-0.png",
+          "publishedRaw": "2026-12-28T19:19:31-05:00",
+          "publishedIso": "2026-12-29T00:19:31+00:00",
+          "sourceName": "El Tiempo Cultura",
+          "outletGroup": "eltiempo",
+          "category": "entertainment",
+          "sourceLang": "es",
+          "fetchedAt": "2026-12-29T12:38:42.502243+00:00"
+        }
+      ]
+    },
+    {
+      "id": "you-can-see-everything-le-documentaire-vertigineux-de-nathan-fie",
+      "status": "verified",
+      "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "franceinfo",
+        "lemonde"
+      ],
+      "languagesFound": [
+        "fr"
+      ],
+      "latestPublishedAt": "2026-12-29T05:00:02+00:00",
+      "imageUrl": "https://www.franceinfo.fr/pictures/NS3KhE1xDCylkOW7jSkCH9VxdZQ/0x135:1440x945/432x243/filters:format(jpg)/2026/12/03/6b11ac160f99a788292397.jpg",
+      "referenceTitle": "\"You Can See Everything\" : le documentaire vertigineux de Nathan Fielder et Lance Oppenheim sur Elizabeth Holmes, ex-icône de la Silicon Valley",
+      "sources": [
+        {
+          "title": "\"You Can See Everything\" : le documentaire vertigineux de Nathan Fielder et Lance Oppenheim sur Elizabeth Holmes, ex-icône de la Silicon Valley",
+          "sourceUrl": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-le-documentaire-vertigineux-de-nathan-fielder-et-lance-oppenheim-sur-elizabeth-holmes-ex-icone-de-la-silicon-valley_8312970.html#xtor=RSS-3-%5Bculture%5D",
+          "snippet": "En s'immergeant dans le quotidien de cette personnalité romanesque, les deux réalisateurs tentent de percer une vérité bien difficile à saisir.",
+          "imageUrl": "https://www.franceinfo.fr/pictures/NS3KhE1xDCylkOW7jSkCH9VxdZQ/0x135:1440x945/432x243/filters:format(jpg)/2026/12/03/6b11ac160f99a788292397.jpg",
+          "publishedRaw": "Tue, 29 Dec 2026 06:00:02 +0100",
+          "publishedIso": "2026-12-29T05:00:02+00:00",
+          "sourceName": "Franceinfo Culture",
+          "outletGroup": "franceinfo",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T12:38:44.712023+00:00"
+        },
+        {
+          "title": "La part de mystère de Nathan Fielder, coréalisateur de « You Can See Everything », le documentaire dont tout le monde parle",
+          "sourceUrl": "https://www.lemonde.fr/culture/article/2026/12/27/la-part-de-mystere-de-nathan-fielder-corealisateur-de-you-can-see-everything-le-documentaire-dont-tout-le-monde-parle_6825873_3246.html",
+          "snippet": "Nommé aux Oscars pour son film, le réalisateur, acteur et humoriste canadien âgé de 43 ans est passé maître dans l’art de brouiller les frontières entre le réel et la simulation.",
+          "imageUrl": "https://img.lemde.fr/2026/11/30/0/0/4881/2440/644/322/60/0/0b4da33_ftp-1-v66tmkw77io8-63cb7a18b24642499010957150dc97f6-0-c7d825125bd544e4a64c6cd1aa7f7940.jpg",
+          "publishedRaw": "Sun, 27 Dec 2026 13:00:04 +0100",
+          "publishedIso": "2026-12-27T12:00:04+00:00",
+          "sourceName": "Le Monde Culture",
+          "outletGroup": "lemonde",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T12:38:44.434416+00:00"
+        }
+      ]
+    },
+    {
+      "id": "daniel-lillford-trailer-park-boys-actor-dies",
+      "status": "verified",
+      "publishable": true,
+      "primaryCategory": "entertainment",
+      "categories": [
+        "entertainment"
+      ],
       "independentOutletCount": 2,
       "outletGroups": [
         "deadline",
         "thr"
       ],
-      "categories": [
-        "entertainment"
-      ],
       "languagesFound": [
         "en"
       ],
+      "latestPublishedAt": "2026-12-28T22:59:41+00:00",
+      "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Daniel-Lillford-.jpg",
       "referenceTitle": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
       "sources": [
         {
           "title": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
           "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/",
           "snippet": "He played Private/Colonel Leslie Dancer on the mockumentary sitcom from 2015 to 2016.",
+          "imageUrl": "",
           "publishedRaw": "Mon, 28 Dec 2026 22:59:41 +0000",
+          "publishedIso": "2026-12-28T22:59:41+00:00",
           "sourceName": "The Hollywood Reporter",
           "outletGroup": "thr",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.301698+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.328283+00:00"
         },
         {
           "title": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
           "sourceUrl": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/",
           "snippet": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from their Sunnyv",
+          "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Daniel-Lillford-.jpg",
           "publishedRaw": "Mon, 28 Dec 2026 21:45:17 +0000",
+          "publishedIso": "2026-12-28T21:45:17+00:00",
           "sourceName": "Deadline",
           "outletGroup": "deadline",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.511523+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.511992+00:00"
         }
       ]
     },
     {
+      "id": "zac-brown-kendra-scott-split-seven-months-after-wedding-ceremony",
       "status": "verified",
       "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "deadline",
-        "variety"
-      ],
+      "primaryCategory": "entertainment",
       "categories": [
         "entertainment"
       ],
-      "languagesFound": [
-        "en"
-      ],
-      "referenceTitle": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
-      "sources": [
-        {
-          "title": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
-          "sourceUrl": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
-          "snippet": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She was 101. Born on Sept. 24, 1925, in New York City, Brenner had a decades-spanning career across film, t",
-          "publishedRaw": "Mon, 28 Dec 2026 20:15:10 +0000",
-          "sourceName": "Variety",
-          "outletGroup": "variety",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.110843+00:00"
-        },
-        {
-          "title": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
-          "sourceUrl": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
-          "snippet": "Eve Brenner, a longtime film and TV character actor who voiced the Mouse Queen in Disney’s The Great Mouse Detective, recurred on FX’s Baskets and had scores of other screen and stage credits has died. She was 101. Interact Theater Company, of which Brenner was a longtime member, confirmed in an Instagram post that she",
-          "publishedRaw": "Mon, 28 Dec 2026 21:20:24 +0000",
-          "sourceName": "Deadline",
-          "outletGroup": "deadline",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.511875+00:00"
-        }
-      ]
-    },
-    {
-      "status": "verified",
-      "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "franceinfo",
-        "lefigaro"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "languagesFound": [
-        "fr"
-      ],
-      "referenceTitle": "Le film de super-héros \"Avengers: Doomsday\" écrase la concurrence au box-office nord-américain",
-      "sources": [
-        {
-          "title": "Le film de super-héros \"Avengers: Doomsday\" écrase la concurrence au box-office nord-américain",
-          "sourceUrl": "https://www.franceinfo.fr/culture/cinema/le-film-de-super-heros-avengers-doomsday-ecrase-la-concurrence-au-box-office-nord-americain_8346827.html#xtor=RSS-3-%5Bculture%5D",
-          "snippet": "Depuis sa sortie, le film a récolté 1,54 milliard de dollars au box-office mondial malgré des critiques peu élogieuses.",
-          "publishedRaw": "Mon, 28 Dec 2026 10:26:34 +0100",
-          "sourceName": "Franceinfo Culture",
-          "outletGroup": "franceinfo",
-          "category": "entertainment",
-          "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T02:02:30.320081+00:00"
-        },
-        {
-          "title": "Avengers - Doomsday écrase le box-office nord-américain, mais enregistre une baisse record en deuxième semaine",
-          "sourceUrl": "https://www.lefigaro.fr/cinema/avengers-doomsday-ecrase-le-box-office-nord-americain-mais-enregistre-une-baisse-record-en-deuxieme-semaine-20261228",
-          "snippet": "Le cinquième volet de la saga superhéroïque de Marvel atteint 1,5 milliard de dollars de recettes en douze jours d’exploitation. Il manquerait encore 1 milliard pour être rentable.",
-          "publishedRaw": "Mon, 28 Dec 2026 10:46:09 +0100",
-          "sourceName": "Le Figaro Culture",
-          "outletGroup": "lefigaro",
-          "category": "entertainment",
-          "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T02:02:30.515360+00:00"
-        }
-      ]
-    },
-    {
-      "status": "verified",
-      "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "billboard",
-        "variety"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "languagesFound": [
-        "en"
-      ],
-      "referenceTitle": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-      "sources": [
-        {
-          "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-          "sourceUrl": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
-          "snippet": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by Mariah Carey’s inescapable “All I Want for Christmas Is You,” which racked up its 26th (non-consecutive) week at No. 1 on the […]",
-          "publishedRaw": "Mon, 28 Dec 2026 18:50:12 +0000",
-          "sourceName": "Variety",
-          "outletGroup": "variety",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.111235+00:00"
-        },
-        {
-          "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
-          "sourceUrl": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
-          "snippet": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
-          "publishedRaw": "Mon, 28 Dec 2026 22:56:47 +0000",
-          "sourceName": "Billboard",
-          "outletGroup": "billboard",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.908272+00:00"
-        },
-        {
-          "title": "Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News",
-          "sourceUrl": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/",
-          "snippet": "Even though Christmas has passed, Queen of Christmas Mariah Carey continues to rule the charts, along with all the holiday classics we love from Wham!, Ariana Grande, Kelly Clarkson and more. Tetris Kelly: As the holidays come to a close, how did they shape our first 2027-dated chart? This is the Billboard Hot 100 top ",
-          "publishedRaw": "Mon, 28 Dec 2026 20:50:35 +0000",
-          "sourceName": "Billboard",
-          "outletGroup": "billboard",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.908591+00:00"
-        }
-      ]
-    },
-    {
-      "status": "verified",
-      "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "folha",
-        "thr"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "languagesFound": [
-        "en",
-        "pt"
-      ],
-      "referenceTitle": "Marlin “Boots” Southerland, ‘Yellowstone’ Actor, Dies at 80",
-      "sources": [
-        {
-          "title": "Marlin “Boots” Southerland, ‘Yellowstone’ Actor, Dies at 80",
-          "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/marlin-boots-southerland-dead-yellowstone-actor-1236786491/",
-          "snippet": "In addition to appearing in several Westerns, Southerland also worked as a stuntman on 2012's 'The Hunger Games.'",
-          "publishedRaw": "Mon, 28 Dec 2026 21:28:40 +0000",
-          "sourceName": "The Hollywood Reporter",
-          "outletGroup": "thr",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.302256+00:00"
-        },
-        {
-          "title": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
-          "sourceUrl": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marlin-boots-southerland-que-viveu-vilao-em-yellowstone-aos-80.shtml",
-          "snippet": "O ator e dublê Marlin \"Boots\" Southerland, que interpretou o vilão Wade Morrow em \"Yellowstone\" , morreu aos 80 anos, na última sexta-feira (25). Sua filha, Tara Danielle, anunciou a morte no Facebook. Leia mais (12/28/2026 - 14h32)",
-          "publishedRaw": "28 Dec 2026 14:32:00 -0300",
-          "sourceName": "Folha Ilustrada",
-          "outletGroup": "folha",
-          "category": "entertainment",
-          "sourceLang": "pt",
-          "fetchedAt": "2026-12-29T02:02:29.660974+00:00"
-        }
-      ]
-    },
-    {
-      "status": "verified",
-      "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "bbc",
-        "thr"
-      ],
-      "categories": [
-        "entertainment"
-      ],
-      "languagesFound": [
-        "en"
-      ],
-      "referenceTitle": "Notable deaths 2026",
-      "sources": [
-        {
-          "title": "Notable deaths 2026",
-          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-          "snippet": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-          "publishedRaw": "Thu, 24 Dec 2026 00:09:06 GMT",
-          "sourceName": "BBC Entertainment & Arts",
-          "outletGroup": "bbc",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:24.923581+00:00"
-        },
-        {
-          "title": "Hollywood’s Most Notable Deaths of 2026",
-          "sourceUrl": "https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment/",
-          "snippet": "Dolly Parton, Clint Eastwood, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.",
-          "publishedRaw": "Mon, 28 Dec 2026 22:16:25 +0000",
-          "sourceName": "The Hollywood Reporter",
-          "outletGroup": "thr",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.301808+00:00"
-        }
-      ]
-    },
-    {
-      "status": "verified",
-      "publishable": true,
       "independentOutletCount": 2,
       "outletGroups": [
         "billboard",
         "rollingstone"
       ],
-      "categories": [
-        "entertainment"
-      ],
       "languagesFound": [
         "en"
       ],
-      "referenceTitle": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
+      "latestPublishedAt": "2026-12-28T22:01:21+00:00",
+      "imageUrl": "",
+      "referenceTitle": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
       "sources": [
-        {
-          "title": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
-          "sourceUrl": "https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/",
-          "snippet": "The country singer and jewelry designer got married in Greece in May",
-          "publishedRaw": "Mon, 28 Dec 2026 21:39:45 +0000",
-          "sourceName": "Rolling Stone",
-          "outletGroup": "rollingstone",
-          "category": "entertainment",
-          "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.670773+00:00"
-        },
         {
           "title": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
           "sourceUrl": "https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/",
           "snippet": "The country singer and jewelry designer exchanged vows in Greece in May.",
+          "imageUrl": "",
           "publishedRaw": "Mon, 28 Dec 2026 22:01:21 +0000",
+          "publishedIso": "2026-12-28T22:01:21+00:00",
           "sourceName": "Billboard",
           "outletGroup": "billboard",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T02:02:25.908496+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.902019+00:00"
+        },
+        {
+          "title": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
+          "sourceUrl": "https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/",
+          "snippet": "The country singer and jewelry designer got married in Greece in May",
+          "imageUrl": "",
+          "publishedRaw": "Mon, 28 Dec 2026 21:39:45 +0000",
+          "publishedIso": "2026-12-28T21:39:45+00:00",
+          "sourceName": "Rolling Stone",
+          "outletGroup": "rollingstone",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:39.678347+00:00"
         }
       ]
     },
     {
+      "id": "clint-eastwood-the-man-with-no-name-who-became-a-giant-of-americ",
       "status": "verified",
       "publishable": true,
-      "independentOutletCount": 2,
-      "outletGroups": [
-        "clarin",
-        "elpais"
-      ],
+      "primaryCategory": "entertainment",
       "categories": [
         "entertainment"
       ],
-      "languagesFound": [
-        "es"
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "bbc",
+        "guardian"
       ],
-      "referenceTitle": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
+      "languagesFound": [
+        "en"
+      ],
+      "latestPublishedAt": "2026-12-24T03:00:39+00:00",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+      "referenceTitle": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
       "sources": [
         {
-          "title": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
-          "sourceUrl": "https://elpais.com/us/entretenimiento/2026-12-25/el-mejor-regalo-de-navidad-hilary-swank-se-convierte-en-madre-de-su-tercer-hijo-a-los-52-anos.html",
-          "snippet": "La actriz, que tuvo mellizos hace cuatro años, ha compartido la llegada de su nuevo bebé con una tierna imagen en redes sociales",
-          "publishedRaw": "Fri, 25 Dec 2026 20:03:37 GMT",
-          "sourceName": "El País Gente",
-          "outletGroup": "elpais",
+          "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea80/live/0cf7f900-fea6-11f1-857b-116d6e26972c.jpg",
+          "publishedRaw": "Thu, 24 Dec 2026 03:00:39 GMT",
+          "publishedIso": "2026-12-24T03:00:39+00:00",
+          "sourceName": "BBC Entertainment & Arts",
+          "outletGroup": "bbc",
           "category": "entertainment",
-          "sourceLang": "es",
-          "fetchedAt": "2026-12-29T02:02:26.737905+00:00"
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:38.996586+00:00"
         },
         {
-          "title": "A los 52 años, Hilary Swank se convirtió en mamá por tercera vez y dijo que fue \"el mejor regalo de Navidad\"",
-          "sourceUrl": "https://www.clarin.com/espectaculos/52-anos-hilary-swank-convirtio-mama-tercera-vez-dijo-mejor-regalo-navidad_0_sRYr4thj3J.html",
-          "snippet": "La actriz no dio a conocer no el sexo ni el nombre del bebé, pero sí quiso compartir la noticia con una imagen de su flamante hijo en las redes sociales. A los 48 había tenido mellizos. La historia de una mujer con una infancia dura que logró ganar dos Oscar.",
-          "publishedRaw": "Sun, 27 Dec 2026 17:27:22 +0000",
-          "sourceName": "Clarín Espectáculos",
-          "outletGroup": "clarin",
+          "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
+          "sourceUrl": "https://www.theguardian.com/film/video/2026/dec/23/a-giant-of-american-cinema-the-life-of-clint-eastwood-video-obituary",
+          "snippet": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international stardom in Sergio Leone’s Man With No Name trilogy. His Hollywo",
+          "imageUrl": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/51_0_2742_2194/master/2742.jpg?width=140&quality=85&auto=format&fit=max&s=509fafd6e7f145ad47da7119fba66481",
+          "publishedRaw": "Wed, 23 Dec 2026 15:08:49 GMT",
+          "publishedIso": "2026-12-23T15:08:49+00:00",
+          "sourceName": "The Guardian Film",
+          "outletGroup": "guardian",
           "category": "entertainment",
-          "sourceLang": "es",
-          "fetchedAt": "2026-12-29T02:02:27.785450+00:00"
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:40.074990+00:00"
+        },
+        {
+          "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+          "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+          "snippet": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a l",
+          "imageUrl": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ba601479531bcdfc9bd84e5f6ed6bedc",
+          "publishedRaw": "Wed, 23 Dec 2026 02:07:09 GMT",
+          "publishedIso": "2026-12-23T02:07:09+00:00",
+          "sourceName": "The Guardian Film",
+          "outletGroup": "guardian",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:40.075330+00:00"
+        }
+      ]
+    },
+    {
+      "id": "archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-bloo",
+      "status": "verified",
+      "publishable": true,
+      "primaryCategory": "curiosities",
+      "categories": [
+        "curiosities"
+      ],
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "guardian",
+        "smithsonian"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "latestPublishedAt": "2026-12-23T21:24:19+00:00",
+      "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/bO7uAwd2zyn_Ic7irCyP-90yXXk=/420x240/filters:focal(693x442:694x443)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/46/5d46ab71-1ca1-4063-9f33-6512fd7cfeeb/.jpg",
+      "referenceTitle": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+      "sources": [
+        {
+          "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+          "sourceUrl": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+          "snippet": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate",
+          "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/bO7uAwd2zyn_Ic7irCyP-90yXXk=/420x240/filters:focal(693x442:694x443)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/5d/46/5d46ab71-1ca1-4063-9f33-6512fd7cfeeb/.jpg",
+          "publishedRaw": "Wed, 23 Dec 2026 21:24:19 +0000",
+          "publishedIso": "2026-12-23T21:24:19+00:00",
+          "sourceName": "Smithsonian Smart News",
+          "outletGroup": "smithsonian",
+          "category": "curiosities",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:45.640477+00:00"
+        },
+        {
+          "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+          "snippet": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surv",
+          "imageUrl": "https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=140&quality=85&auto=format&fit=max&s=7821f014e4d5e11cf92c4ed55f2317c4",
+          "publishedRaw": "Tue, 22 Dec 2026 11:19:18 GMT",
+          "publishedIso": "2026-12-22T11:19:18+00:00",
+          "sourceName": "The Guardian Science",
+          "outletGroup": "guardian",
+          "category": "curiosities",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T12:38:46.109799+00:00"
         }
       ]
     }
