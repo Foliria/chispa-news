@@ -1,16 +1,16 @@
-name: Update RSS Inbox
+name: Update Verified RSS Inbox
 
 on:
   workflow_dispatch:
   schedule:
-    # Descomenta la siguiente línea cuando quieras automatizar la ingesta cada 12 horas:
+    # Descomenta la siguiente línea cuando quieras automatizar la verificación cada 12 horas:
     # - cron: "0 */12 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  fetch-feeds:
+  fetch-and-verify:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -21,17 +21,17 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch RSS candidates
+      - name: Fetch and cross-verify RSS feeds (>=2 independent outlets)
         run: python3 scripts/fetch_feeds.py
 
-      - name: Commit inbox updates if changed
+      - name: Commit verified inbox if changed
         run: |
-          if [ -n "$(git status --porcelain data/inbox.json)" ]; then
+          if [ -n "$(git status --porcelain data/verified_inbox.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/inbox.json
-            git commit -m "chore: refresh RSS inbox candidates"
+            git add data/verified_inbox.json
+            git commit -m "chore: refresh verified RSS stories (>=2 outlets)"
             git push
           else
-            echo "No new RSS candidates found."
+            echo "No new multi-source verified stories found."
           fi

@@ -1,35 +1,276 @@
 {
-  "description": "Fuentes RSS públicas iniciales sugeridas para agregación ética con atribución y enlace al original.",
+  "policy": {
+    "minIndependentOutlets": 2,
+    "noInvention": true,
+    "lastVerified": "2026-12-29",
+    "note": "Solo se incluyen feeds verificados en vivo (HTTP 200, XML válido y publicaciones activas de diciembre 2026). El campo outletGroup evita que dos secciones del mismo medio cuenten como doble confirmación."
+  },
   "feeds": [
     {
-      "name": "Good News Network",
-      "category": "heartwarming",
-      "lang": "en",
-      "url": "https://www.goodnewsnetwork.org/feed/"
-    },
-    {
-      "name": "Sunny Skyz",
-      "category": "heartwarming",
-      "lang": "en",
-      "url": "https://www.sunnyskyz.com/rss_te.php"
-    },
-    {
-      "name": "Atlas Obscura",
-      "category": "curiosities",
-      "lang": "en",
-      "url": "https://www.atlasobscura.com/feeds/latest"
-    },
-    {
-      "name": "BBC Entertainment",
+      "name": "BBC Entertainment & Arts",
+      "outletGroup": "bbc",
       "category": "entertainment",
       "lang": "en",
       "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
     },
     {
-      "name": "The Dodo (via Google News RSS example)",
+      "name": "Variety",
+      "outletGroup": "variety",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://variety.com/feed/"
+    },
+    {
+      "name": "The Hollywood Reporter",
+      "outletGroup": "thr",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://www.hollywoodreporter.com/feed/"
+    },
+    {
+      "name": "Deadline",
+      "outletGroup": "deadline",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://deadline.com/feed/"
+    },
+    {
+      "name": "Rolling Stone",
+      "outletGroup": "rollingstone",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://www.rollingstone.com/feed/"
+    },
+    {
+      "name": "Billboard",
+      "outletGroup": "billboard",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://www.billboard.com/feed/"
+    },
+    {
+      "name": "The Guardian Film",
+      "outletGroup": "guardian",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://www.theguardian.com/film/rss"
+    },
+    {
+      "name": "The Guardian Culture",
+      "outletGroup": "guardian",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://www.theguardian.com/culture/rss"
+    },
+    {
+      "name": "NPR Pop Culture",
+      "outletGroup": "npr",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://feeds.npr.org/1045/rss.xml"
+    },
+    {
+      "name": "El País Gente",
+      "outletGroup": "elpais",
+      "category": "entertainment",
+      "lang": "es",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/gente/portada"
+    },
+    {
+      "name": "El País Cultura",
+      "outletGroup": "elpais",
+      "category": "entertainment",
+      "lang": "es",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"
+    },
+    {
+      "name": "Infobae Entretenimiento",
+      "outletGroup": "infobae",
+      "category": "entertainment",
+      "lang": "es",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/entretenimiento/"
+    },
+    {
+      "name": "La Nación Espectáculos",
+      "outletGroup": "lanacion",
+      "category": "entertainment",
+      "lang": "es",
+      "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/espectaculos/"
+    },
+    {
+      "name": "Clarín Espectáculos",
+      "outletGroup": "clarin",
+      "category": "entertainment",
+      "lang": "es",
+      "url": "https://www.clarin.com/rss/espectaculos/"
+    },
+    {
+      "name": "El Tiempo Cultura",
+      "outletGroup": "eltiempo",
+      "category": "entertainment",
+      "lang": "es",
+      "url": "https://www.eltiempo.com/rss/cultura.xml"
+    },
+    {
+      "name": "20minutos Gente",
+      "outletGroup": "20minutos",
+      "category": "entertainment",
+      "lang": "es",
+      "url": "https://www.20minutos.es/rss/gente/"
+    },
+    {
+      "name": "Folha Ilustrada",
+      "outletGroup": "folha",
+      "category": "entertainment",
+      "lang": "pt",
+      "url": "https://feeds.folha.uol.com.br/ilustrada/rss091.xml"
+    },
+    {
+      "name": "Público Cultura",
+      "outletGroup": "publico",
+      "category": "entertainment",
+      "lang": "pt",
+      "url": "https://feeds.feedburner.com/PublicoCultura"
+    },
+    {
+      "name": "Le Monde Culture",
+      "outletGroup": "lemonde",
+      "category": "entertainment",
+      "lang": "fr",
+      "url": "https://www.lemonde.fr/culture/rss_full.xml"
+    },
+    {
+      "name": "Franceinfo Culture",
+      "outletGroup": "franceinfo",
+      "category": "entertainment",
+      "lang": "fr",
+      "url": "https://www.francetvinfo.fr/culture.rss"
+    },
+    {
+      "name": "Le Figaro Culture",
+      "outletGroup": "lefigaro",
+      "category": "entertainment",
+      "lang": "fr",
+      "url": "https://www.lefigaro.fr/rss/figaro_culture.xml"
+    },
+    {
+      "name": "UPI Odd News",
+      "outletGroup": "upi",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://rss.upi.com/news/odd_news.rss"
+    },
+    {
+      "name": "NPR Strange News",
+      "outletGroup": "npr",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://feeds.npr.org/1008/rss.xml"
+    },
+    {
+      "name": "Atlas Obscura",
+      "outletGroup": "atlasobscura",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://www.atlasobscura.com/feeds/latest"
+    },
+    {
+      "name": "Smithsonian Smart News",
+      "outletGroup": "smithsonian",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://www.smithsonianmag.com/rss/smart-news/"
+    },
+    {
+      "name": "BBC Science & Environment",
+      "outletGroup": "bbc",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+    },
+    {
+      "name": "The Guardian Science",
+      "outletGroup": "guardian",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://www.theguardian.com/science/rss"
+    },
+    {
+      "name": "Live Science",
+      "outletGroup": "livescience",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://www.livescience.com/feeds/all"
+    },
+    {
+      "name": "ScienceAlert",
+      "outletGroup": "sciencealert",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://www.sciencealert.com/feed"
+    },
+    {
+      "name": "El País Ciencia",
+      "outletGroup": "elpais",
+      "category": "curiosities",
+      "lang": "es",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/ciencia/portada"
+    },
+    {
+      "name": "El Tiempo Vida",
+      "outletGroup": "eltiempo",
+      "category": "curiosities",
+      "lang": "es",
+      "url": "https://www.eltiempo.com/rss/vida.xml"
+    },
+    {
+      "name": "Folha Ciência",
+      "outletGroup": "folha",
+      "category": "curiosities",
+      "lang": "pt",
+      "url": "https://feeds.folha.uol.com.br/ciencia/rss091.xml"
+    },
+    {
+      "name": "Le Monde Sciences",
+      "outletGroup": "lemonde",
+      "category": "curiosities",
+      "lang": "fr",
+      "url": "https://www.lemonde.fr/sciences/rss_full.xml"
+    },
+    {
+      "name": "Good News Network",
+      "outletGroup": "gnn",
+      "category": "heartwarming",
+      "lang": "en",
+      "url": "https://www.goodnewsnetwork.org/feed/"
+    },
+    {
+      "name": "The Optimist Daily",
+      "outletGroup": "optimistdaily",
+      "category": "heartwarming",
+      "lang": "en",
+      "url": "https://www.optimistdaily.com/feed/"
+    },
+    {
+      "name": "Reasons to be Cheerful",
+      "outletGroup": "rtbc",
+      "category": "heartwarming",
+      "lang": "en",
+      "url": "https://reasonstobecheerful.world/feed/"
+    },
+    {
+      "name": "The Guardian Animals",
+      "outletGroup": "guardian",
       "category": "pets",
       "lang": "en",
-      "url": "https://news.google.com/rss/search?q=cute+pet+rescue+story&hl=en-US&gl=US&ceid=US:en"
+      "url": "https://www.theguardian.com/world/animals/rss"
+    },
+    {
+      "name": "The Guardian Wildlife",
+      "outletGroup": "guardian",
+      "category": "pets",
+      "lang": "en",
+      "url": "https://www.theguardian.com/environment/wildlife/rss"
     }
   ]
 }

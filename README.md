@@ -44,16 +44,20 @@ chispa-news/
 ### 1. Editar o agregar una historia manualmente
 Abre `data/stories.json` y añade una entrada siguiendo el mismo formato con las traducciones en `es`, `en`, `pt` y `fr`, siempre incluyendo `sourceName` y `sourceUrl` para respetar los derechos de autor.
 
-### 2. Recolectar candidatos automáticamente vía RSS
+### 2. Recolectar y verificar noticias reales (mínimo 2 medios independientes)
 Puedes ejecutar localmente:
 
 ```bash
 python3 scripts/fetch_feeds.py
 ```
 
-Esto consultará los RSS públicos en `data/sources.json` y guardará los titulares nuevos (sin duplicados) en `data/inbox.json` para que decidas cuáles resumir, traducir y publicar en `data/stories.json`.
+El script consulta los **38 feeds RSS de prensa verificados en vivo** en `data/sources.json` (ES, EN, PT y FR) y aplica **dos reglas estrictas**:
+1. **Prohibido inventar:** conserva únicamente titular, enlace, fecha y fragmento textual publicados por cada medio.
+2. **Doble confirmación obligatoria:** cruza titulares entre medios con distinto `outletGroup` (para que dos secciones del mismo periódico no cuenten como doble confirmación).
+   - Solo escribe en **`data/verified_inbox.json`** los hechos confirmados por **al menos 2 medios independientes**.
+   - Envía a cuarentena en **`data/unverified_candidates.json`** (ignorado por Git) las notas con un solo medio para que **no** puedan publicarse sin segunda fuente.
 
-También puedes activar la pestaña **Actions → Update RSS Inbox** en GitHub y descomentar el `cron` en `.github/workflows/update-news.yml` para refrescar la bandeja cada 12 horas.
+También puedes activar la pestaña **Actions → Update Verified RSS Inbox** en GitHub y descomentar el `cron` en `.github/workflows/update-news.yml` para actualizar automáticamente `data/verified_inbox.json` cada 12 horas.
 
 ### 3. Siguiente paso recomendado (automatización con IA)
 Si deseas traducir y resumir automáticamente los candidatos de `data/inbox.json` a ES/EN/PT/FR, puedes añadir un secreto en **Settings → Secrets and variables → Actions** (por ejemplo, una API key de traducción/LLM) y extender `scripts/fetch_feeds.py` para generar los resúmenes con atribución antes de hacer commit.

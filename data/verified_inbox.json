@@ -1,0 +1,630 @@
+{
+  "updatedAt": "2026-12-29T02:02:35.412138+00:00",
+  "policy": {
+    "minIndependentOutlets": 2,
+    "noInvention": true,
+    "note": "SOLO contiene hechos confirmados por al menos 2 medios independientes (distinto outletGroup). Todo texto proviene literalmente de los RSS originales."
+  },
+  "stats": {
+    "feedsOk": 38,
+    "feedsWarn": 0,
+    "totalItemsScanned": 611,
+    "verifiedStoriesCount": 13,
+    "quarantinedSingleSourceCount": 577
+  },
+  "verifiedStories": [
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 4,
+      "outletGroups": [
+        "deadline",
+        "lanacion",
+        "thr",
+        "variety"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en",
+        "es"
+      ],
+      "referenceTitle": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "sources": [
+        {
+          "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+          "sourceUrl": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
+          "snippet": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their histo",
+          "publishedRaw": "Tue, 29 Dec 2026 01:33:36 +0000",
+          "sourceName": "Variety",
+          "outletGroup": "variety",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.107749+00:00"
+        },
+        {
+          "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+          "sourceUrl": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
+          "snippet": "After receiving many positive reviews upon its debut, HBO’s new “Harry Potter and the Philosopher’s Stone” adaptation has scored another big win: The Christmas day premiere reached 46.8 million crossplatform global viewers in its first three days of availability — a record for HBO and HBO Max, which also boasted “unpre",
+          "publishedRaw": "Mon, 28 Dec 2026 20:03:47 +0000",
+          "sourceName": "Variety",
+          "outletGroup": "variety",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.110938+00:00"
+        },
+        {
+          "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
+          "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/david-ellison-praises-harry-potter-show-premiere-success-1236786574/",
+          "snippet": "The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec. 25.",
+          "publishedRaw": "Tue, 29 Dec 2026 00:45:52 +0000",
+          "sourceName": "The Hollywood Reporter",
+          "outletGroup": "thr",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.301563+00:00"
+        },
+        {
+          "title": "‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max",
+          "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-premiere-hbo-max-ratings-1236786380/",
+          "snippet": "The streamer claims a three-day average of 45 million viewers for the series' first two episodes.",
+          "publishedRaw": "Mon, 28 Dec 2026 20:20:59 +0000",
+          "sourceName": "The Hollywood Reporter",
+          "outletGroup": "thr",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.302433+00:00"
+        },
+        {
+          "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
+          "sourceUrl": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
+          "snippet": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it.",
+          "publishedRaw": "Mon, 28 Dec 2026 23:44:14 +0000",
+          "sourceName": "Deadline",
+          "outletGroup": "deadline",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.511240+00:00"
+        },
+        {
+          "title": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
+          "sourceUrl": "https://deadline.com/2026/12/harry-potter-tv-series-premiere-viewership-hbo-1237259303/",
+          "snippet": "HBO’s bet on Harry Potter seems to have paid off. The series premiere of Harry Potter and the Philosopher’s Stone summoned 46.8 cross-platform viewers globally in the first three days of availability across HBO and HBO Max, Skydance revealed Monday using a combination of Nielsen metrics and internal data. Impressively,",
+          "publishedRaw": "Mon, 28 Dec 2026 20:13:50 +0000",
+          "sourceName": "Deadline",
+          "outletGroup": "deadline",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.513743+00:00"
+        },
+        {
+          "title": "Harry Potter: el estreno de la serie fue el más visto de la historia de HBO Max y superó todas las expectativas",
+          "sourceUrl": "https://www.lanacion.com.ar/espectaculos/series-de-tv/harry-potter-el-estreno-de-la-serie-fue-el-mas-visto-de-la-historia-de-hbo-max-y-supero-todas-las-nid28122026/",
+          "snippet": "La nueva adaptación de las novelas de J. K. Rowling podría superar el récord de la última temporada de Game of Thrones, la más vista de la señal",
+          "publishedRaw": "Mon, 28 Dec 2026 23:31:07 +0000",
+          "sourceName": "La Nación Espectáculos",
+          "outletGroup": "lanacion",
+          "category": "entertainment",
+          "sourceLang": "es",
+          "fetchedAt": "2026-12-29T02:02:27.666162+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 3,
+      "outletGroups": [
+        "franceinfo",
+        "lefigaro",
+        "lemonde"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "fr"
+      ],
+      "referenceTitle": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
+      "sources": [
+        {
+          "title": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
+          "sourceUrl": "https://www.lemonde.fr/culture/article/2026/12/27/la-maison-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_6825876_3246.html",
+          "snippet": "Après plusieurs années de discussions avec les héritiers de Charles de Gaulle, le ministère de la culture a obtenu le classement du domaine de la Boisserie, qui restera la propriété des trois petits-fils du général.",
+          "publishedRaw": "Sun, 27 Dec 2026 13:05:19 +0100",
+          "sourceName": "Le Monde Culture",
+          "outletGroup": "lemonde",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T02:02:30.019631+00:00"
+        },
+        {
+          "title": "Entre mémoire nationale et querelle familiale, la demeure du général de Gaulle, à Colombey-les-Deux-Églises, classée monument historique",
+          "sourceUrl": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/entre-memoire-nationale-et-querelle-familiale-la-demeure-du-general-de-gaulle-a-colombey-les-deux-eglises-classee-monument-historique_8319873.html#xtor=RSS-3-%5Bculture%5D",
+          "snippet": "Les héritiers ont accepté la proposition du gouvernement pour protéger la maison familiale de Haute-Marne qui abrite un morceau de l'histoire de France.",
+          "publishedRaw": "Mon, 28 Dec 2026 11:00:04 +0100",
+          "sourceName": "Franceinfo Culture",
+          "outletGroup": "franceinfo",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T02:02:30.320018+00:00"
+        },
+        {
+          "title": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
+          "sourceUrl": "https://www.lefigaro.fr/culture/patrimoine/charles-de-gaulle-la-maison-du-general-a-colombey-classee-monument-historique-20261227",
+          "snippet": "Le domaine de la Boisserie, en Haute-Marne, faisait jusqu’alors l’objet de tractations en vue de son rachat par l’État ou le département.",
+          "publishedRaw": "Sun, 27 Dec 2026 12:28:41 +0100",
+          "sourceName": "Le Figaro Culture",
+          "outletGroup": "lefigaro",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T02:02:30.515531+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "guardian",
+        "smithsonian"
+      ],
+      "categories": [
+        "curiosities"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+      "sources": [
+        {
+          "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+          "sourceUrl": "https://www.smithsonianmag.com/smart-news/archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-blooming-flowers-and-nymphs-at-the-gymnasium-where-aristotle-tutored-alexander-the-great-180990113/",
+          "snippet": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate",
+          "publishedRaw": "Wed, 23 Dec 2026 21:24:19 +0000",
+          "sourceName": "Smithsonian Smart News",
+          "outletGroup": "smithsonian",
+          "category": "curiosities",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:31.246041+00:00"
+        },
+        {
+          "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+          "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+          "snippet": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surv",
+          "publishedRaw": "Tue, 22 Dec 2026 11:19:18 GMT",
+          "sourceName": "The Guardian Science",
+          "outletGroup": "guardian",
+          "category": "curiosities",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:31.468634+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "bbc",
+        "guardian"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+      "sources": [
+        {
+          "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+          "snippet": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+          "publishedRaw": "Thu, 24 Dec 2026 03:00:39 GMT",
+          "sourceName": "BBC Entertainment & Arts",
+          "outletGroup": "bbc",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:24.923852+00:00"
+        },
+        {
+          "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
+          "sourceUrl": "https://www.theguardian.com/film/video/2026/dec/23/a-giant-of-american-cinema-the-life-of-clint-eastwood-video-obituary",
+          "snippet": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international stardom in Sergio Leone’s Man With No Name trilogy. His Hollywo",
+          "publishedRaw": "Wed, 23 Dec 2026 15:08:49 GMT",
+          "sourceName": "The Guardian Film",
+          "outletGroup": "guardian",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:26.214636+00:00"
+        },
+        {
+          "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+          "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+          "snippet": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a l",
+          "publishedRaw": "Wed, 23 Dec 2026 02:07:09 GMT",
+          "sourceName": "The Guardian Culture",
+          "outletGroup": "guardian",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:26.380277+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "thr",
+        "variety"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+      "sources": [
+        {
+          "title": "Craig Baldwin, Influential Collage and Experimental Filmmaker, Dies at 74",
+          "sourceUrl": "https://variety.com/2026/film/people-news/craig-baldwin-dead-collage-and-experimental-filmmaker-1236985376/",
+          "snippet": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74. “Craig Baldwin, our dear friend and comrade, died this morning in San Francisco after a long struggle with cancer,” read a statement shared to Baldwin’s Facebook page. “Craig was",
+          "publishedRaw": "Mon, 28 Dec 2026 23:40:48 +0000",
+          "sourceName": "Variety",
+          "outletGroup": "variety",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.110566+00:00"
+        },
+        {
+          "title": "Craig Baldwin, Influential Collage Filmmaker, Dies at 74",
+          "sourceUrl": "https://www.hollywoodreporter.com/movies/movie-news/craig-baldwin-dead-collage-filmmaker-found-footage-1236786546/",
+          "snippet": "Based in San Francisco, he employed found footage to make ‘Wild Gunman,’ ‘RocketKitKongoKit,’ ‘Tribulation 99’ and more.",
+          "publishedRaw": "Mon, 28 Dec 2026 22:38:42 +0000",
+          "sourceName": "The Hollywood Reporter",
+          "outletGroup": "thr",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.301745+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "deadline",
+        "thr"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
+      "sources": [
+        {
+          "title": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
+          "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/",
+          "snippet": "He played Private/Colonel Leslie Dancer on the mockumentary sitcom from 2015 to 2016.",
+          "publishedRaw": "Mon, 28 Dec 2026 22:59:41 +0000",
+          "sourceName": "The Hollywood Reporter",
+          "outletGroup": "thr",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.301698+00:00"
+        },
+        {
+          "title": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
+          "sourceUrl": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/",
+          "snippet": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from their Sunnyv",
+          "publishedRaw": "Mon, 28 Dec 2026 21:45:17 +0000",
+          "sourceName": "Deadline",
+          "outletGroup": "deadline",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.511523+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "deadline",
+        "variety"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
+      "sources": [
+        {
+          "title": "Eve Brenner, Voice Actress for ‘The Great Mouse Detective,’ Dies at 101",
+          "sourceUrl": "https://variety.com/2026/film/people-news/eve-brenner-dead-mouse-detective-1236985227/",
+          "snippet": "Eve Brenner, an actress who voiced the Mouse Queen in “The Great Mouse Detective” and appeared on “Star Trek: Voyager,” died Dec. 13 in Simi Valley, California, Interact Theatre Company confirmed on social media. She was 101. Born on Sept. 24, 1925, in New York City, Brenner had a decades-spanning career across film, t",
+          "publishedRaw": "Mon, 28 Dec 2026 20:15:10 +0000",
+          "sourceName": "Variety",
+          "outletGroup": "variety",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.110843+00:00"
+        },
+        {
+          "title": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
+          "sourceUrl": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+          "snippet": "Eve Brenner, a longtime film and TV character actor who voiced the Mouse Queen in Disney’s The Great Mouse Detective, recurred on FX’s Baskets and had scores of other screen and stage credits has died. She was 101. Interact Theater Company, of which Brenner was a longtime member, confirmed in an Instagram post that she",
+          "publishedRaw": "Mon, 28 Dec 2026 21:20:24 +0000",
+          "sourceName": "Deadline",
+          "outletGroup": "deadline",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.511875+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "franceinfo",
+        "lefigaro"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "fr"
+      ],
+      "referenceTitle": "Le film de super-héros \"Avengers: Doomsday\" écrase la concurrence au box-office nord-américain",
+      "sources": [
+        {
+          "title": "Le film de super-héros \"Avengers: Doomsday\" écrase la concurrence au box-office nord-américain",
+          "sourceUrl": "https://www.franceinfo.fr/culture/cinema/le-film-de-super-heros-avengers-doomsday-ecrase-la-concurrence-au-box-office-nord-americain_8346827.html#xtor=RSS-3-%5Bculture%5D",
+          "snippet": "Depuis sa sortie, le film a récolté 1,54 milliard de dollars au box-office mondial malgré des critiques peu élogieuses.",
+          "publishedRaw": "Mon, 28 Dec 2026 10:26:34 +0100",
+          "sourceName": "Franceinfo Culture",
+          "outletGroup": "franceinfo",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T02:02:30.320081+00:00"
+        },
+        {
+          "title": "Avengers - Doomsday écrase le box-office nord-américain, mais enregistre une baisse record en deuxième semaine",
+          "sourceUrl": "https://www.lefigaro.fr/cinema/avengers-doomsday-ecrase-le-box-office-nord-americain-mais-enregistre-une-baisse-record-en-deuxieme-semaine-20261228",
+          "snippet": "Le cinquième volet de la saga superhéroïque de Marvel atteint 1,5 milliard de dollars de recettes en douze jours d’exploitation. Il manquerait encore 1 milliard pour être rentable.",
+          "publishedRaw": "Mon, 28 Dec 2026 10:46:09 +0100",
+          "sourceName": "Le Figaro Culture",
+          "outletGroup": "lefigaro",
+          "category": "entertainment",
+          "sourceLang": "fr",
+          "fetchedAt": "2026-12-29T02:02:30.515360+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "billboard",
+        "variety"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
+      "sources": [
+        {
+          "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
+          "sourceUrl": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
+          "snippet": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by Mariah Carey’s inescapable “All I Want for Christmas Is You,” which racked up its 26th (non-consecutive) week at No. 1 on the […]",
+          "publishedRaw": "Mon, 28 Dec 2026 18:50:12 +0000",
+          "sourceName": "Variety",
+          "outletGroup": "variety",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.111235+00:00"
+        },
+        {
+          "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
+          "sourceUrl": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-take-me-home-4-christmas-no-1-rock-chart-1236414261/",
+          "snippet": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings.",
+          "publishedRaw": "Mon, 28 Dec 2026 22:56:47 +0000",
+          "sourceName": "Billboard",
+          "outletGroup": "billboard",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.908272+00:00"
+        },
+        {
+          "title": "Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News",
+          "sourceUrl": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027/",
+          "snippet": "Even though Christmas has passed, Queen of Christmas Mariah Carey continues to rule the charts, along with all the holiday classics we love from Wham!, Ariana Grande, Kelly Clarkson and more. Tetris Kelly: As the holidays come to a close, how did they shape our first 2027-dated chart? This is the Billboard Hot 100 top ",
+          "publishedRaw": "Mon, 28 Dec 2026 20:50:35 +0000",
+          "sourceName": "Billboard",
+          "outletGroup": "billboard",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.908591+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "folha",
+        "thr"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en",
+        "pt"
+      ],
+      "referenceTitle": "Marlin “Boots” Southerland, ‘Yellowstone’ Actor, Dies at 80",
+      "sources": [
+        {
+          "title": "Marlin “Boots” Southerland, ‘Yellowstone’ Actor, Dies at 80",
+          "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-news/marlin-boots-southerland-dead-yellowstone-actor-1236786491/",
+          "snippet": "In addition to appearing in several Westerns, Southerland also worked as a stuntman on 2012's 'The Hunger Games.'",
+          "publishedRaw": "Mon, 28 Dec 2026 21:28:40 +0000",
+          "sourceName": "The Hollywood Reporter",
+          "outletGroup": "thr",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.302256+00:00"
+        },
+        {
+          "title": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
+          "sourceUrl": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marlin-boots-southerland-que-viveu-vilao-em-yellowstone-aos-80.shtml",
+          "snippet": "O ator e dublê Marlin \"Boots\" Southerland, que interpretou o vilão Wade Morrow em \"Yellowstone\" , morreu aos 80 anos, na última sexta-feira (25). Sua filha, Tara Danielle, anunciou a morte no Facebook. Leia mais (12/28/2026 - 14h32)",
+          "publishedRaw": "28 Dec 2026 14:32:00 -0300",
+          "sourceName": "Folha Ilustrada",
+          "outletGroup": "folha",
+          "category": "entertainment",
+          "sourceLang": "pt",
+          "fetchedAt": "2026-12-29T02:02:29.660974+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "bbc",
+        "thr"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Notable deaths 2026",
+      "sources": [
+        {
+          "title": "Notable deaths 2026",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+          "snippet": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+          "publishedRaw": "Thu, 24 Dec 2026 00:09:06 GMT",
+          "sourceName": "BBC Entertainment & Arts",
+          "outletGroup": "bbc",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:24.923581+00:00"
+        },
+        {
+          "title": "Hollywood’s Most Notable Deaths of 2026",
+          "sourceUrl": "https://www.hollywoodreporter.com/lists/notable-deaths-2026-hollywood-entertainment/",
+          "snippet": "Dolly Parton, Clint Eastwood, Patrick Stewart, Catherine O’Hara, Tim Curry, James Van Der Beek, Robert Duvall, Eric Dane, James Tolkan and Michael Caine are among the entertainment legends the industry lost this year.",
+          "publishedRaw": "Mon, 28 Dec 2026 22:16:25 +0000",
+          "sourceName": "The Hollywood Reporter",
+          "outletGroup": "thr",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.301808+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "billboard",
+        "rollingstone"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "en"
+      ],
+      "referenceTitle": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
+      "sources": [
+        {
+          "title": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
+          "sourceUrl": "https://www.rollingstone.com/music/music-country/zac-brown-kendra-scott-break-up-1235684238/",
+          "snippet": "The country singer and jewelry designer got married in Greece in May",
+          "publishedRaw": "Mon, 28 Dec 2026 21:39:45 +0000",
+          "sourceName": "Rolling Stone",
+          "outletGroup": "rollingstone",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.670773+00:00"
+        },
+        {
+          "title": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
+          "sourceUrl": "https://www.billboard.com/music/country/zac-brown-kendra-scott-split-marriage-1236414079/",
+          "snippet": "The country singer and jewelry designer exchanged vows in Greece in May.",
+          "publishedRaw": "Mon, 28 Dec 2026 22:01:21 +0000",
+          "sourceName": "Billboard",
+          "outletGroup": "billboard",
+          "category": "entertainment",
+          "sourceLang": "en",
+          "fetchedAt": "2026-12-29T02:02:25.908496+00:00"
+        }
+      ]
+    },
+    {
+      "status": "verified",
+      "publishable": true,
+      "independentOutletCount": 2,
+      "outletGroups": [
+        "clarin",
+        "elpais"
+      ],
+      "categories": [
+        "entertainment"
+      ],
+      "languagesFound": [
+        "es"
+      ],
+      "referenceTitle": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
+      "sources": [
+        {
+          "title": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
+          "sourceUrl": "https://elpais.com/us/entretenimiento/2026-12-25/el-mejor-regalo-de-navidad-hilary-swank-se-convierte-en-madre-de-su-tercer-hijo-a-los-52-anos.html",
+          "snippet": "La actriz, que tuvo mellizos hace cuatro años, ha compartido la llegada de su nuevo bebé con una tierna imagen en redes sociales",
+          "publishedRaw": "Fri, 25 Dec 2026 20:03:37 GMT",
+          "sourceName": "El País Gente",
+          "outletGroup": "elpais",
+          "category": "entertainment",
+          "sourceLang": "es",
+          "fetchedAt": "2026-12-29T02:02:26.737905+00:00"
+        },
+        {
+          "title": "A los 52 años, Hilary Swank se convirtió en mamá por tercera vez y dijo que fue \"el mejor regalo de Navidad\"",
+          "sourceUrl": "https://www.clarin.com/espectaculos/52-anos-hilary-swank-convirtio-mama-tercera-vez-dijo-mejor-regalo-navidad_0_sRYr4thj3J.html",
+          "snippet": "La actriz no dio a conocer no el sexo ni el nombre del bebé, pero sí quiso compartir la noticia con una imagen de su flamante hijo en las redes sociales. A los 48 había tenido mellizos. La historia de una mujer con una infancia dura que logró ganar dos Oscar.",
+          "publishedRaw": "Sun, 27 Dec 2026 17:27:22 +0000",
+          "sourceName": "Clarín Espectáculos",
+          "outletGroup": "clarin",
+          "category": "entertainment",
+          "sourceLang": "es",
+          "fetchedAt": "2026-12-29T02:02:27.785450+00:00"
+        }
+      ]
+    }
+  ]
+}
