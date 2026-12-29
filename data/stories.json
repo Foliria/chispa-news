@@ -1,0 +1,454 @@
+{
+  "meta": {
+    "edition": "Edición Inaugural · Muestra Editorial",
+    "updatedAt": "2026-12-28T17:00:00Z",
+    "languages": ["es", "en", "pt", "fr"],
+    "note": "Historias editoriales de ejemplo diseñadas para validar la experiencia multilingüe y viral. Usa scripts/fetch_feeds.py para ingerir fuentes RSS reales con atribución."
+  },
+  "stories": [
+    {
+      "id": "shiba-cafe-kyoto",
+      "category": "pets",
+      "flag": "🇯🇵",
+      "countryCode": "JP",
+      "date": "2026-12-28",
+      "readMinutes": 2,
+      "featured": true,
+      "spotlight": false,
+      "shareScore": 98,
+      "tendernessScore": 99,
+      "image": "assets/images/shiba-cafe.jpg",
+      "sourceName": "Kyoto Morning Journal (ejemplo)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Shiba_Inu",
+      "baseReactions": { "love": 428, "aww": 612, "wow": 94, "paw": 530 },
+      "translations": {
+        "es": {
+          "country": "Japón",
+          "dateLabel": "28 dic 2026",
+          "imageAlt": "Un perro Shiba Inu sonriente con bufanda mostaza asomándose por la ventana de madera de una cafetería en Kioto",
+          "title": "El Shiba con bufanda que atiende la ventana de un café en Kioto y dispara las sonrisas del barrio",
+          "excerpt": "Cada mañana, a las ocho en punto, Kibo apoya sus patas en el alféizar de madera y recibe a los vecinos antes del primer expreso.",
+          "body": [
+            "En una calle tranquila al norte de Kioto, la fila para el café de filtro no empieza por el aroma a grano tostado, sino por una bufanda amarilla tejida a mano. Kibo, un Shiba Inu de cinco años, abre simbólicamente la ventanilla junto a su dueño y observa el paseo matutino con una sonrisa imperturbable.",
+            "Lo que nació como un gesto espontáneo para saludar a los ciclistas del barrio terminó convirtiéndose en una parada obligada de viajeros de todo el mundo. La cafetería incluso creó una tarjeta postal bilingüe cuyas ganancias se donan a refugios locales de perros mayores.",
+            "Su dueño insiste en una regla sagrada: cero flashes y máximo descanso. Si Kibo bosteza dos veces, cierra su turno y vuelve a su cojín junto a la barra."
+          ],
+          "shareHook": "La mejor bienvenida de turno matutino que vas a ver hoy.",
+          "tags": ["Perros", "Kioto", "Cafeterías", "Viral"]
+        },
+        "en": {
+          "country": "Japan",
+          "dateLabel": "Dec 28, 2026",
+          "imageAlt": "A smiling Shiba Inu dog wearing a mustard knit scarf peeking out of a wooden Kyoto coffee shop window",
+          "title": "The scarf-wearing Shiba running a Kyoto café window is brightening everyone’s morning commute",
+          "excerpt": "Every morning at eight sharp, Kibo rests his paws on the cedar sill and greets passersby before the first pour-over is served.",
+          "body": [
+            "On a quiet side street in northern Kyoto, the morning line forms not just for roasted coffee beans, but for a hand-knitted yellow scarf. Kibo, a five-year-old Shiba Inu, pops up at the wooden window beside his owner and greets cyclists with a steady, beaming grin.",
+            "What started as a simple neighborhood ritual quickly turned into a beloved stop for travelers from around the globe. The café even prints illustrated postcards of Kibo, donating every sale to local shelters caring for senior dogs.",
+            "His owner keeps one strict house rule: no flashes and plenty of naps. The moment Kibo yawns twice, his shift is officially over."
+          ],
+          "shareHook": "The sweetest morning shift greeting you will see today.",
+          "tags": ["Dogs", "Kyoto", "Cafés", "Viral"]
+        },
+        "pt": {
+          "country": "Japão",
+          "dateLabel": "28 dez 2026",
+          "imageAlt": "Um cão Shiba Inu sorridente usando cachecol mostarda na janela de madeira de uma cafeteria em Quioto",
+          "title": "O Shiba de cachecol que recebe clientes na janela de um café em Quioto conquistou a internet",
+          "excerpt": "Todas as manhãs às oito em ponto, Kibo apoia as patas no balcão de madeira e dá bom-dia ao bairro antes do primeiro café.",
+          "body": [
+            "Em uma rua tranquila ao norte de Quioto, a fila para o café coado não começa pelo aroma, mas por um cachecol amarelo feito à mão. Kibo, um Shiba Inu de cinco anos, abre simbolicamente a janela ao lado do tutor e acompanha o movimento com um sorriso inconfundível.",
+            "O que nasceu como um carinho espontâneo aos ciclistas locais virou parada obrigatória para viajantes. A cafeteria lançou até cartões-postais ilustrados cuja renda vai para abrigos de cães idosos.",
+            "A regra da casa é sagrada: nada de flash e muito descanso. Se Kibo bocejar duas vezes, o expediente acaba na hora."
+          ],
+          "shareHook": "A melhor recepção da manhã que você vai ver hoje.",
+          "tags": ["Cães", "Quioto", "Cafés", "Viral"]
+        },
+        "fr": {
+          "country": "Japon",
+          "dateLabel": "28 déc. 2026",
+          "imageAlt": "Un chien Shiba Inu souriant avec une écharpe moutarde penché à la fenêtre en bois d'un café de Kyoto",
+          "title": "Le Shiba en écharpe qui accueille les passants d’un café de Kyoto fait fondre tout le quartier",
+          "excerpt": "Chaque matin à huit heures précises, Kibo pose ses pattes sur le rebord en bois avant même le premier expresso.",
+          "body": [
+            "Dans une ruelle paisible au nord de Kyoto, la file d’attente ne se forme pas seulement pour le café filtre, mais pour une écharpe jaune tricotée main. Kibo, un Shiba Inu de cinq ans, s’installe à la fenêtre près de son maître et salue les cyclistes d’un grand sourire.",
+            "Ce petit rituel spontané est rapidement devenu une étape incontournable pour les voyageurs. Le café propose même des cartes postales dont les bénéfices soutiennent les refuges pour chiens seniors.",
+            "Une seule règle d’or : pas de flash et des siestes à volonté. Dès que Kibo bâille deux fois, sa journée est terminée."
+          ],
+          "shareHook": "Le meilleur accueil matinal que vous verrez aujourd’hui.",
+          "tags": ["Chiens", "Kyoto", "Cafés", "Viral"]
+        }
+      }
+    },
+    {
+      "id": "red-carpet-golden",
+      "category": "entertainment",
+      "flag": "🇨🇴",
+      "countryCode": "CO",
+      "date": "2026-12-27",
+      "readMinutes": 2,
+      "featured": false,
+      "spotlight": true,
+      "shareScore": 95,
+      "tendernessScore": 90,
+      "image": "assets/images/red-carpet-puppy.jpg",
+      "sourceName": "Festival Pop Notes (ejemplo)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Golden_Retriever",
+      "baseReactions": { "love": 318, "aww": 290, "wow": 245, "paw": 402 },
+      "translations": {
+        "es": {
+          "country": "Colombia",
+          "dateLabel": "27 dic 2026",
+          "imageAlt": "Un golden retriever sonriente con corbatín burdeos sentado en la alfombra roja durante un estreno de cine",
+          "title": "Un perro rescatado con corbatín de terciopelo se robó todos los flashes en la alfombra roja del estreno",
+          "excerpt": "Llegó como invitado sorpresa del elenco para promover la adopción responsable y terminó siendo el retrato más compartido de la noche.",
+          "body": [
+            "Cuando las luces del festival se encendieron y los fotógrafos esperaban a la protagonista del drama del año, un invitado inesperado caminó con total elegancia por el centro de la alfombra roja: Bruno, un golden retriever rescatado hace ocho meses.",
+            "Con su corbatín burdeos perfectamente ajustado, se sentó sin perder la calma y regaló la sonrisa más fotogénica de la gala. La campaña detrás del cameo logró multiplicar las solicitudes de adopción en menos de veinticuatro horas.",
+            "En redes sociales, el clip de apenas doce segundos ya supera cientos de miles de compartidos en español, inglés y portugués."
+          ],
+          "shareHook": "Ningún esmoquin pudo competir con ese corbatín burdeos.",
+          "tags": ["Farándula", "Alfombra roja", "Adopción", "Cine"]
+        },
+        "en": {
+          "country": "Colombia",
+          "dateLabel": "Dec 27, 2026",
+          "imageAlt": "A smiling golden retriever wearing a burgundy velvet bow tie sitting on a film premiere red carpet",
+          "title": "A rescued golden retriever in a velvet bow tie stole every camera flash on the premiere red carpet",
+          "excerpt": "Invited by the cast to spotlight pet adoption, he walked out with effortless poise and became the most shared photo of the night.",
+          "body": [
+            "As festival photographers awaited the lead actors of the season’s biggest premiere, an unexpected guest calmly claimed the center of the red carpet: Bruno, a golden retriever rescued just eight months ago.",
+            "Wearing a crisp burgundy bow tie, he paused, sat upright, and delivered the night’s warmest grin. The adoption drive behind his cameo saw shelter applications surge in less than twenty-four hours.",
+            "A twelve-second clip of his entrance has already crossed languages on messaging apps around the world."
+          ],
+          "shareHook": "No tuxedo stood a chance against that velvet bow tie.",
+          "tags": ["Celebrity", "Red carpet", "Adoption", "Film"]
+        },
+        "pt": {
+          "country": "Colômbia",
+          "dateLabel": "27 dez 2026",
+          "imageAlt": "Um golden retriever sorridente usando gravata-borboleta vinho no tapete vermelho de uma pré-estreia",
+          "title": "Um cão resgatado de gravata-borboleta roubou todos os flashes no tapete vermelho da estreia",
+          "excerpt": "Convidado pelo elenco para incentivar a adoção responsável, ele virou a foto mais compartilhada da noite.",
+          "body": [
+            "Quando os fotógrafos esperavam os protagonistas do filme do ano, um convidado inesperado tomou o centro do tapete vermelho com tranquilidade total: Bruno, um golden retriever resgatado há oito meses.",
+            "Com sua gravata-borboleta vinho impecável, ele sentou e abriu o sorriso mais fotogênico da gala. A campanha por trás da aparição multiplicou os pedidos de adoção em menos de um dia.",
+            "Em poucas horas, o vídeo de doze segundos virou favorito nos grupos de família em vários idiomas."
+          ],
+          "shareHook": "Nenhum smoking conseguiu competir com essa gravata-borboleta.",
+          "tags": ["Fama", "Tapete vermelho", "Adoção", "Cinema"]
+        },
+        "fr": {
+          "country": "Colombie",
+          "dateLabel": "27 déc. 2026",
+          "imageAlt": "Un golden retriever souriant portant un nœud papillon bordeaux sur le tapis rouge d'une avant-première",
+          "title": "Un chien sauvé en nœud papillon de velours vole la vedette à tout le tapis rouge",
+          "excerpt": "Invité surprise de l’équipe pour soutenir l’adoption animale, il est devenu le cliché le plus partagé de la soirée.",
+          "body": [
+            "Alors que les photographes attendaient la star du film de l’année, un invité inattendu a gagné le centre du tapis rouge avec une assurance folle : Bruno, un golden retriever recueilli huit mois plus tôt.",
+            "Paré d’un nœud papillon bordeaux, il a pris la pose avec un sourire radieux. Grâce à cette apparition, les demandes d’adoption auprès du refuge partenaire ont bondi en moins de vingt-quatre heures.",
+            "Sa courte vidéo traverse déjà les frontières et les fils d’actualité."
+          ],
+          "shareHook": "Aucun smoking ne fait le poids face à ce nœud papillon.",
+          "tags": ["People", "Tapis rouge", "Adoption", "Cinéma"]
+        }
+      }
+    },
+    {
+      "id": "capybara-yuzu-onsen",
+      "category": "pets",
+      "flag": "🇧🇷",
+      "countryCode": "BR",
+      "date": "2026-12-26",
+      "readMinutes": 2,
+      "featured": false,
+      "spotlight": false,
+      "shareScore": 94,
+      "tendernessScore": 96,
+      "image": "assets/images/capybara-onsen.jpg",
+      "sourceName": "Mundo Fauna Curiosa (ejemplo)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Capybara",
+      "baseReactions": { "love": 502, "aww": 489, "wow": 180, "paw": 610 },
+      "translations": {
+        "es": {
+          "country": "Brasil · Japón",
+          "dateLabel": "26 dic 2026",
+          "imageAlt": "Dos capibaras relajadas dentro de un baño termal de madera rodeadas de frutas de yuzu amarillas flotando",
+          "title": "La rutina de spa invernal de dos capibaras entre cítricos y vapor se convierte en el antídoto contra el estrés",
+          "excerpt": "Su expresión de paz absoluta flotando entre yuzus frescos dura apenas diez segundos en video, pero relaja a medio planeta.",
+          "body": [
+            "Si existiera un campeonato mundial de mantener la calma, las capibaras serían campeonas vitalicias. En esta tradición invernal inspirada en los baños de cítricos yuzu, el agua tibia ayuda a los animales a conservar el calor mientras disfrutan de un aroma revitalizante.",
+            "Los cuidadores destacan que todo se realiza a su propio ritmo: las puertas del estanque siempre quedan abiertas para que entren o salgan cuando quieran.",
+            "El retrato ya circula en cuatro idiomas con un mismo pie de foto: «Ojalá entrar al lunes con esta energía»."
+          ],
+          "shareHook": "El nivel de paz mental que todos queremos esta semana.",
+          "tags": ["Capibaras", "Animales", "Relax", "Invierno"]
+        },
+        "en": {
+          "country": "Brazil · Japan",
+          "dateLabel": "Dec 26, 2026",
+          "imageAlt": "Two relaxed capybaras soaking in a steaming wooden hot spring surrounded by floating yellow yuzu citrus fruits",
+          "title": "Two capybaras soaking in a steaming yuzu citrus bath have officially become the internet’s stress antidote",
+          "excerpt": "Their unbothered expression amid floating yellow citrus lasts seconds in a clip, yet instantly calms timelines everywhere.",
+          "body": [
+            "If unshakeable calm were an Olympic event, capybaras would retire undefeated. Inspired by winter citrus bath traditions, the warm cedar soak keeps them cozy in crisp air while yuzu fruits drift slowly past their noses.",
+            "Keepers note the bath is strictly optional: the pool edges stay gently sloped so the capybaras wander in and out whenever they please.",
+            "The photo is already bouncing between languages with the same caption: 'Bringing this exact energy into Monday.'"
+          ],
+          "shareHook": "The exact level of inner peace we all need this week.",
+          "tags": ["Capybaras", "Wildlife", "Calm", "Winter"]
+        },
+        "pt": {
+          "country": "Brasil · Japão",
+          "dateLabel": "26 dez 2026",
+          "imageAlt": "Duas capivaras tranquilas em um banho termal de madeira rodeadas por frutas cítricas yuzu flutuando",
+          "title": "O spa de inverno de duas capivaras com frutas cítricas virou o maior antídoto contra o estresse",
+          "excerpt": "A expressão de paz absoluta flutuando no vapor quente virou figurinha obrigatória para acalmar qualquer grupo.",
+          "body": [
+            "Se manter a calma fosse esporte mundial, as capivaras levariam ouro sem piscar. Inspirado na tradição dos banhos de inverno com yuzu, o tanque de água morna ajuda a aquecer os dias frios com um perfume leve de frutas cítricas.",
+            "Os cuidadores reforçam que elas entram e saem livremente, seguindo apenas o próprio ritmo.",
+            "A foto já corre o mundo em quatro idiomas com a mesma legenda: «Queria começar a semana com essa paz»."
+          ],
+          "shareHook": "O nível exato de paz mental que todo mundo merece.",
+          "tags": ["Capivaras", "Animais", "Relax", "Inverno"]
+        },
+        "fr": {
+          "country": "Brésil · Japon",
+          "dateLabel": "26 déc. 2026",
+          "imageAlt": "Deux capybaras détendus dans un bain chaud en bois entourés d'agrumes yuzu jaunes flottants",
+          "title": "Le bain d’hiver parfumé au yuzu de deux capybaras devient l’antidote anti-stress favori du web",
+          "excerpt": "Leur sérénité absolue au milieu de la vapeur chaude apaise instantanément tous les fils d’actualité.",
+          "body": [
+            "Si le calme olympien était une discipline, les capybaras seraient invaincus. Inspiré de la tradition hivernale des bains aux agrumes, ce bassin tiède en cèdre diffuse un doux parfum de yuzu par temps frais.",
+            "Les soigneurs rappellent que l’accès reste totalement libre : les animaux entrent et sortent au gré de leurs envies.",
+            "Le cliché voyage déjà dans quatre langues sous la même légende : « Objectif zen absolu pour la semaine. »"
+          ],
+          "shareHook": "Le niveau exact de sérénité qu’il nous faut cette semaine.",
+          "tags": ["Capybaras", "Animaux", "Zen", "Hiver"]
+        }
+      }
+    },
+    {
+      "id": "lisbon-baker-notes",
+      "category": "heartwarming",
+      "flag": "🇵🇹",
+      "countryCode": "PT",
+      "date": "2026-12-25",
+      "readMinutes": 3,
+      "featured": false,
+      "spotlight": false,
+      "shareScore": 91,
+      "tendernessScore": 98,
+      "image": "assets/images/lisbon-bakery.jpg",
+      "sourceName": "Crónicas de Barrio (ejemplo)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pastel_de_nata",
+      "baseReactions": { "love": 392, "aww": 544, "wow": 72, "paw": 64 },
+      "translations": {
+        "es": {
+          "country": "Portugal",
+          "dateLabel": "25 dic 2026",
+          "imageAlt": "Un panadero mayor sonriente en Lisboa entregando un pastel de nata tibio sobre un mostrador de mármol",
+          "title": "El panadero de Lisboa que deja un pastel de nata pagado por cada vecino que le cuenta una buena noticia",
+          "excerpt": "Lo que empezó con una pequeña pizarra de tiza frente al horno terminó llenando una pared entera de notas agradecidas en seis idiomas.",
+          "body": [
+            "A sus 72 años, Henrique decidió que el periódico de la mañana traía demasiadas preocupaciones. Así que puso una regla sencilla en su pequeña pastelería de azulejos azules: si alguien entraba con una noticia bonita —un examen aprobado, una visita esperada, un primer día de trabajo—, había un pastel de nata recién salido para celebrar.",
+            "Pronto, los propios clientes empezaron a dejar un euro extra para «pagar la siguiente sonrisa». Ahora el cuaderno junto a la caja guarda agradecimientos escritos en portugués, español, inglés, francés e italiano.",
+            "«El azúcar dura un minuto; que alguien celebre tu día contigo dura toda la semana», dice entre risas antes de volver al horno."
+          ],
+          "shareHook": "Historias que te devuelven las ganas de saludar a tus vecinos.",
+          "tags": ["Bondad", "Lisboa", "Panadería", "Comunidad"]
+        },
+        "en": {
+          "country": "Portugal",
+          "dateLabel": "Dec 25, 2026",
+          "imageAlt": "A warm smiling elderly baker in a Lisbon bakery handing a fresh golden custard tart across a marble counter",
+          "title": "The Lisbon baker who trades warm custard tarts for good news now keeps thank-you notes in six languages",
+          "excerpt": "It began with a tiny chalkboard by the oven and grew into a neighborhood ritual of paying joy forward.",
+          "body": [
+            "At 72, Henrique felt the morning headlines carried far too much gloom. So he set one cheerful house tradition in his tiled corner bakery: share one piece of good news—a passed exam, a safe flight, a kind neighbor—and celebrate with a warm pastel de nata.",
+            "Before long, regulars began tucking extra coins beside the register to sponsor the next celebration. A thick notebook on the counter now collects notes in six different languages.",
+            "'Sugar fades in minutes,' Henrique laughs. 'Someone smiling for your win stays all week.'"
+          ],
+          "shareHook": "The kind of story that makes you want to greet your neighbors.",
+          "tags": ["Kindness", "Lisbon", "Bakery", "Community"]
+        },
+        "pt": {
+          "country": "Portugal",
+          "dateLabel": "25 dez 2026",
+          "imageAlt": "Um padeiro idoso sorridente em Lisboa entregando um pastel de nata quentinho no balcão de mármore",
+          "title": "O padeiro de Lisboa que oferece pastel de nata para quem conta uma boa notícia encheu o caderno de gratidão",
+          "excerpt": "O que começou num quadro de giz virou uma corrente de gentileza com bilhetes em seis idiomas diferentes.",
+          "body": [
+            "Aos 72 anos, Henrique achou que os jornais da manhã traziam preocupação demais. Criou então uma regra doce na pequena padaria de azulejos: quem chegasse com uma boa novidade — uma prova vencida, um reencontro, um recomeço — ganhava um pastel de nata quentinho para brindar.",
+            "Logo os fregueses passaram a deixar moedas extras para pagar a próxima celebração. Hoje o caderno ao lado do caixa reúne agradecimentos escritos em seis idiomas.",
+            "«O doce dura um minuto; saber que alguém torceu por você dura a semana inteira», resume ele sorrindo."
+          ],
+          "shareHook": "Daquelas histórias que aquecem o peito logo de manhã.",
+          "tags": ["Gentileza", "Lisboa", "Padaria", "Comunidade"]
+        },
+        "fr": {
+          "country": "Portugal",
+          "dateLabel": "25 déc. 2026",
+          "imageAlt": "Un boulanger lisboète âgé et souriant tendant un pastel de nata tout chaud sur un comptoir en marbre",
+          "title": "Le boulanger de Lisbonne qui offre un pastel de nata contre une bonne nouvelle collectionne les mercis en six langues",
+          "excerpt": "Né sur une petite ardoise devant le four, ce rituel de quartier unit habitants et voyageurs autour de la joie partagée.",
+          "body": [
+            "À 72 ans, Henrique trouvait l’actualité matinale un peu trop sombre. Dans sa boulangerie aux azulejos bleus, il a donc lancé une règle simple : partagez une bonne nouvelle et célébrez-la avec un pastel de nata tiède.",
+            "Très vite, les habitués ont commencé à laisser un euro de côté pour offrir la prochaine gourmandise. Le carnet près de la caisse déborde désormais de mots tendres dans six langues.",
+            "« Le sucre disparaît vite, mais la joie d’être félicité dure toute la semaine », confie-t-il en souriant."
+          ],
+          "shareHook": "Le genre d’histoire qui redonne envie de sourire à ses voisins.",
+          "tags": ["Générosité", "Lisbonne", "Boulangerie", "Quartier"]
+        }
+      }
+    },
+    {
+      "id": "floating-canal-bookshop",
+      "category": "curiosities",
+      "flag": "🇳🇱",
+      "countryCode": "NL",
+      "date": "2026-12-24",
+      "readMinutes": 2,
+      "featured": false,
+      "spotlight": false,
+      "shareScore": 89,
+      "tendernessScore": 84,
+      "image": "assets/images/floating-bookshop.jpg",
+      "sourceName": "Atlas Curioso (ejemplo)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Barge",
+      "baseReactions": { "love": 276, "aww": 198, "wow": 438, "paw": 38 },
+      "translations": {
+        "es": {
+          "country": "Países Bajos",
+          "dateLabel": "24 dic 2026",
+          "imageAlt": "Una librería flotante de madera repleta de libros vintage, plantas y faroles cálidos en un canal europeo al atardecer",
+          "title": "Una barcaza convertida en librería flotante intercambia libros en cuatro idiomas según el muelle donde amarra",
+          "excerpt": "Con faroles de latón y estanterías llenas de plantas, el barco navega cada fin de semana creando clubes de lectura improvisados.",
+          "body": [
+            "En lugar de esperar clientes detrás de una vitrina fija, esta pequeña librería de madera leva anclas cada viernes y se mueve despacio entre distintos puentes de los canales. Su catálogo es igual de viajero: novelas usadas en inglés, español, francés y neerlandés conviven bajo toldos de lino.",
+            "Los lectores pueden traer un ejemplar que ya hayan disfrutado y llevarse otro sin importar el idioma, dejando una nota corta en la primera página para quien lo abra después.",
+            "Al caer la tarde, el reflejo de sus lámparas sobre el agua convierte cada parada en la postal favorita del barrio."
+          ],
+          "shareHook": "Un plan soñado para perder la noción del tiempo junto al agua.",
+          "tags": ["Curiosidades", "Libros", "Viajes", "Canales"]
+        },
+        "en": {
+          "country": "Netherlands",
+          "dateLabel": "Dec 24, 2026",
+          "imageAlt": "A wooden floating bookshop barge overflowing with vintage books, greenery, and glowing brass lanterns along a European canal",
+          "title": "This floating canal bookshop swaps stories in four languages depending on which bridge it docks beside",
+          "excerpt": "Lit by brass lanterns and framed by potted herbs, the wooden barge sparks pop-up reading clubs every weekend.",
+          "body": [
+            "Instead of waiting behind a fixed storefront, this timber bookshop drifts to a fresh canal bridge every Friday morning. Its shelves are just as nomadic, mixing secondhand paperbacks in English, Spanish, French, and Dutch.",
+            "Visitors are encouraged to trade a favorite read and tuck a brief note inside the cover for whoever picks it up next.",
+            "When evening settles and lanterns glow across the water, each mooring turns into the neighborhood’s coziest postcard."
+          ],
+          "shareHook": "A dream stop for anyone who loves books and quiet canals.",
+          "tags": ["Curiosities", "Books", "Travel", "Canals"]
+        },
+        "pt": {
+          "country": "Países Baixos",
+          "dateLabel": "24 dez 2026",
+          "imageAlt": "Uma livraria flutuante de madeira cheia de livros antigos, plantas e lanternas acesas em um canal europeu",
+          "title": "Uma barcaça transformada em livraria flutuante troca histórias em quatro idiomas a cada ponte onde atraca",
+          "excerpt": "Com lanternas de latão e vasos verdes, o barco cria clubes de leitura improvisados todos os fins de semana.",
+          "body": [
+            "Em vez de esperar leitores numa loja fixa, esta livraria de madeira muda de ponte toda sexta-feira. As prateleiras acompanham o espírito viajante, reunindo títulos usados em quatro idiomas.",
+            "Quem passa pode trocar um livro já lido e deixar um pequeno recado na primeira página para o próximo leitor.",
+            "Ao entardecer, o reflexo das luzes na água transforma cada parada em cartão-postal."
+          ],
+          "shareHook": "Um lugar dos sonhos para quem ama livros e passeios tranquilos.",
+          "tags": ["Curiosidades", "Livros", "Viagem", "Canais"]
+        },
+        "fr": {
+          "country": "Pays-Bas",
+          "dateLabel": "24 déc. 2026",
+          "imageAlt": "Une péniche-librairie en bois débordant de livres anciens, de plantes et de lanternes chaudes sur un canal",
+          "title": "Cette péniche-librairie échange des romans en quatre langues au fil des ponts où elle s’amarre",
+          "excerpt": "Éclairée par des lanternes en laiton, l’embarcation improvise des clubs de lecture chaque week-end.",
+          "body": [
+            "Au lieu de rester derrière une vitrine fixe, cette petite librairie en bois lève l’ancre chaque vendredi vers un nouveau quai. Ses rayons voyagent eux aussi, mêlant poches d’occasion en quatre langues.",
+            "Les lecteurs échangent librement leurs coups de cœur en glissant un petit mot sur la première page pour le lecteur suivant.",
+            "Au crépuscule, les reflets des lampes sur le canal transforment chaque escale en carte postale vivante."
+          ],
+          "shareHook": "L’escale rêvée pour les amoureux de livres et de canaux.",
+          "tags": ["Curiosités", "Livres", "Voyage", "Canaux"]
+        }
+      }
+    },
+    {
+      "id": "violin-cat-plaza",
+      "category": "heartwarming",
+      "flag": "🇦🇷",
+      "countryCode": "AR",
+      "date": "2026-12-23",
+      "readMinutes": 2,
+      "featured": false,
+      "spotlight": false,
+      "shareScore": 93,
+      "tendernessScore": 97,
+      "image": "assets/images/violin-cat.jpg",
+      "sourceName": "Postales Urbanas (ejemplo)",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Tabby_cat",
+      "baseReactions": { "love": 460, "aww": 598, "wow": 115, "paw": 512 },
+      "translations": {
+        "es": {
+          "country": "Argentina",
+          "dateLabel": "23 dic 2026",
+          "imageAlt": "Un gato atigrado naranja dormido placenteramente dentro de un estuche de violín de terciopelo burdeos en una plaza soleada de Buenos Aires",
+          "title": "Un gato naranja eligió el estuche abierto de un violinista callejero como su cama oficial de concierto",
+          "excerpt": "El público ya no solo aplaude cada tango: deja las monedas con cuidado alrededor para no despertar al crítico musical más dormilón.",
+          "body": [
+            "Cada tarde soleada bajo los árboles de una plaza porteña, en cuanto suena el primer compás, un gato atigrado cruza los adoquines con absoluta puntualidad y se enrosca sobre el terciopelo burdeos del estuche abierto.",
+            "El músico asegura que el felino funciona como el mejor director de sala imaginable: si una melodía es demasiado rápida, abre un ojo en señal de protesta; si el tango es suave, ronronea hasta el final del repertorio.",
+            "Las monedas ahora se depositan en un platito aparte junto al borde para no interrumpir la siesta del pequeño invitado de honor."
+          ],
+          "shareHook": "Nadie en esa plaza se atreve a interrumpir una siesta tan seria.",
+          "tags": ["Gatos", "Música", "Buenos Aires", "Ternura"]
+        },
+        "en": {
+          "country": "Argentina",
+          "dateLabel": "Dec 23, 2026",
+          "imageAlt": "An orange tabby cat curled up fast asleep inside an open burgundy velvet violin case in a sunny Buenos Aires square",
+          "title": "An orange tabby claimed a street violinist’s open case as the coziest front-row nap spot in Buenos Aires",
+          "excerpt": "Crowds now place coins quietly beside the velvet so nobody wakes the square’s sleepiest music critic.",
+          "body": [
+            "Every sunny afternoon beneath the plaza trees, the moment the first note echoes across the cobblestones, a local orange tabby strolls over and curls snugly into the burgundy velvet violin case.",
+            "The violinist jokes that the cat is his toughest reviewer: brisk passages earn a single skeptical blink, while gentle tangos trigger a deep, contented purr.",
+            "Passersby now tuck tips into a small brass dish on the ground so the honored guest can finish his nap undisturbed."
+          ],
+          "shareHook": "Nobody in the square dares disturb a nap this serious.",
+          "tags": ["Cats", "Music", "Buenos Aires", "Sweet"]
+        },
+        "pt": {
+          "country": "Argentina",
+          "dateLabel": "23 dez 2026",
+          "imageAlt": "Um gato laranja dormindo enrolado dentro de um estojo aberto de violino de veludo vinho em uma praça ensolarada",
+          "title": "Um gato laranja adotou o estojo aberto de um violinista de rua como camarote oficial da soneca",
+          "excerpt": "A plateia deposita as moedas bem devagar ao lado para não acordar o crítico musical mais preguiçoso da praça.",
+          "body": [
+            "Toda tarde de sol sob as árvores da praça, assim que surge o primeiro acorde, um gato laranja cruza os paralelepípedos e se aconchega no veludo vinho do estojo aberto.",
+            "O músico brinca dizendo que ele é seu crítico mais exigente: se a melodia acelera demais, abre um olho; se o tango é suave, ronrona até o fim.",
+            "Hoje as moedas ficam em um pratinho separado para não atrapalhar o sono do ilustre convidado."
+          ],
+          "shareHook": "Ninguém nessa praça tem coragem de interromper uma soneca dessas.",
+          "tags": ["Gatos", "Música", "Buenos Aires", "Fofura"]
+        },
+        "fr": {
+          "country": "Argentine",
+          "dateLabel": "23 déc. 2026",
+          "imageAlt": "Un chat roux tigré endormi dans un étui à violon en velours bordeaux ouvert sur une place ensoleillée de Buenos Aires",
+          "title": "Un chat roux a élu l’étui ouvert d’un violoniste de rue meilleur coin sieste de Buenos Aires",
+          "excerpt": "Les passants glissent désormais les pièces dans une petite coupelle voisine pour ne pas réveiller le mélomane endormi.",
+          "body": [
+            "Chaque après-midi ensoleillé sous les arbres, dès les premières notes, un chat roux traverse les pavés d’un pas tranquille et se love dans le velours bordeaux de l’étui.",
+            "Le violoniste s’amuse à dire qu’il tient là son critique le plus exigeant : un tempo trop vif mérite un regard curieux, tandis qu’un tango doux déclenche des ronrons jusqu’au salut final.",
+            "Le public dépose désormais la monnaie à côté pour préserver la sieste sacrée de l’invité d’honneur."
+          ],
+          "shareHook": "Personne sur la place n’oserait troubler une sieste aussi sérieuse.",
+          "tags": ["Chats", "Musique", "Buenos Aires", "Douceur"]
+        }
+      }
+    }
+  ]
+}

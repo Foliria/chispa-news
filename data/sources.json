@@ -1,0 +1,35 @@
+{
+  "description": "Fuentes RSS públicas iniciales sugeridas para agregación ética con atribución y enlace al original.",
+  "feeds": [
+    {
+      "name": "Good News Network",
+      "category": "heartwarming",
+      "lang": "en",
+      "url": "https://www.goodnewsnetwork.org/feed/"
+    },
+    {
+      "name": "Sunny Skyz",
+      "category": "heartwarming",
+      "lang": "en",
+      "url": "https://www.sunnyskyz.com/rss_te.php"
+    },
+    {
+      "name": "Atlas Obscura",
+      "category": "curiosities",
+      "lang": "en",
+      "url": "https://www.atlasobscura.com/feeds/latest"
+    },
+    {
+      "name": "BBC Entertainment",
+      "category": "entertainment",
+      "lang": "en",
+      "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+    },
+    {
+      "name": "The Dodo (via Google News RSS example)",
+      "category": "pets",
+      "lang": "en",
+      "url": "https://news.google.com/rss/search?q=cute+pet+rescue+story&hl=en-US&gl=US&ceid=US:en"
+    }
+  ]
+}
