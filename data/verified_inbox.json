@@ -3,7 +3,12 @@
   "policy": {
     "minIndependentOutlets": 2,
     "noInvention": true,
-    "note": "SOLO contiene hechos confirmados por al menos 2 medios independientes (distinto outletGroup). Todo titular, fragmento e imagen proviene literalmente de los RSS originales."
+    "readingLanguages": [
+      "es",
+      "en",
+      "pt",
+      "fr"
+    ]
   },
   "stats": {
     "feedsOk": 38,
@@ -39,7 +44,7 @@
         {
           "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
           "sourceUrl": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
-          "snippet": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day. “Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their histo",
+          "snippet": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day.",
           "imageUrl": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Paramount-Pictures-Invites-you-to-an-Exclusive-Presentation-Highlighting-its-Upcoming-Slate-1000.jpg",
           "publishedRaw": "Tue, 29 Dec 2026 01:33:36 +0000",
           "publishedIso": "2026-12-29T01:33:36+00:00",
@@ -47,7 +52,25 @@
           "outletGroup": "variety",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.180485+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.180485+00:00",
+          "translations": {
+            "es": {
+              "title": "David Ellison elogia el estreno récord de «Harry Potter» en HBO: «Es testimonio de la magia perdurable» del mundo de J. K. Rowling",
+              "snippet": "El presidente y director ejecutivo de Skydance, David Ellison, aplaudió la audiencia récord que reunió la serie de «Harry Potter» de HBO tras estrenar sus dos primeros episodios el día de Navidad."
+            },
+            "en": {
+              "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+              "snippet": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day."
+            },
+            "pt": {
+              "title": "David Ellison elogia estreia recorde de “Harry Potter” na HBO: “É prova da magia duradoura” do universo de J.K. Rowling",
+              "snippet": "O presidente e CEO da Skydance, David Ellison, comemorou a audiência recorde conquistada pela série de “Harry Potter” da HBO após a estreia de seus dois primeiros episódios no dia de Natal."
+            },
+            "fr": {
+              "title": "David Ellison salue le lancement record de la série « Harry Potter » sur HBO : « Un témoignage de la magie durable » de l’univers de J. K. Rowling",
+              "snippet": "Le président-directeur général de Skydance, David Ellison, a salué les audiences record enregistrées par la série « Harry Potter » de HBO après la diffusion de ses deux premiers épisodes le jour de Noël."
+            }
+          }
         },
         {
           "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
@@ -60,12 +83,30 @@
           "outletGroup": "thr",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.328144+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.328144+00:00",
+          "translations": {
+            "es": {
+              "title": "David Ellison elogia a la serie de «Harry Potter» por lograr «el mayor estreno de una serie» en la historia de HBO Max",
+              "snippet": "La nueva adaptación televisiva de los libros de J. K. Rowling estrenó sus dos primeros episodios el 25 de diciembre."
+            },
+            "en": {
+              "title": "David Ellison Praises ‘Harry Potter’ Show for “Biggest Series Premiere” in HBO Max History",
+              "snippet": "The new TV adaptation of J.K. Rowling’s books debuted its first two episodes on Dec. 25."
+            },
+            "pt": {
+              "title": "David Ellison elogia série de “Harry Potter” pela “maior estreia de série” da história da HBO Max",
+              "snippet": "A nova adaptação televisiva dos livros de J.K. Rowling estreou seus dois primeiros episódios em 25 de dezembro."
+            },
+            "fr": {
+              "title": "David Ellison félicite la série « Harry Potter » pour le « plus grand démarrage d’une série » de l’histoire de HBO Max",
+              "snippet": "La nouvelle adaptation télévisée des romans de J. K. Rowling a dévoilé ses deux premiers épisodes le 25 décembre."
+            }
+          }
         },
         {
           "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
           "sourceUrl": "https://deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392/",
-          "snippet": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the TV series and everyone involved with it.",
+          "snippet": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the…",
           "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/David-Ellison-Harry-Potter.jpg",
           "publishedRaw": "Mon, 28 Dec 2026 23:44:14 +0000",
           "publishedIso": "2026-12-28T23:44:14+00:00",
@@ -73,7 +114,25 @@
           "outletGroup": "deadline",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.511765+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.511765+00:00",
+          "translations": {
+            "es": {
+              "title": "David Ellison celebra el éxito del debut televisivo de «Harry Potter»: «No puedo esperar a que vean el resto de la temporada»",
+              "snippet": "Tras conocerse las cifras récord de audiencia del estreno navideño de «Harry Potter y la piedra filosofal», el CEO de Skydance, David Ellison, felicitó efusivamente en redes sociales a todo el equipo de la serie."
+            },
+            "en": {
+              "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
+              "snippet": "The corporate headmaster is pretty stoked over the boy wizard’s opening trick. After record breaking viewership numbers dropped for the Christmas Day debuting Harry Potter and the Philosopher’s Stone, Skydance CEO David Ellison took to social media today to effusively praise the…"
+            },
+            "pt": {
+              "title": "David Ellison comemora sucesso da estreia da série de “Harry Potter”: “Mal posso esperar para que vejam o resto da temporada”",
+              "snippet": "Após os números recordes de audiência da estreia natalina de “Harry Potter e a Pedra Filosofal”, o CEO da Skydance, David Ellison, foi às redes sociais elogiar efusivamente a série e toda a equipe envolvida."
+            },
+            "fr": {
+              "title": "David Ellison salue le succès du lancement télévisé de « Harry Potter » : « J’ai hâte que vous découvriez la suite de la saison »",
+              "snippet": "Après les audiences record enregistrées le jour de Noël par « Harry Potter à l’école des sorciers », le PDG de Skydance, David Ellison, a chaleureusement félicité la série et ses équipes sur les réseaux sociaux."
+            }
+          }
         },
         {
           "title": "Harry Potter: el estreno de la serie fue el más visto de la historia de HBO Max y superó todas las expectativas",
@@ -86,9 +145,45 @@
           "outletGroup": "lanacion",
           "category": "entertainment",
           "sourceLang": "es",
-          "fetchedAt": "2026-12-29T12:38:42.258649+00:00"
+          "fetchedAt": "2026-12-29T12:38:42.258649+00:00",
+          "translations": {
+            "es": {
+              "title": "Harry Potter: el estreno de la serie fue el más visto de la historia de HBO Max y superó todas las expectativas",
+              "snippet": "La nueva adaptación de las novelas de J. K. Rowling podría superar el récord de la última temporada de Game of Thrones, la más vista de la señal"
+            },
+            "en": {
+              "title": "Harry Potter: The series premiere became the most-watched in HBO Max history and exceeded all expectations",
+              "snippet": "The new adaptation of J.K. Rowling’s novels could surpass the record set by the final season of Game of Thrones, the network’s most-watched title."
+            },
+            "pt": {
+              "title": "Harry Potter: estreia da série foi a mais vista da história da HBO Max e superou todas as expectativas",
+              "snippet": "A nova adaptação dos romances de J.K. Rowling pode superar o recorde da última temporada de Game of Thrones, a mais assistida da emissora."
+            },
+            "fr": {
+              "title": "Harry Potter : le lancement de la série a été le plus regardé de l’histoire de HBO Max et a dépassé toutes les attentes",
+              "snippet": "La nouvelle adaptation des romans de J. K. Rowling pourrait battre le record de la dernière saison de Game of Thrones, la plus suivie de la chaîne."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Harry Potter: el estreno de la serie fue el más visto de la historia de HBO Max y superó todas las expectativas",
+          "snippet": "La nueva adaptación de las novelas de J. K. Rowling podría superar el récord de la última temporada de Game of Thrones, la más vista de la señal"
+        },
+        "en": {
+          "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+          "snippet": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day."
+        },
+        "pt": {
+          "title": "David Ellison elogia estreia recorde de “Harry Potter” na HBO: “É prova da magia duradoura” do universo de J.K. Rowling",
+          "snippet": "O presidente e CEO da Skydance, David Ellison, comemorou a audiência recorde conquistada pela série de “Harry Potter” da HBO após a estreia de seus dois primeiros episódios no dia de Natal."
+        },
+        "fr": {
+          "title": "David Ellison salue le lancement record de la série « Harry Potter » sur HBO : « Un témoignage de la magie durable » de l’univers de J. K. Rowling",
+          "snippet": "Le président-directeur général de Skydance, David Ellison, a salué les audiences record enregistrées par la série « Harry Potter » de HBO après la diffusion de ses deux premiers épisodes le jour de Noël."
+        }
+      }
     },
     {
       "id": "louis-garrel-epris-d-italie-a-l-affiche-des-nouveaux-films-de-na",
@@ -122,7 +217,25 @@
           "outletGroup": "lemonde",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:44.432838+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.432838+00:00",
+          "translations": {
+            "es": {
+              "title": "Louis Garrel, enamorado de Italia, protagoniza las nuevas películas de Nanni Moretti y Marco Bellocchio",
+              "snippet": "Muy apreciado al otro lado de los Alpes, el actor actúa en «Les Cœurs affamés», en cines el 30 de diciembre, y en «Falcon», prevista para la primavera de 2027."
+            },
+            "en": {
+              "title": "Louis Garrel, enamored with Italy, stars in the new films by Nanni Moretti and Marco Bellocchio",
+              "snippet": "Widely admired across the Alps, the actor stars in “Les Cœurs affamés,” opening December 30, and “Falcon,” expected in spring 2027."
+            },
+            "pt": {
+              "title": "Louis Garrel, apaixonado pela Itália, estrela os novos filmes de Nanni Moretti e Marco Bellocchio",
+              "snippet": "Muito querido do outro lado dos Alpes, o ator estrela “Les Cœurs affamés”, em cartaz a partir de 30 de dezembro, e “Falcon”, previsto para a primavera europeia de 2027."
+            },
+            "fr": {
+              "title": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
+              "snippet": "Très apprécié de l’autre côté des Alpes, l’acteur joue dans « Les Cœurs affamés », en salle le 30 décembre, et « Falcon », qui devrait être prêt au printemps 2027."
+            }
+          }
         },
         {
           "title": "Les Cœurs affamés, une romance tendre, joyeuse et mélancolique signée Nanni Moretti",
@@ -135,7 +248,25 @@
           "outletGroup": "lefigaro",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:45.006159+00:00"
+          "fetchedAt": "2026-12-29T12:38:45.006159+00:00",
+          "translations": {
+            "es": {
+              "title": "«Les Cœurs affamés», un romance tierno, alegre y melancólico dirigido por Nanni Moretti",
+              "snippet": "CRÍTICA — El director italiano dirige a Louis Garrel y Jasmine Trinca como amantes apasionados. Probablemente su película menos nostálgica."
+            },
+            "en": {
+              "title": "“Les Cœurs affamés,” a tender, joyful, and melancholic romance directed by Nanni Moretti",
+              "snippet": "REVIEW — The Italian filmmaker casts Louis Garrel and Jasmine Trinca as passionate lovers in what may be his least nostalgic film."
+            },
+            "pt": {
+              "title": "“Les Cœurs affamés”, um romance terno, alegre e melancólico assinado por Nanni Moretti",
+              "snippet": "CRÍTICA — O cineasta italiano dirige Louis Garrel e Jasmine Trinca como amantes apaixonados, provavelmente em seu filme menos nostálgico."
+            },
+            "fr": {
+              "title": "Les Cœurs affamés, une romance tendre, joyeuse et mélancolique signée Nanni Moretti",
+              "snippet": "CRITIQUE - Le réalisateur italien met en scène Louis Garrel et Jasmine Trinca en amants passionnés. Sans doute son film le moins nostalgique."
+            }
+          }
         },
         {
           "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
@@ -148,7 +279,25 @@
           "outletGroup": "lemonde",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:44.433169+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.433169+00:00",
+          "translations": {
+            "es": {
+              "title": "En «Les Cœurs affamés», Nanni Moretti retoma la fantasía y se entrega por completo a las emociones",
+              "snippet": "En su nueva película, el cineasta italiano narra durante casi veinte años un amor que nunca termina de concretarse entre Matteo (Louis Garrel), librero en Roma, y Greta (Jasmine Trinca), actriz."
+            },
+            "en": {
+              "title": "In “Les Cœurs affamés,” Nanni Moretti reconnects with whimsy and brims with emotion",
+              "snippet": "In his new film, the Italian director chronicles a nearly twenty-year love story that never quite comes to pass between Matteo (Louis Garrel), a Rome bookseller, and Greta (Jasmine Trinca), an actress."
+            },
+            "pt": {
+              "title": "Em “Les Cœurs affamés”, Nanni Moretti reencontra a fantasia em um filme repleto de sentimentos",
+              "snippet": "Em seu novo longa, o cineasta italiano acompanha ao longo de quase vinte anos um amor que nunca chega a se concretizar entre Matteo (Louis Garrel), livreiro em Roma, e Greta (Jasmine Trinca), atriz."
+            },
+            "fr": {
+              "title": "Dans « Les Cœurs affamés », Nanni Moretti renoue avec la fantaisie en faisant le plein de sentiments",
+              "snippet": "Le cinéaste italien livre, dans son nouveau film, le récit sur près de vingt ans d’un amour qui n’adviendra jamais vraiment, entre Matteo (Louis Garrel), libraire à Rome, et Greta (Jasmine Trinca), comédienne."
+            }
+          }
         },
         {
           "title": "\"Les Cœurs affamés\" : Nanni Moretti de retour avec une comédie romantique enflammée portée par Louis Garrel",
@@ -161,9 +310,45 @@
           "outletGroup": "franceinfo",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:44.713310+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.713310+00:00",
+          "translations": {
+            "es": {
+              "title": "«Les Cœurs affamés»: Nanni Moretti regresa con una comedia romántica apasionada protagonizada por Louis Garrel",
+              "snippet": "El director italiano vuelve a la ficción pura para contar una historia de amor marcada por desencuentros."
+            },
+            "en": {
+              "title": "“Les Cœurs affamés”: Nanni Moretti returns with a fiery romantic comedy led by Louis Garrel",
+              "snippet": "The Italian director returns to pure fiction to tell a love story shaped by missed encounters."
+            },
+            "pt": {
+              "title": "“Les Cœurs affamés”: Nanni Moretti retorna com uma comédia romântica intensa estrelada por Louis Garrel",
+              "snippet": "O diretor italiano volta à ficção pura para narrar uma história de amor feita de desencontros."
+            },
+            "fr": {
+              "title": "\"Les Cœurs affamés\" : Nanni Moretti de retour avec une comédie romantique enflammée portée par Louis Garrel",
+              "snippet": "Le réalisateur italien revient à la fiction pure pour nous raconter une histoire d'amour faite de rendez-vous manqués."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Louis Garrel, enamorado de Italia, protagoniza las nuevas películas de Nanni Moretti y Marco Bellocchio",
+          "snippet": "Muy apreciado al otro lado de los Alpes, el actor actúa en «Les Cœurs affamés», en cines el 30 de diciembre, y en «Falcon», prevista para la primavera de 2027."
+        },
+        "en": {
+          "title": "Louis Garrel, enamored with Italy, stars in the new films by Nanni Moretti and Marco Bellocchio",
+          "snippet": "Widely admired across the Alps, the actor stars in “Les Cœurs affamés,” opening December 30, and “Falcon,” expected in spring 2027."
+        },
+        "pt": {
+          "title": "Louis Garrel, apaixonado pela Itália, estrela os novos filmes de Nanni Moretti e Marco Bellocchio",
+          "snippet": "Muito querido do outro lado dos Alpes, o ator estrela “Les Cœurs affamés”, em cartaz a partir de 30 de dezembro, e “Falcon”, previsto para a primavera europeia de 2027."
+        },
+        "fr": {
+          "title": "Louis Garrel, épris d’Italie, à l’affiche des nouveaux films de Nanni Moretti et de Marco Bellocchio",
+          "snippet": "Très apprécié de l’autre côté des Alpes, l’acteur joue dans « Les Cœurs affamés », en salle le 30 décembre, et « Falcon », qui devrait être prêt au printemps 2027."
+        }
+      }
     },
     {
       "id": "entre-memoire-nationale-et-querelle-familiale-la-demeure-du-gene",
@@ -197,7 +382,25 @@
           "outletGroup": "franceinfo",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:44.713418+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.713418+00:00",
+          "translations": {
+            "es": {
+              "title": "Entre memoria nacional y disputa familiar, la residencia del general De Gaulle en Colombey-les-Deux-Églises es declarada monumento histórico",
+              "snippet": "Los herederos aceptaron la propuesta del Gobierno para proteger la casa familiar en Alto Marne, que resguarda una parte clave de la historia de Francia."
+            },
+            "en": {
+              "title": "Between national memory and family dispute, General de Gaulle’s residence in Colombey-les-Deux-Églises is listed as a historic monument",
+              "snippet": "The heirs accepted the government’s proposal to protect the Haute-Marne family home that preserves a piece of French history."
+            },
+            "pt": {
+              "title": "Entre memória nacional e disputa familiar, a residência do general De Gaulle em Colombey-les-Deux-Églises é tombada como monumento histórico",
+              "snippet": "Os herdeiros aceitaram a proposta do governo para proteger a casa da família em Haute-Marne, que guarda parte da história da França."
+            },
+            "fr": {
+              "title": "Entre mémoire nationale et querelle familiale, la demeure du général de Gaulle, à Colombey-les-Deux-Églises, classée monument historique",
+              "snippet": "Les héritiers ont accepté la proposition du gouvernement pour protéger la maison familiale de Haute-Marne qui abrite un morceau de l'histoire de France."
+            }
+          }
         },
         {
           "title": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
@@ -210,7 +413,25 @@
           "outletGroup": "lemonde",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:44.434259+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.434259+00:00",
+          "translations": {
+            "es": {
+              "title": "La casa del general De Gaulle en Colombey-les-Deux-Églises, declarada monumento histórico",
+              "snippet": "Tras varios años de conversaciones con los herederos de Charles de Gaulle, el Ministerio de Cultura logró la clasificación de la finca de La Boisserie, que seguirá siendo propiedad de los tres nietos del general."
+            },
+            "en": {
+              "title": "General de Gaulle’s home in Colombey-les-Deux-Églises listed as a historic monument",
+              "snippet": "After several years of talks with Charles de Gaulle’s heirs, France’s Ministry of Culture secured historic monument status for the La Boisserie estate, which remains owned by the general’s three grandsons."
+            },
+            "pt": {
+              "title": "A casa do general De Gaulle em Colombey-les-Deux-Églises é classificada como monumento histórico",
+              "snippet": "Após vários anos de conversas com os herdeiros de Charles de Gaulle, o Ministério da Cultura obteve o tombamento da propriedade de La Boisserie, que seguirá pertencendo aos três netos do general."
+            },
+            "fr": {
+              "title": "La maison du général de Gaulle, à Colombey-les-Deux-Eglises, classée monument historique",
+              "snippet": "Après plusieurs années de discussions avec les héritiers de Charles de Gaulle, le ministère de la culture a obtenu le classement du domaine de la Boisserie, qui restera la propriété des trois petits-fils du général."
+            }
+          }
         },
         {
           "title": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
@@ -223,9 +444,45 @@
           "outletGroup": "lefigaro",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:45.006500+00:00"
+          "fetchedAt": "2026-12-29T12:38:45.006500+00:00",
+          "translations": {
+            "es": {
+              "title": "Charles de Gaulle: la casa del general en Colombey, declarada monumento histórico",
+              "snippet": "La finca de La Boisserie, en Alto Marne, había sido objeto hasta ahora de negociaciones para su posible compra por parte del Estado o del departamento."
+            },
+            "en": {
+              "title": "Charles de Gaulle: The general’s house in Colombey classified as a historic monument",
+              "snippet": "The La Boisserie estate in Haute-Marne had previously been the subject of negotiations for a potential purchase by the state or the local department."
+            },
+            "pt": {
+              "title": "Charles de Gaulle: a casa do general em Colombey é classificada como monumento histórico",
+              "snippet": "A propriedade de La Boisserie, em Haute-Marne, vinha sendo alvo de negociações para uma possível compra pelo Estado ou pelo departamento local."
+            },
+            "fr": {
+              "title": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
+              "snippet": "Le domaine de la Boisserie, en Haute-Marne, faisait jusqu’alors l’objet de tractations en vue de son rachat par l’État ou le département."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Entre memoria nacional y disputa familiar, la residencia del general De Gaulle en Colombey-les-Deux-Églises es declarada monumento histórico",
+          "snippet": "Los herederos aceptaron la propuesta del Gobierno para proteger la casa familiar en Alto Marne, que resguarda una parte clave de la historia de Francia."
+        },
+        "en": {
+          "title": "Between national memory and family dispute, General de Gaulle’s residence in Colombey-les-Deux-Églises is listed as a historic monument",
+          "snippet": "The heirs accepted the government’s proposal to protect the Haute-Marne family home that preserves a piece of French history."
+        },
+        "pt": {
+          "title": "Entre memória nacional e disputa familiar, a residência do general De Gaulle em Colombey-les-Deux-Églises é tombada como monumento histórico",
+          "snippet": "Os herdeiros aceitaram a proposta do governo para proteger a casa da família em Haute-Marne, que guarda parte da história da França."
+        },
+        "fr": {
+          "title": "Entre mémoire nationale et querelle familiale, la demeure du général de Gaulle, à Colombey-les-Deux-Églises, classée monument historique",
+          "snippet": "Les héritiers ont accepté la proposition du gouvernement pour protéger la maison familiale de Haute-Marne qui abrite un morceau de l'histoire de France."
+        }
+      }
     },
     {
       "id": "marlin-boots-southerland-dies-yellowstone-star-was-80",
@@ -251,7 +508,7 @@
         {
           "title": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Star Was 80",
           "sourceUrl": "https://deadline.com/2026/12/marlin-boots-southerland-dead-yellowstone-star-80-1237259543/",
-          "snippet": "Marlin “Boots” Southerland, who played Wade Morrow in Yellowstone, has died aged 80. His sister confirmed the news on Facebook and said Southerland “passed away peacefully” on Christmas Day. “Today, Christmas Day of 2026, at 3:07 p.m., my father, the infamous cowboy, Marlin “Boots” Southerland, passed away peacefully a",
+          "snippet": "Marlin “Boots” Southerland, who played Wade Morrow in Yellowstone, has died aged 80. His family confirmed the news on Facebook and said Southerland “passed away peacefully” on Christmas Day.",
           "imageUrl": "https://deadline.com/wp-content/uploads/2024/12/Yellowstone.jpg",
           "publishedRaw": "Tue, 29 Dec 2026 11:37:40 +0000",
           "publishedIso": "2026-12-29T11:37:40+00:00",
@@ -259,12 +516,30 @@
           "outletGroup": "deadline",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.511035+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.511035+00:00",
+          "translations": {
+            "es": {
+              "title": "Muere Marlin «Boots» Southerland, actor de «Yellowstone», a los 80 años",
+              "snippet": "Marlin «Boots» Southerland, quien interpretó a Wade Morrow en «Yellowstone», falleció a los 80 años el día de Navidad. Su familia confirmó la noticia en Facebook y señaló que murió en paz."
+            },
+            "en": {
+              "title": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Star Was 80",
+              "snippet": "Marlin “Boots” Southerland, who played Wade Morrow in Yellowstone, has died aged 80. His family confirmed the news on Facebook and said Southerland “passed away peacefully” on Christmas Day."
+            },
+            "pt": {
+              "title": "Morre Marlin “Boots” Southerland, ator de “Yellowstone”, aos 80 anos",
+              "snippet": "Marlin “Boots” Southerland, que interpretou Wade Morrow em “Yellowstone”, morreu aos 80 anos no dia de Natal. A família confirmou a notícia no Facebook e disse que ele partiu em paz."
+            },
+            "fr": {
+              "title": "Mort de Marlin « Boots » Southerland, acteur de « Yellowstone », à l’âge de 80 ans",
+              "snippet": "Marlin « Boots » Southerland, qui incarnait Wade Morrow dans « Yellowstone », est décédé à 80 ans le jour de Noël. Sa famille a confirmé la nouvelle sur Facebook, précisant qu’il s’est éteint paisiblement."
+            }
+          }
         },
         {
           "title": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
           "sourceUrl": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marlin-boots-southerland-que-viveu-vilao-em-yellowstone-aos-80.shtml",
-          "snippet": "O ator e dublê Marlin \"Boots\" Southerland, que interpretou o vilão Wade Morrow em \"Yellowstone\" , morreu aos 80 anos, na última sexta-feira (25). Sua filha, Tara Danielle, anunciou a morte no Facebook. Leia mais (12/28/2026 - 14h32)",
+          "snippet": "O ator e dublê Marlin \"Boots\" Southerland, que interpretou o vilão Wade Morrow em \"Yellowstone\", morreu aos 80 anos, na última sexta-feira (25). Sua filha, Tara Danielle, anunciou a morte no Facebook.",
           "imageUrl": "",
           "publishedRaw": "28 Dec 2026 14:32:00 -0300",
           "publishedIso": "2026-12-28T17:32:00+00:00",
@@ -272,9 +547,45 @@
           "outletGroup": "folha",
           "category": "entertainment",
           "sourceLang": "pt",
-          "fetchedAt": "2026-12-29T12:38:44.088704+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.088704+00:00",
+          "translations": {
+            "es": {
+              "title": "Muere Marlin «Boots» Southerland, quien interpretó al villano en «Yellowstone», a los 80 años",
+              "snippet": "El actor y doble de acción Marlin «Boots» Southerland, que encarnó al villano Wade Morrow en «Yellowstone», falleció a los 80 años el pasado viernes 25. Su hija, Tara Danielle, anunció su fallecimiento en Facebook."
+            },
+            "en": {
+              "title": "Marlin “Boots” Southerland, who played a villain on “Yellowstone,” dies at 80",
+              "snippet": "Actor and stuntman Marlin “Boots” Southerland, who portrayed the villain Wade Morrow on “Yellowstone,” died at age 80 last Friday (Dec. 25). His daughter, Tara Danielle, announced his death on Facebook."
+            },
+            "pt": {
+              "title": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
+              "snippet": "O ator e dublê Marlin \"Boots\" Southerland, que interpretou o vilão Wade Morrow em \"Yellowstone\", morreu aos 80 anos, na última sexta-feira (25). Sua filha, Tara Danielle, anunciou a morte no Facebook."
+            },
+            "fr": {
+              "title": "Marlin « Boots » Southerland, qui incarnait un méchant dans « Yellowstone », meurt à 80 ans",
+              "snippet": "L’acteur et cascadeur Marlin « Boots » Southerland, interprète du méchant Wade Morrow dans « Yellowstone », est décédé à 80 ans vendredi 25 décembre. Sa fille, Tara Danielle, a annoncé sa disparition sur Facebook."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Muere Marlin «Boots» Southerland, actor de «Yellowstone», a los 80 años",
+          "snippet": "Marlin «Boots» Southerland, quien interpretó a Wade Morrow en «Yellowstone», falleció a los 80 años el día de Navidad. Su familia confirmó la noticia en Facebook y señaló que murió en paz."
+        },
+        "en": {
+          "title": "Marlin “Boots” Southerland Dies: ‘Yellowstone’ Star Was 80",
+          "snippet": "Marlin “Boots” Southerland, who played Wade Morrow in Yellowstone, has died aged 80. His family confirmed the news on Facebook and said Southerland “passed away peacefully” on Christmas Day."
+        },
+        "pt": {
+          "title": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
+          "snippet": "O ator e dublê Marlin \"Boots\" Southerland, que interpretou o vilão Wade Morrow em \"Yellowstone\", morreu aos 80 anos, na última sexta-feira (25). Sua filha, Tara Danielle, anunciou a morte no Facebook."
+        },
+        "fr": {
+          "title": "Mort de Marlin « Boots » Southerland, acteur de « Yellowstone », à l’âge de 80 ans",
+          "snippet": "Marlin « Boots » Southerland, qui incarnait Wade Morrow dans « Yellowstone », est décédé à 80 ans le jour de Noël. Sa famille a confirmé la nouvelle sur Facebook, précisant qu’il s’est éteint paisiblement."
+        }
+      }
     },
     {
       "id": "dabiz-munoz-cumple-la-tradicion-de-enfundarse-en-el-minivestido-",
@@ -307,7 +618,25 @@
           "outletGroup": "elpais",
           "category": "entertainment",
           "sourceLang": "es",
-          "fetchedAt": "2026-12-29T12:38:40.570880+00:00"
+          "fetchedAt": "2026-12-29T12:38:40.570880+00:00",
+          "translations": {
+            "es": {
+              "title": "Dabiz Muñoz cumple la tradición de enfundarse en el minivestido de las Campanadas de Cristina Pedroche",
+              "snippet": "Con esta ya son 12 las veces que el cocinero ha compartido en Instagram una imagen vistiendo el traje de la anterior Nochevieja de su mujer a pocos días de la gran noche de la presentadora, que vuelve a despedir el año en Antena 3, La Sexta y Atresplayer"
+            },
+            "en": {
+              "title": "Dabiz Muñoz keeps up his tradition of slipping into Cristina Pedroche’s New Year’s Eve minidress",
+              "snippet": "For the 12th time, the chef shared a photo on Instagram wearing his wife’s previous New Year’s Eve gown just days before the TV host rings in the new year again on Antena 3, La Sexta, and Atresplayer."
+            },
+            "pt": {
+              "title": "Dabiz Muñoz mantém a tradição de vestir o minivestido de Réveillon de Cristina Pedroche",
+              "snippet": "Pela 12ª vez, o chef compartilhou no Instagram uma foto usando o figurino da virada anterior de sua esposa, poucos dias antes de a apresentadora comandar novamente a passagem de ano na Antena 3, La Sexta e Atresplayer."
+            },
+            "fr": {
+              "title": "Dabiz Muñoz perpétue la tradition en enfilant la minirobe du Nouvel An de Cristina Pedroche",
+              "snippet": "Pour la 12e fois, le chef cuisinier a publié sur Instagram une photo vêtu de la tenue portée par son épouse lors du précédent réveillon, à quelques jours de la grande soirée présentée sur Antena 3, La Sexta et Atresplayer."
+            }
+          }
         },
         {
           "title": "Dabiz Muñoz cumple con la tradición y se pone el vestido de las Campanadas de Cristina Pedroche: \"Algunas ganan con el tiempo\"",
@@ -320,9 +649,45 @@
           "outletGroup": "20minutos",
           "category": "entertainment",
           "sourceLang": "es",
-          "fetchedAt": "2026-12-29T12:38:42.707662+00:00"
+          "fetchedAt": "2026-12-29T12:38:42.707662+00:00",
+          "translations": {
+            "es": {
+              "title": "Dabiz Muñoz cumple con la tradición y se pone el vestido de las Campanadas de Cristina Pedroche: \"Algunas ganan con el tiempo\"",
+              "snippet": "El chef vuelve a enfundarse el vestido de su mujer, en esta ocasión el que portó para la Nochevieja de 2025."
+            },
+            "en": {
+              "title": "Dabiz Muñoz sticks to tradition and puts on Cristina Pedroche’s New Year’s Eve dress: “Some things get better with time”",
+              "snippet": "The chef once again slips into his wife’s dress—this time the outfit she wore for New Year’s Eve 2025."
+            },
+            "pt": {
+              "title": "Dabiz Muñoz cumpre a tradição e veste o vestido de Réveillon de Cristina Pedroche: “Algumas coisas melhoram com o tempo”",
+              "snippet": "O chef volta a vestir o traje da esposa, desta vez o modelo usado na noite de Ano-Novo de 2025."
+            },
+            "fr": {
+              "title": "Dabiz Muñoz respecte la tradition et revêt la robe du Nouvel An de Cristina Pedroche : « Certaines choses se bonifient avec le temps »",
+              "snippet": "Le chef enfile de nouveau la robe de son épouse, cette fois celle qu’elle avait portée pour la Saint-Sylvestre 2025."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Dabiz Muñoz cumple la tradición de enfundarse en el minivestido de las Campanadas de Cristina Pedroche",
+          "snippet": "Con esta ya son 12 las veces que el cocinero ha compartido en Instagram una imagen vistiendo el traje de la anterior Nochevieja de su mujer a pocos días de la gran noche de la presentadora, que vuelve a despedir el año en Antena 3, La Sexta y Atresplayer"
+        },
+        "en": {
+          "title": "Dabiz Muñoz keeps up his tradition of slipping into Cristina Pedroche’s New Year’s Eve minidress",
+          "snippet": "For the 12th time, the chef shared a photo on Instagram wearing his wife’s previous New Year’s Eve gown just days before the TV host rings in the new year again on Antena 3, La Sexta, and Atresplayer."
+        },
+        "pt": {
+          "title": "Dabiz Muñoz mantém a tradição de vestir o minivestido de Réveillon de Cristina Pedroche",
+          "snippet": "Pela 12ª vez, o chef compartilhou no Instagram uma foto usando o figurino da virada anterior de sua esposa, poucos dias antes de a apresentadora comandar novamente a passagem de ano na Antena 3, La Sexta e Atresplayer."
+        },
+        "fr": {
+          "title": "Dabiz Muñoz perpétue la tradition en enfilant la minirobe du Nouvel An de Cristina Pedroche",
+          "snippet": "Pour la 12e fois, le chef cuisinier a publié sur Instagram une photo vêtu de la tenue portée par son épouse lors du précédent réveillon, à quelques jours de la grande soirée présentée sur Antena 3, La Sexta et Atresplayer."
+        }
+      }
     },
     {
       "id": "adam-schiff-vows-to-bring-back-hollywood-tax-credit-bill-in-2027",
@@ -347,7 +712,7 @@
         {
           "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
           "sourceUrl": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
-          "snippet": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027. In a statement, Schiff quoted “The Princess Bride” to make the point that the bill can be revived. “I am disappointed that we were not able [",
+          "snippet": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027, quoting “The Princess Bride” to argue the bill can be revived.",
           "imageUrl": "https://variety.com/wp-content/uploads/2026/10/Adam-Schiff-Film-TV-Revitalization-Act.jpg",
           "publishedRaw": "Tue, 29 Dec 2026 10:00:00 +0000",
           "publishedIso": "2026-12-29T10:00:00+00:00",
@@ -355,7 +720,25 @@
           "outletGroup": "variety",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.179898+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.179898+00:00",
+          "translations": {
+            "es": {
+              "title": "Adam Schiff promete retomar en 2027 el proyecto de incentivos fiscales para Hollywood",
+              "snippet": "El Congreso cerró 2026 sin debatir el incentivo multimillonario para la producción de cine y televisión en EE. UU., pero el senador Adam Schiff aseguró que la iniciativa volverá en 2027 y citó «La princesa prometida» para defender que puede revivirse."
+            },
+            "en": {
+              "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+              "snippet": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027, quoting “The Princess Bride” to argue the bill can be revived."
+            },
+            "pt": {
+              "title": "Adam Schiff promete retomar em 2027 o projeto de incentivo fiscal para Hollywood",
+              "snippet": "O Congresso encerrou 2026 sem votar o incentivo bilionário para a produção de cinema e TV nos EUA, mas o senador Adam Schiff afirmou que o esforço será retomado em 2027, citando “A Princesa Prometida” para dizer que a proposta pode ser revivida."
+            },
+            "fr": {
+              "title": "Adam Schiff promet de relancer en 2027 le projet de crédit d’impôt pour Hollywood",
+              "snippet": "Le Congrès a achevé 2026 sans examiner l’incitation de plusieurs milliards de dollars destinée au cinéma et à la télévision américains, mais le sénateur Adam Schiff a assuré que l’effort reprendra en 2027."
+            }
+          }
         },
         {
           "title": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff",
@@ -368,9 +751,45 @@
           "outletGroup": "thr",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.327888+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.327888+00:00",
+          "translations": {
+            "es": {
+              "title": "El impulso a un crédito fiscal federal para cine y televisión se reanudará en 2027, promete Adam Schiff",
+              "snippet": "«Volveremos a la carga en enero», aseguró el legislador californiano antes de que una mayoría demócrata asuma el control del Congreso en 2027."
+            },
+            "en": {
+              "title": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff",
+              "snippet": "\"We will be back at it in January,” the California lawmaker promised ahead of a Democrat majority taking control of Congress in 2027."
+            },
+            "pt": {
+              "title": "A campanha por um crédito fiscal federal para cinema e TV será retomada em 2027, promete Adam Schiff",
+              "snippet": "“Voltaremos a trabalhar nisso em janeiro”, prometeu o parlamentar da Califórnia antes de a maioria democrata assumir o controle do Congresso em 2027."
+            },
+            "fr": {
+              "title": "La campagne pour un crédit d’impôt fédéral au cinéma et à la télévision reprendra en 2027, promet Adam Schiff",
+              "snippet": "« Nous nous y remettrons dès janvier », a promis l’élu californien à l’approche d’une majorité démocrate au Congrès en 2027."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Adam Schiff promete retomar en 2027 el proyecto de incentivos fiscales para Hollywood",
+          "snippet": "El Congreso cerró 2026 sin debatir el incentivo multimillonario para la producción de cine y televisión en EE. UU., pero el senador Adam Schiff aseguró que la iniciativa volverá en 2027 y citó «La princesa prometida» para defender que puede revivirse."
+        },
+        "en": {
+          "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+          "snippet": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027, quoting “The Princess Bride” to argue the bill can be revived."
+        },
+        "pt": {
+          "title": "Adam Schiff promete retomar em 2027 o projeto de incentivo fiscal para Hollywood",
+          "snippet": "O Congresso encerrou 2026 sem votar o incentivo bilionário para a produção de cinema e TV nos EUA, mas o senador Adam Schiff afirmou que o esforço será retomado em 2027, citando “A Princesa Prometida” para dizer que a proposta pode ser revivida."
+        },
+        "fr": {
+          "title": "Adam Schiff promet de relancer en 2027 le projet de crédit d’impôt pour Hollywood",
+          "snippet": "Le Congrès a achevé 2026 sans examiner l’incitation de plusieurs milliards de dollars destinée au cinéma et à la télévision américains, mais le sénateur Adam Schiff a assuré que l’effort reprendra en 2027."
+        }
+      }
     },
     {
       "id": "olivia-rodrigo-makes-billboard-chart-history-with-take-me-home-4",
@@ -403,7 +822,25 @@
           "outletGroup": "rollingstone",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.677661+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.677661+00:00",
+          "translations": {
+            "es": {
+              "title": "Olivia Rodrigo hace historia en las listas de Billboard con «Take Me Home (4 Christmas)»",
+              "snippet": "El tema se convirtió en la primera canción navideña en encabezar a la vez las listas Hot Rock & Alternative Songs y Hot Alternative Songs."
+            },
+            "en": {
+              "title": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+              "snippet": "The track became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts"
+            },
+            "pt": {
+              "title": "Olivia Rodrigo faz história nas paradas da Billboard com “Take Me Home (4 Christmas)”",
+              "snippet": "A faixa se tornou a primeira música natalina a liderar simultaneamente as paradas Hot Rock & Alternative Songs e Hot Alternative Songs."
+            },
+            "fr": {
+              "title": "Olivia Rodrigo entre dans l’histoire des classements Billboard avec « Take Me Home (4 Christmas) »",
+              "snippet": "Le titre est devenu la première chanson de Noël à atteindre simultanément la première place des classements Hot Rock & Alternative Songs et Hot Alternative Songs."
+            }
+          }
         },
         {
           "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
@@ -416,9 +853,45 @@
           "outletGroup": "billboard",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.901786+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.901786+00:00",
+          "translations": {
+            "es": {
+              "title": "«Take Me Home (4 Christmas)» de Olivia Rodrigo es el primer n.º 1 navideño en la lista Hot Rock & Alternative Songs",
+              "snippet": "La canción también lidera Hot Alternative Songs, con lo que Rodrigo iguala la marca de más temas número uno en la historia de ambos rankings."
+            },
+            "en": {
+              "title": "Olivia Rodrigo’s ‘Take Me Home (4 Christmas)’ Becomes First Holiday No. 1 on Hot Rock & Alternative Songs Chart",
+              "snippet": "The track also leads Hot Alternative Songs, as Rodrigo ties for the most leaders in the history of both rankings."
+            },
+            "pt": {
+              "title": "“Take Me Home (4 Christmas)”, de Olivia Rodrigo, é o primeiro nº 1 natalino na parada Hot Rock & Alternative Songs",
+              "snippet": "A música também lidera a Hot Alternative Songs, fazendo Rodrigo empatar o recorde de mais faixas em primeiro lugar na história de ambos os rankings."
+            },
+            "fr": {
+              "title": "« Take Me Home (4 Christmas) » d’Olivia Rodrigo devient le premier numéro 1 de Noël du classement Hot Rock & Alternative Songs",
+              "snippet": "Le morceau domine également le classement Hot Alternative Songs, permettant à Rodrigo d’égaler le record du plus grand nombre de titres numéro 1 dans les deux palmarès."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Olivia Rodrigo hace historia en las listas de Billboard con «Take Me Home (4 Christmas)»",
+          "snippet": "El tema se convirtió en la primera canción navideña en encabezar a la vez las listas Hot Rock & Alternative Songs y Hot Alternative Songs."
+        },
+        "en": {
+          "title": "Olivia Rodrigo Makes Billboard Chart History With ‘Take Me Home (4 Christmas)’",
+          "snippet": "The track became the first holiday track to top both the Hot Rock & Alternative Songs and Hot Alternative Songs charts"
+        },
+        "pt": {
+          "title": "Olivia Rodrigo faz história nas paradas da Billboard com “Take Me Home (4 Christmas)”",
+          "snippet": "A faixa se tornou a primeira música natalina a liderar simultaneamente as paradas Hot Rock & Alternative Songs e Hot Alternative Songs."
+        },
+        "fr": {
+          "title": "Olivia Rodrigo entre dans l’histoire des classements Billboard avec « Take Me Home (4 Christmas) »",
+          "snippet": "Le titre est devenu la première chanson de Noël à atteindre simultanément la première place des classements Hot Rock & Alternative Songs et Hot Alternative Songs."
+        }
+      }
     },
     {
       "id": "muere-ana-gabriela-amato-la-mujer-del-futbolista-julian-quinones",
@@ -451,7 +924,25 @@
           "outletGroup": "20minutos",
           "category": "entertainment",
           "sourceLang": "es",
-          "fetchedAt": "2026-12-29T12:38:42.708487+00:00"
+          "fetchedAt": "2026-12-29T12:38:42.708487+00:00",
+          "translations": {
+            "es": {
+              "title": "Muere Ana Gabriela Amato, la mujer del futbolista Julián Quiñones",
+              "snippet": "La modelo y fotógrafa tenía dos hijos, uno junto al jugador mexicano."
+            },
+            "en": {
+              "title": "Ana Gabriela Amato, wife of footballer Julián Quiñones, dies",
+              "snippet": "The model and photographer had two children, including one with the Mexican football player."
+            },
+            "pt": {
+              "title": "Morre Ana Gabriela Amato, esposa do jogador de futebol Julián Quiñones",
+              "snippet": "A modelo e fotógrafa tinha dois filhos, um deles com o atleta mexicano."
+            },
+            "fr": {
+              "title": "Décès d’Ana Gabriela Amato, l’épouse du footballeur Julián Quiñones",
+              "snippet": "La mannequin et photographe avait deux enfants, dont un avec le joueur mexicain."
+            }
+          }
         },
         {
           "title": "El último post de Ana Gabriela Amato, esposa de Julián Quiñones, antes de su muerte: 'Que Jesús siempre viva en sus corazones'",
@@ -464,9 +955,45 @@
           "outletGroup": "eltiempo",
           "category": "entertainment",
           "sourceLang": "es",
-          "fetchedAt": "2026-12-29T12:38:42.502243+00:00"
+          "fetchedAt": "2026-12-29T12:38:42.502243+00:00",
+          "translations": {
+            "es": {
+              "title": "El último post de Ana Gabriela Amato, esposa de Julián Quiñones, antes de su muerte: 'Que Jesús siempre viva en sus corazones'",
+              "snippet": "Las imágenes estuvieron acompañadas de unas palabras relacionadas con la fe que ahora han despertado diferentes reacciones en redes sociales."
+            },
+            "en": {
+              "title": "Ana Gabriela Amato’s final post before her passing: “May Jesus always live in your hearts”",
+              "snippet": "The images were accompanied by faith-centered words that have now sparked numerous reactions on social media."
+            },
+            "pt": {
+              "title": "A última publicação de Ana Gabriela Amato, esposa de Julián Quiñones, antes de sua morte: “Que Jesus viva sempre em seus corações”",
+              "snippet": "As imagens vieram acompanhadas de palavras ligadas à fé que agora despertaram diversas reações nas redes sociais."
+            },
+            "fr": {
+              "title": "La dernière publication d’Ana Gabriela Amato, épouse de Julián Quiñones, avant sa disparition : « Que Jésus vive toujours dans vos cœurs »",
+              "snippet": "Les images étaient accompagnées de mots empreints de foi qui suscitent aujourd’hui de nombreuses réactions sur les réseaux sociaux."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Muere Ana Gabriela Amato, la mujer del futbolista Julián Quiñones",
+          "snippet": "La modelo y fotógrafa tenía dos hijos, uno junto al jugador mexicano."
+        },
+        "en": {
+          "title": "Ana Gabriela Amato, wife of footballer Julián Quiñones, dies",
+          "snippet": "The model and photographer had two children, including one with the Mexican football player."
+        },
+        "pt": {
+          "title": "Morre Ana Gabriela Amato, esposa do jogador de futebol Julián Quiñones",
+          "snippet": "A modelo e fotógrafa tinha dois filhos, um deles com o atleta mexicano."
+        },
+        "fr": {
+          "title": "Décès d’Ana Gabriela Amato, l’épouse du footballeur Julián Quiñones",
+          "snippet": "La mannequin et photographe avait deux enfants, dont un avec le joueur mexicain."
+        }
+      }
     },
     {
       "id": "you-can-see-everything-le-documentaire-vertigineux-de-nathan-fie",
@@ -499,7 +1026,25 @@
           "outletGroup": "franceinfo",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:44.712023+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.712023+00:00",
+          "translations": {
+            "es": {
+              "title": "«You Can See Everything»: el vertiginoso documental de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes, exicono de Silicon Valley",
+              "snippet": "Al sumergirse en el día a día de esta figura novelesca, ambos directores intentan descifrar una verdad difícil de atrapar."
+            },
+            "en": {
+              "title": "“You Can See Everything”: Nathan Fielder and Lance Oppenheim’s dizzying documentary on former Silicon Valley icon Elizabeth Holmes",
+              "snippet": "By immersing themselves in the daily life of this larger-than-life figure, the two filmmakers try to uncover a truth that proves elusive."
+            },
+            "pt": {
+              "title": "“You Can See Everything”: o documentário vertiginoso de Nathan Fielder e Lance Oppenheim sobre Elizabeth Holmes, ex-ícone do Vale do Silício",
+              "snippet": "Ao mergulhar no cotidiano dessa figura cinematográfica, os dois diretores tentam desvendar uma verdade difícil de apreender."
+            },
+            "fr": {
+              "title": "\"You Can See Everything\" : le documentaire vertigineux de Nathan Fielder et Lance Oppenheim sur Elizabeth Holmes, ex-icône de la Silicon Valley",
+              "snippet": "En s'immergeant dans le quotidien de cette personnalité romanesque, les deux réalisateurs tentent de percer une vérité bien difficile à saisir."
+            }
+          }
         },
         {
           "title": "La part de mystère de Nathan Fielder, coréalisateur de « You Can See Everything », le documentaire dont tout le monde parle",
@@ -512,9 +1057,45 @@
           "outletGroup": "lemonde",
           "category": "entertainment",
           "sourceLang": "fr",
-          "fetchedAt": "2026-12-29T12:38:44.434416+00:00"
+          "fetchedAt": "2026-12-29T12:38:44.434416+00:00",
+          "translations": {
+            "es": {
+              "title": "El halo de misterio de Nathan Fielder, codirector de «You Can See Everything», el documental del que todos hablan",
+              "snippet": "Nominado al Óscar por su película, el director, actor y humorista canadiense de 43 años se ha convertido en un maestro a la hora de difuminar las fronteras entre la realidad y la simulación."
+            },
+            "en": {
+              "title": "The aura of mystery around Nathan Fielder, co-director of “You Can See Everything,” the documentary everyone is talking about",
+              "snippet": "Oscar-nominated for his film, the 43-year-old Canadian director, actor, and comedian has mastered the art of blurring the line between reality and simulation."
+            },
+            "pt": {
+              "title": "A aura de mistério de Nathan Fielder, codiretor de “You Can See Everything”, o documentário de que todos falam",
+              "snippet": "Indicado ao Oscar pelo filme, o diretor, ator e comediante canadense de 43 anos tornou-se mestre em borrar as fronteiras entre realidade e simulação."
+            },
+            "fr": {
+              "title": "La part de mystère de Nathan Fielder, coréalisateur de « You Can See Everything », le documentaire dont tout le monde parle",
+              "snippet": "Nommé aux Oscars pour son film, le réalisateur, acteur et humoriste canadien âgé de 43 ans est passé maître dans l’art de brouiller les frontières entre le réel et la simulation."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "«You Can See Everything»: el vertiginoso documental de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes, exicono de Silicon Valley",
+          "snippet": "Al sumergirse en el día a día de esta figura novelesca, ambos directores intentan descifrar una verdad difícil de atrapar."
+        },
+        "en": {
+          "title": "“You Can See Everything”: Nathan Fielder and Lance Oppenheim’s dizzying documentary on former Silicon Valley icon Elizabeth Holmes",
+          "snippet": "By immersing themselves in the daily life of this larger-than-life figure, the two filmmakers try to uncover a truth that proves elusive."
+        },
+        "pt": {
+          "title": "“You Can See Everything”: o documentário vertiginoso de Nathan Fielder e Lance Oppenheim sobre Elizabeth Holmes, ex-ícone do Vale do Silício",
+          "snippet": "Ao mergulhar no cotidiano dessa figura cinematográfica, os dois diretores tentam desvendar uma verdade difícil de apreender."
+        },
+        "fr": {
+          "title": "\"You Can See Everything\" : le documentaire vertigineux de Nathan Fielder et Lance Oppenheim sur Elizabeth Holmes, ex-icône de la Silicon Valley",
+          "snippet": "En s'immergeant dans le quotidien de cette personnalité romanesque, les deux réalisateurs tentent de percer une vérité bien difficile à saisir."
+        }
+      }
     },
     {
       "id": "daniel-lillford-trailer-park-boys-actor-dies",
@@ -547,12 +1128,30 @@
           "outletGroup": "thr",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.328283+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.328283+00:00",
+          "translations": {
+            "es": {
+              "title": "Fallece Daniel Lillford, actor de «Trailer Park Boys»",
+              "snippet": "Interpretó al soldado y coronel Leslie Dancer en la comedia en formato falso documental entre 2015 y 2016."
+            },
+            "en": {
+              "title": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
+              "snippet": "He played Private/Colonel Leslie Dancer on the mockumentary sitcom from 2015 to 2016."
+            },
+            "pt": {
+              "title": "Morre Daniel Lillford, ator de “Trailer Park Boys”",
+              "snippet": "Ele interpretou o soldado e coronel Leslie Dancer na comédia em estilo mocumentário entre 2015 e 2016."
+            },
+            "fr": {
+              "title": "Décès de Daniel Lillford, acteur de « Trailer Park Boys »",
+              "snippet": "Il avait incarné le soldat puis colonel Leslie Dancer dans la sitcom en faux documentaire de 2015 à 2016."
+            }
+          }
         },
         {
           "title": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
           "sourceUrl": "https://deadline.com/2026/12/daniel-lillford-dies-private-colonel-leslie-dancer-trailer-park-boys-1237259357/",
-          "snippet": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for Trailer Park Boys, a Canadian mockumentary sitcom. It follows a trio of petty felons who plan out their scores from their Sunnyv",
+          "snippet": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for the Canadian mockumentary sitcom.",
           "imageUrl": "https://deadline.com/wp-content/uploads/2026/12/Daniel-Lillford-.jpg",
           "publishedRaw": "Mon, 28 Dec 2026 21:45:17 +0000",
           "publishedIso": "2026-12-28T21:45:17+00:00",
@@ -560,9 +1159,45 @@
           "outletGroup": "deadline",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.511992+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.511992+00:00",
+          "translations": {
+            "es": {
+              "title": "Muere Daniel Lillford, el actor que interpretó a Leslie Dancer en «Trailer Park Boys»",
+              "snippet": "Daniel Lillford, actor de reparto en series como «Trailer Park Boys» y «Diggstown», falleció el día de Navidad, según confirmó en redes sociales la cuenta oficial de la comedia canadiense."
+            },
+            "en": {
+              "title": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’",
+              "snippet": "Daniel Lillford, a character actor who appeared on such shows as Trailer Park Boys and Diggstown, has died. His passing on Christmas Day was confirmed on social media by the official site for the Canadian mockumentary sitcom."
+            },
+            "pt": {
+              "title": "Morre Daniel Lillford, ator que interpretou Leslie Dancer em “Trailer Park Boys”",
+              "snippet": "Daniel Lillford, ator de séries como “Trailer Park Boys” e “Diggstown”, morreu no dia de Natal, conforme confirmou nas redes sociais o perfil oficial da comédia canadense."
+            },
+            "fr": {
+              "title": "Mort de Daniel Lillford, l’acteur qui incarnait Leslie Dancer dans « Trailer Park Boys »",
+              "snippet": "Daniel Lillford, comédien vu dans « Trailer Park Boys » et « Diggstown », s’est éteint le jour de Noël, comme l’a confirmé le compte officiel de la sitcom canadienne sur les réseaux sociaux."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Fallece Daniel Lillford, actor de «Trailer Park Boys»",
+          "snippet": "Interpretó al soldado y coronel Leslie Dancer en la comedia en formato falso documental entre 2015 y 2016."
+        },
+        "en": {
+          "title": "Daniel Lillford, ‘Trailer Park Boys’ Actor, Dies",
+          "snippet": "He played Private/Colonel Leslie Dancer on the mockumentary sitcom from 2015 to 2016."
+        },
+        "pt": {
+          "title": "Morre Daniel Lillford, ator de “Trailer Park Boys”",
+          "snippet": "Ele interpretou o soldado e coronel Leslie Dancer na comédia em estilo mocumentário entre 2015 e 2016."
+        },
+        "fr": {
+          "title": "Décès de Daniel Lillford, acteur de « Trailer Park Boys »",
+          "snippet": "Il avait incarné le soldat puis colonel Leslie Dancer dans la sitcom en faux documentaire de 2015 à 2016."
+        }
+      }
     },
     {
       "id": "zac-brown-kendra-scott-split-seven-months-after-wedding-ceremony",
@@ -595,7 +1230,25 @@
           "outletGroup": "billboard",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.902019+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.902019+00:00",
+          "translations": {
+            "es": {
+              "title": "Zac Brown y Kendra Scott se separan siete meses después de su boda",
+              "snippet": "El cantante de country y la diseñadora de joyas habían intercambiado votos en Grecia en mayo."
+            },
+            "en": {
+              "title": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
+              "snippet": "The country singer and jewelry designer exchanged vows in Greece in May."
+            },
+            "pt": {
+              "title": "Zac Brown e Kendra Scott se separam sete meses após a cerimônia de casamento",
+              "snippet": "O cantor country e a designer de joias haviam trocado votos na Grécia em maio."
+            },
+            "fr": {
+              "title": "Zac Brown et Kendra Scott se séparent sept mois après leur mariage",
+              "snippet": "Le chanteur de country et la créatrice de bijoux avaient échangé leurs vœux en Grèce en mai dernier."
+            }
+          }
         },
         {
           "title": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
@@ -608,9 +1261,45 @@
           "outletGroup": "rollingstone",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:39.678347+00:00"
+          "fetchedAt": "2026-12-29T12:38:39.678347+00:00",
+          "translations": {
+            "es": {
+              "title": "Zac Brown y Kendra Scott anuncian su separación siete meses después de casarse",
+              "snippet": "El cantante de country y la diseñadora de joyas contrajeron matrimonio en Grecia en mayo."
+            },
+            "en": {
+              "title": "Zac Brown and Kendra Scott Announce Split 7 Months After Wedding",
+              "snippet": "The country singer and jewelry designer got married in Greece in May"
+            },
+            "pt": {
+              "title": "Zac Brown e Kendra Scott anunciam separação sete meses após o casamento",
+              "snippet": "O cantor country e a designer de joias se casaram na Grécia em maio."
+            },
+            "fr": {
+              "title": "Zac Brown et Kendra Scott annoncent leur séparation sept mois après leur mariage",
+              "snippet": "Le chanteur de country et la créatrice de bijoux s’étaient mariés en Grèce en mai."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Zac Brown y Kendra Scott se separan siete meses después de su boda",
+          "snippet": "El cantante de country y la diseñadora de joyas habían intercambiado votos en Grecia en mayo."
+        },
+        "en": {
+          "title": "Zac Brown & Kendra Scott Split Seven Months After Wedding Ceremony",
+          "snippet": "The country singer and jewelry designer exchanged vows in Greece in May."
+        },
+        "pt": {
+          "title": "Zac Brown e Kendra Scott se separam sete meses após a cerimônia de casamento",
+          "snippet": "O cantor country e a designer de joias haviam trocado votos na Grécia em maio."
+        },
+        "fr": {
+          "title": "Zac Brown et Kendra Scott se séparent sept mois après leur mariage",
+          "snippet": "Le chanteur de country et la créatrice de bijoux avaient échangé leurs vœux en Grèce en mai dernier."
+        }
+      }
     },
     {
       "id": "clint-eastwood-the-man-with-no-name-who-became-a-giant-of-americ",
@@ -643,12 +1332,30 @@
           "outletGroup": "bbc",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:38.996586+00:00"
+          "fetchedAt": "2026-12-29T12:38:38.996586+00:00",
+          "translations": {
+            "es": {
+              "title": "Clint Eastwood: el «Hombre sin Nombre» que se convirtió en un gigante del cine estadounidense",
+              "snippet": "Eastwood lideró el renacimiento del género wéstern y demostró tener el mismo éxito detrás de la cámara."
+            },
+            "en": {
+              "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+              "snippet": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
+            },
+            "pt": {
+              "title": "Clint Eastwood: o “Homem Sem Nome” que se tornou um gigante do cinema americano",
+              "snippet": "Eastwood liderou a revitalização do faroeste e provou ser igualmente bem-sucedido atrás das câmeras."
+            },
+            "fr": {
+              "title": "Clint Eastwood : « L’Homme sans nom » devenu un géant du cinéma américain",
+              "snippet": "Eastwood a mené le renouveau du western et s’est montré tout aussi brillant derrière la caméra."
+            }
+          }
         },
         {
           "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
           "sourceUrl": "https://www.theguardian.com/film/video/2026/dec/23/a-giant-of-american-cinema-the-life-of-clint-eastwood-video-obituary",
-          "snippet": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96. In a career spanning eight decades, Eastwood rose to fame in the TV western series Rawhide before achieving international stardom in Sergio Leone’s Man With No Name trilogy. His Hollywo",
+          "snippet": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96 after a career spanning eight decades.",
           "imageUrl": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/51_0_2742_2194/master/2742.jpg?width=140&quality=85&auto=format&fit=max&s=509fafd6e7f145ad47da7119fba66481",
           "publishedRaw": "Wed, 23 Dec 2026 15:08:49 GMT",
           "publishedIso": "2026-12-23T15:08:49+00:00",
@@ -656,12 +1363,30 @@
           "outletGroup": "guardian",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:40.074990+00:00"
+          "fetchedAt": "2026-12-29T12:38:40.074990+00:00",
+          "translations": {
+            "es": {
+              "title": "Un gigante del cine estadounidense: la vida de Clint Eastwood en video",
+              "snippet": "Clint Eastwood, pistolero del Viejo Oeste, antihéroe del cine policial de los setenta y aclamado director ganador del Óscar, falleció a los 96 años tras una carrera de ocho décadas."
+            },
+            "en": {
+              "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
+              "snippet": "Clint Eastwood, gunslinger of the old west, antihero of the 1970s cop thriller and acclaimed Oscar-winning director, has died aged 96 after a career spanning eight decades."
+            },
+            "pt": {
+              "title": "Um gigante do cinema americano: a vida de Clint Eastwood em vídeo",
+              "snippet": "Clint Eastwood, pistoleiro do Velho Oeste, anti-herói dos filmes policiais dos anos 1970 e aclamado diretor vencedor do Oscar, morreu aos 96 anos após uma carreira de oito décadas."
+            },
+            "fr": {
+              "title": "Un géant du cinéma américain : la vie de Clint Eastwood en vidéo",
+              "snippet": "Clint Eastwood, cow-boy du Far West, antihéros des polars des années 1970 et réalisateur oscarisé, s’est éteint à 96 ans au terme d’une carrière de huit décennies."
+            }
+          }
         },
         {
           "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
           "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-          "snippet": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood – a monumental figure in movie-making Clint Eastwood – a l",
+          "snippet": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career.",
           "imageUrl": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&quality=85&auto=format&fit=max&s=ba601479531bcdfc9bd84e5f6ed6bedc",
           "publishedRaw": "Wed, 23 Dec 2026 02:07:09 GMT",
           "publishedIso": "2026-12-23T02:07:09+00:00",
@@ -669,9 +1394,45 @@
           "outletGroup": "guardian",
           "category": "entertainment",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:40.075330+00:00"
+          "fetchedAt": "2026-12-29T12:38:40.075330+00:00",
+          "translations": {
+            "es": {
+              "title": "Clint Eastwood, coloso del cine estadounidense durante ocho décadas, muere a los 96 años",
+              "snippet": "Tras formarse en la serie wéstern «Rawhide», Eastwood cosechó un éxito monumental como actor y director en múltiples géneros durante una carrera histórica en Hollywood."
+            },
+            "en": {
+              "title": "Clint Eastwood, colossus of American cinema over eight decades, dies aged 96",
+              "snippet": "After the ‘training ground’ of TV western Rawhide, Eastwood went on to huge success directing and acting across many genres in a landmark Hollywood career."
+            },
+            "pt": {
+              "title": "Clint Eastwood, colosso do cinema americano por oito décadas, morre aos 96 anos",
+              "snippet": "Após começar na série de faroeste “Rawhide”, Eastwood alcançou enorme sucesso atuando e dirigindo em diversos gêneros ao longo de uma carreira marcante em Hollywood."
+            },
+            "fr": {
+              "title": "Clint Eastwood, colosse du cinéma américain pendant huit décennies, est mort à 96 ans",
+              "snippet": "Après ses débuts dans la série western « Rawhide », Eastwood a connu un immense succès devant et derrière la caméra dans de nombreux genres au cours d’une carrière légendaire à Hollywood."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Clint Eastwood: el «Hombre sin Nombre» que se convirtió en un gigante del cine estadounidense",
+          "snippet": "Eastwood lideró el renacimiento del género wéstern y demostró tener el mismo éxito detrás de la cámara."
+        },
+        "en": {
+          "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+          "snippet": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera."
+        },
+        "pt": {
+          "title": "Clint Eastwood: o “Homem Sem Nome” que se tornou um gigante do cinema americano",
+          "snippet": "Eastwood liderou a revitalização do faroeste e provou ser igualmente bem-sucedido atrás das câmeras."
+        },
+        "fr": {
+          "title": "Clint Eastwood : « L’Homme sans nom » devenu un géant du cinéma américain",
+          "snippet": "Eastwood a mené le renouveau du western et s’est montré tout aussi brillant derrière la caméra."
+        }
+      }
     },
     {
       "id": "archaeologists-in-greece-unearthed-a-pebble-mosaic-floor-of-bloo",
@@ -704,12 +1465,30 @@
           "outletGroup": "smithsonian",
           "category": "curiosities",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:45.640477+00:00"
+          "fetchedAt": "2026-12-29T12:38:45.640477+00:00",
+          "translations": {
+            "es": {
+              "title": "Arqueólogos en Grecia descubren un mosaico de guijarros con flores y ninfas en el gimnasio donde Aristóteles enseñó a Alejandro Magno",
+              "snippet": "El diseño del suelo es «uno de los más refinados, si no el más refinado» de su tipo, según la ministra de Cultura de Grecia. Decoraba un salón de banquetes donde Alejandro y otros alumnos combinaban comida y debate."
+            },
+            "en": {
+              "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+              "snippet": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
+            },
+            "pt": {
+              "title": "Arqueólogos na Grécia descobrem piso em mosaico de seixos com flores e ninfas no ginásio onde Aristóteles ensinou Alexandre, o Grande",
+              "snippet": "O desenho do piso é “um dos mais refinados, senão o mais refinado” de seu tipo, segundo a ministra da Cultura da Grécia. Ele decorava um salão de banquetes onde Alexandre e outros estudantes uniam refeições e debates."
+            },
+            "fr": {
+              "title": "En Grèce, des archéologues mettent au jour une mosaïque de galets ornée de fleurs et de nymphes dans le gymnase où Aristote instruisit Alexandre le Grand",
+              "snippet": "Le motif du sol est « l’un des plus raffinés, sinon le plus raffiné » de son genre, selon la ministre grecque de la Culture. Il ornait une salle de banquet où Alexandre et ses condisciples mêlaient repas et débats."
+            }
+          }
         },
         {
           "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
           "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
-          "snippet": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surv",
+          "snippet": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era.",
           "imageUrl": "https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=140&quality=85&auto=format&fit=max&s=7821f014e4d5e11cf92c4ed55f2317c4",
           "publishedRaw": "Tue, 22 Dec 2026 11:19:18 GMT",
           "publishedIso": "2026-12-22T11:19:18+00:00",
@@ -717,9 +1496,45 @@
           "outletGroup": "guardian",
           "category": "curiosities",
           "sourceLang": "en",
-          "fetchedAt": "2026-12-29T12:38:46.109799+00:00"
+          "fetchedAt": "2026-12-29T12:38:46.109799+00:00",
+          "translations": {
+            "es": {
+              "title": "Hallan un enorme mosaico en la «primera universidad del mundo», donde Aristóteles enseñó a Alejandro Magno",
+              "snippet": "Las autoridades de Grecia señalan que este suelo de 150 metros cuadrados en Mieza es una de las mejores obras conservadas de la Antigüedad clásica."
+            },
+            "en": {
+              "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+              "snippet": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era."
+            },
+            "pt": {
+              "title": "Enorme mosaico é encontrado na “primeira universidade do mundo”, onde Aristóteles ensinou Alexandre, o Grande",
+              "snippet": "Autoridades da Grécia afirmam que o piso de 150 metros quadrados em Mieza é uma das mais belas obras de arte preservadas da Antiguidade clássica."
+            },
+            "fr": {
+              "title": "Une immense mosaïque découverte dans la « première université du monde », où Aristote enseignait à Alexandre le Grand",
+              "snippet": "Selon les autorités grecques, ce sol de 150 mètres carrés mis au jour à Mieza compte parmi les plus belles œuvres conservées de l’époque classique."
+            }
+          }
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "title": "Arqueólogos en Grecia descubren un mosaico de guijarros con flores y ninfas en el gimnasio donde Aristóteles enseñó a Alejandro Magno",
+          "snippet": "El diseño del suelo es «uno de los más refinados, si no el más refinado» de su tipo, según la ministra de Cultura de Grecia. Decoraba un salón de banquetes donde Alejandro y otros alumnos combinaban comida y debate."
+        },
+        "en": {
+          "title": "Archaeologists in Greece Unearthed a Pebble Mosaic Floor of Blooming Flowers and Nymphs at the Gymnasium Where Aristotle Tutored Alexander the Great",
+          "snippet": "The floor's design is \"one of the finest, if not the finest\" of its kind, per Greece's culture minister. It decorated a banquet hall where Alexander and other students paired dining with debate"
+        },
+        "pt": {
+          "title": "Arqueólogos na Grécia descobrem piso em mosaico de seixos com flores e ninfas no ginásio onde Aristóteles ensinou Alexandre, o Grande",
+          "snippet": "O desenho do piso é “um dos mais refinados, senão o mais refinado” de seu tipo, segundo a ministra da Cultura da Grécia. Ele decorava um salão de banquetes onde Alexandre e outros estudantes uniam refeições e debates."
+        },
+        "fr": {
+          "title": "En Grèce, des archéologues mettent au jour une mosaïque de galets ornée de fleurs et de nymphes dans le gymnase où Aristote instruisit Alexandre le Grand",
+          "snippet": "Le motif du sol est « l’un des plus raffinés, sinon le plus raffiné » de son genre, selon la ministre grecque de la Culture. Il ornait une salle de banquet où Alexandre et ses condisciples mêlaient repas et débats."
+        }
+      }
     }
   ]
 }

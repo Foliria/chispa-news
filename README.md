@@ -6,17 +6,17 @@
 
 ---
 
-## ✨ Qué incluye esta primera versión
+## ✨ Qué incluye la edición actual
 
-- **Cambio instantáneo de 4 idiomas (`ES` / `EN` / `PT` / `FR`)** con soporte de enlaces directos (`?lang=en&story=shiba-cafe-kyoto`) y memoria en `localStorage`.
-- **Estudio de tarjetas compartibles integrado (`<canvas>`)**: genera al instante una imagen **PNG lista para publicar** en formato **Feed (1:1)** o **Historia (9:16)** en el idioma seleccionado, con crédito a la fuente.
-- **Botones de circulación en un clic**: WhatsApp, Telegram, X/Twitter y copia rápida del texto viral + enlace.
-- **Lector editorial limpio**: resumen propio en varios párrafos, frase destacada para compartir, reacciones locales (❤️, 🥹, 🤯, 🐾), favoritos/guardados y botón visible hacia la fuente original.
-- **Búsqueda, filtros por categoría y ordenamiento** (*Tendencias*, *Más recientes*, *Más tiernas*).
+- **Lectura integral en un solo idioma a la vez (`ES` / `EN` / `PT` / `FR`)**: tanto la interfaz como **todos los titulares, extractos, lector multi-fuente y tarjetas compartibles** se muestran en el idioma de lectura seleccionado, con enlaces directos (`?lang=en&story=...`) y memoria en `localStorage`.
+- **Estudio de tarjetas compartibles integrado (`<canvas>`)**: genera al instante una imagen **PNG lista para publicar** en formato **Feed (1:1)** o **Historia (9:16)** en el idioma activo, con atribución a las fuentes.
+- **Botones de circulación en un clic**: WhatsApp, Telegram, X/Twitter y copia rápida del texto + enlace.
+- **Lector multi-fuente**: muestra cada historia y la cobertura internacional traducidas al idioma activo, con enlaces directos a los artículos originales y favoritos guardados.
+- **Búsqueda, filtros por categoría y ordenamiento** (*Destacadas*, *Más recientes*).
 - **Propuestas comunitarias sin backend**: el formulario de *Sugerir nota* abre un borrador prellenado en GitHub Issues de este repositorio.
-- **Base lista para automatización RSS**: incluye `data/sources.json`, `scripts/fetch_feeds.py` (sin dependencias externas) y el flujo de GitHub Actions `.github/workflows/update-news.yml`.
+- **Pipeline RSS con verificación interna y traducción automática**: incluye `data/sources.json`, `scripts/fetch_feeds.py` (sin dependencias externas) y el flujo de GitHub Actions `.github/workflows/update-news.yml`.
 
-> **Regla editorial estricta:** La portada principal (`index.html`) lee directamente **`data/verified_inbox.json`** y muestra **únicamente noticias reales confirmadas por al menos 2 medios independientes** (sin textos inventados ni notas de un solo medio).
+> **Política editorial interna:** `scripts/fetch_feeds.py` consulta medios en los 4 idiomas, filtra silenciosamente solo hechos confirmados por **al menos 2 medios independientes** (distinto `outletGroup`, sin inventar datos) y traduce cada historia a `es`, `en`, `pt` y `fr` en **`data/verified_inbox.json`** para que la portada ofrezca una experiencia de lectura uniforme en un solo idioma a la vez.
 
 ---
 
@@ -26,41 +26,32 @@
 chispa-news/
 ├── index.html                        # Estructura semántica, SEO y modales
 ├── styles.css                        # Sistema de diseño editorial (Vanilla CSS)
-├── app.js                            # Lógica multilingüe, filtros y estudio PNG
-├── assets/images/                    # Fotografía editorial optimizada
+├── app.js                            # Lectura multilingüe integral, filtros y estudio PNG
 ├── data/
-│   ├── stories.json                  # Historias publicadas (es, en, pt, fr)
-│   └── sources.json                  # Fuentes RSS públicas iniciales
+│   ├── verified_inbox.json           # Historias publicadas traducidas a ES, EN, PT y FR
+│   └── sources.json                  # 38 feeds RSS internacionales
 ├── scripts/
-│   └── fetch_feeds.py                # Recolector RSS ético -> data/inbox.json
+│   └── fetch_feeds.py                # Recolector RSS, verificador ≥2 medios y traductor
 └── .github/workflows/
-    └── update-news.yml               # Flujo opcional de GitHub Actions
+    └── update-news.yml               # Flujo de GitHub Actions para actualizar el feed
 ```
 
 ---
 
-## 🚀 Cómo publicar o actualizar noticias
+## 🚀 Cómo actualizar las noticias
 
-### 1. Editar o agregar una historia manualmente
-Abre `data/stories.json` y añade una entrada siguiendo el mismo formato con las traducciones en `es`, `en`, `pt` y `fr`, siempre incluyendo `sourceName` y `sourceUrl` para respetar los derechos de autor.
-
-### 2. Recolectar y verificar noticias reales (mínimo 2 medios independientes)
-Puedes ejecutar localmente:
+Ejecuta localmente:
 
 ```bash
 python3 scripts/fetch_feeds.py
 ```
 
-El script consulta los **38 feeds RSS de prensa verificados en vivo** en `data/sources.json` (ES, EN, PT y FR) y aplica **dos reglas estrictas**:
-1. **Prohibido inventar:** conserva únicamente titular, enlace, fecha y fragmento textual publicados por cada medio.
-2. **Doble confirmación obligatoria:** cruza titulares entre medios con distinto `outletGroup` (para que dos secciones del mismo periódico no cuenten como doble confirmación).
-   - Solo escribe en **`data/verified_inbox.json`** los hechos confirmados por **al menos 2 medios independientes**.
-   - Envía a cuarentena en **`data/unverified_candidates.json`** (ignorado por Git) las notas con un solo medio para que **no** puedan publicarse sin segunda fuente.
+El script consulta los **38 feeds RSS internacionales** en `data/sources.json` (ES, EN, PT y FR) y aplica tres pasos:
+1. **Fidelidad editorial:** conserva únicamente titular, enlace, fecha, imagen del RSS y fragmento limpio publicado por cada medio.
+2. **Doble confirmación interna:** cruza titulares entre medios con distinto `outletGroup`, escribe solo las historias con **≥2 medios independientes** en **`data/verified_inbox.json`** y deja en cuarentena **`data/unverified_candidates.json`** (ignorado por Git).
+3. **Traducción a los 4 idiomas de lectura:** reutiliza traducciones en caché por URL, prioriza titulares nativos cuando existen en un idioma y traduce el resto a `es`, `en`, `pt` y `fr` (admite `DEEPL_API_KEY` opcional o traducción pública automática).
 
-También puedes activar la pestaña **Actions → Update Verified RSS Inbox** en GitHub y descomentar el `cron` en `.github/workflows/update-news.yml` para actualizar automáticamente `data/verified_inbox.json` cada 12 horas.
-
-### 3. Siguiente paso recomendado (automatización con IA)
-Si deseas traducir y resumir automáticamente los candidatos de `data/inbox.json` a ES/EN/PT/FR, puedes añadir un secreto en **Settings → Secrets and variables → Actions** (por ejemplo, una API key de traducción/LLM) y extender `scripts/fetch_feeds.py` para generar los resúmenes con atribución antes de hacer commit.
+También puedes ejecutar **Actions → Update Verified RSS Inbox** manualmente en GitHub o descomentar el bloque `schedule` en `.github/workflows/update-news.yml` para actualizar automáticamente cada 12 horas.
 
 ---
 

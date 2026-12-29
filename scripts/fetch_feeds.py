@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """
-fetch_feeds.py — Agregador RSS ético con verificación cruzada (mínimo 2 medios).
+fetch_feeds.py — Agregador RSS ético con verificación cruzada (mínimo 2 medios)
+y traducción automática a los 4 idiomas de lectura (ES, EN, PT, FR).
 
-Reglas editoriales estrictas:
+Reglas editoriales internas:
 1. PROHIBIDO inventar información: conserva únicamente titular, enlace, fecha,
-   imagen (solo si el propio RSS la provee) y fragmento textual literal.
+   imagen (solo si el propio RSS la provee) y fragmento textual original.
 2. PROHIBIDO promover notas de un solo medio: solo escribe en
    data/verified_inbox.json las historias confirmadas por al menos
    MIN_INDEPENDENT_OUTLETS medios con distinto `outletGroup`.
 3. Las notas de un solo medio quedan en cuarentena en
    data/unverified_candidates.json con `"publishable": false`.
+4. Política multilingüe: cada historia verificada y sus fuentes se entregan
+   traducidas a `es`, `en`, `pt` y `fr` para que toda la página pueda leerse
+   en un solo idioma a la vez.
 
 Uso:
     python3 scripts/fetch_feeds.py
@@ -17,13 +21,16 @@ Uso:
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
+import os
 import re
 import ssl
 import sys
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -36,9 +43,10 @@ SOURCES_FILE = ROOT / "data" / "sources.json"
 VERIFIED_FILE = ROOT / "data" / "verified_inbox.json"
 UNVERIFIED_FILE = ROOT / "data" / "unverified_candidates.json"
 
+TARGET_LANGS = ("es", "en", "pt", "fr")
 MAX_ITEMS_PER_FEED = 25
 DEFAULT_MIN_OUTLETS = 2
-USER_AGENT = "Mozilla/5.0 (compatible; ChispaNewsVerifier/1.0; +https://github.com/Foliria/chispa-news)"
+USER_AGENT = "Mozilla/5.0 (compatible; ChispaNewsAggregator/2.0; +https://github.com/Foliria/chispa-news)"
 
 # XML namespaces commonly used for real RSS media thumbnails
 NS = {
@@ -63,13 +71,13 @@ STOPWORDS = {
     "dead", "death", "deaths", "notable", "record", "records", "global", "streaming",
     "report", "reports", "announces", "announce", "official", "release", "releases",
     "2024", "2025", "2026", "2027", "jan", "feb", "mar", "apr", "may", "jun", "jul",
-    "aug", "sep", "oct", "nov", "dec", "hot", "week", "ahead", "inside", "look",
+    "aug", "sep", "oct", "nov", "dec", "hot", "ahead", "inside", "look",
     "praises", "sets", "debut", "debuts", "premiere", "box", "office", "million",
     # ES
     "los", "las", "del", "por", "para", "con", "sin", "sobre", "entre", "desde", "hasta",
     "como", "pero", "mas", "que", "una", "uno", "unos", "unas", "este", "esta", "estos",
     "estas", "ese", "esa", "sus", "fue", "fueron", "son", "han", "habia", "ser", "ano",
-    "anos", "tras", "nuevo", "nueva", "mejor", "todo", "todos", "todas", "muere", "murió",
+    "anos", "tras", "nuevo", "nueva", "mejor", "todo", "todos", "todas", "muere", "murio",
     "estreno", "serie", "pelicula", "cine", "musica", "navidad", "historia", "mundo",
     # PT
     "com", "sem", "uma", "uns", "umas", "dos", "das", "pelo", "pela", "mais", "nao",
@@ -87,6 +95,19 @@ def strip_html(raw: str) -> str:
     text = re.sub(r"<[^>]+>", " ", raw or "")
     text = html.unescape(text)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def clean_snippet(raw: str, max_len: int = 280) -> str:
+    """Limpia fragmentos RSS evitando cortes a mitad de palabra y coletillas de portal."""
+    text = strip_html(raw)
+    # Quitar coletillas típicas de RSS como "Leia mais (12/28/2026 - 14h32)" o "[...]"
+    text = re.sub(r"\s*Leia mais\s*\([^)]*\)\s*$", "", text, flags=re.IGNORECASE)
+    text = re.sub(r"\s*\[\s*(?:\.{3}|…)?\s*\]?\s*$", "", text)
+    text = text.strip()
+    if len(text) <= max_len:
+        return text
+    clipped = text[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:-—([\"'“‘")
+    return f"{clipped}…" if clipped else text[:max_len]
 
 
 def clean_url(url: str) -> str:
@@ -118,7 +139,6 @@ def tokenize(title: str) -> tuple[set[str], set[str]]:
         if idx > 0 and word[0].isupper() and len(norm) >= 4:
             entities.add(norm)
         elif word[0].isupper() and len(norm) >= 5 and idx == 0:
-            # Solo incluye primera palabra si parece nombre propio largo
             entities.add(norm)
 
     return tokens, entities
@@ -207,18 +227,18 @@ def parse_feed(xml_bytes: bytes, source: dict) -> list[dict]:
             summary = entry.findtext("description", default="")
             pub_date = entry.findtext("pubDate", default="")
 
-        clean_title = strip_html(title)
+        title_clean = strip_html(title)
         source_url = clean_url(link)
-        clean_summary = strip_html(summary)[:320]
-        if not clean_title or not source_url:
+        snippet_clean = clean_snippet(summary)
+        if not title_clean or not source_url:
             continue
 
-        tokens, entities = tokenize(clean_title)
+        tokens, entities = tokenize(title_clean)
         items.append(
             {
-                "title": clean_title,
+                "title": title_clean,
                 "sourceUrl": source_url,
-                "snippet": clean_summary,
+                "snippet": snippet_clean,
                 "imageUrl": extract_image_url(entry),
                 "publishedRaw": pub_date.strip(),
                 "publishedIso": parse_iso_date(pub_date),
@@ -250,7 +270,6 @@ def are_same_story(a: dict, b: dict) -> bool:
     jaccard = len(shared) / len(ta | tb)
     shared_entities = a["_entities"] & b["_entities"]
 
-    # Exige coincidencia fuerte de vocabulario específico o al menos 2 nombres propios + 4 términos comunes.
     if jaccard >= 0.40 and len(shared) >= 3:
         return True
     if len(shared_entities) >= 2 and len(shared) >= 4:
@@ -300,6 +319,182 @@ def pick_best_image(sources: list[dict]) -> str:
     return ""
 
 
+# ── Multilingual Translation (ES / EN / PT / FR) ──────────────────────────────
+
+
+def text_signature(title: str, snippet: str) -> str:
+    raw = f"{title}\n{snippet}".encode("utf-8")
+    return hashlib.sha1(raw).hexdigest()[:16]
+
+
+def load_existing_translation_cache() -> dict[str, dict]:
+    """Reutiliza traducciones previas de data/verified_inbox.json por sourceUrl."""
+    cache: dict[str, dict] = {}
+    if not VERIFIED_FILE.exists():
+        return cache
+    try:
+        prev = json.loads(VERIFIED_FILE.read_text(encoding="utf-8"))
+        for story in prev.get("verifiedStories", []):
+            for src in story.get("sources", []):
+                url = src.get("sourceUrl")
+                trans = src.get("translations")
+                if url and isinstance(trans, dict):
+                    cache[url] = {
+                        "sig": text_signature(src.get("title", ""), src.get("snippet", "")),
+                        "translations": trans,
+                    }
+    except Exception:
+        pass
+    return cache
+
+
+def translate_via_deepl(text: str, source_lang: str, target_lang: str, api_key: str) -> str:
+    deepl_map = {"es": "ES", "en": "EN-US", "pt": "PT-BR", "fr": "FR"}
+    endpoint = (
+        "https://api-free.deepl.com/v2/translate"
+        if api_key.endswith(":fx")
+        else "https://api.deepl.com/v2/translate"
+    )
+    payload = urllib.parse.urlencode(
+        {
+            "text": text,
+            "source_lang": source_lang.upper(),
+            "target_lang": deepl_map.get(target_lang, target_lang.upper()),
+        }
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        endpoint,
+        data=payload,
+        headers={
+            "Authorization": f"DeepL-Auth-Key {api_key}",
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=10) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    translations = data.get("translations") or []
+    return translations[0].get("text", "").strip() if translations else ""
+
+
+def translate_via_gtx(text: str, source_lang: str, target_lang: str) -> str:
+    params = urllib.parse.urlencode(
+        {
+            "client": "gtx",
+            "sl": source_lang,
+            "tl": target_lang,
+            "dt": "t",
+            "q": text,
+        }
+    )
+    url = f"https://translate.googleapis.com/translate_a/single?{params}"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=10) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if isinstance(data, list) and data and isinstance(data[0], list):
+        parts = [seg[0] for seg in data[0] if isinstance(seg, list) and seg and seg[0]]
+        return "".join(parts).strip()
+    return ""
+
+
+def translate_via_mymemory(text: str, source_lang: str, target_lang: str) -> str:
+    params = urllib.parse.urlencode({"q": text, "langpair": f"{source_lang}|{target_lang}"})
+    url = f"https://api.mymemory.translated.net/get?{params}"
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=10) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    translated = (data.get("responseData") or {}).get("translatedText", "").strip()
+    if translated and "MYMEMORY WARNING" not in translated.upper():
+        return html.unescape(translated)
+    return ""
+
+
+def translate_text(
+    text: str,
+    source_lang: str,
+    target_lang: str,
+    memo: dict[tuple[str, str, str], str],
+) -> str:
+    text = (text or "").strip()
+    if not text or source_lang == target_lang:
+        return text
+
+    key = (source_lang, target_lang, text)
+    if key in memo:
+        return memo[key]
+
+    api_key = os.environ.get("DEEPL_API_KEY", "").strip()
+    providers = []
+    if api_key:
+        providers.append(lambda: translate_via_deepl(text, source_lang, target_lang, api_key))
+    providers.append(lambda: translate_via_gtx(text, source_lang, target_lang))
+    providers.append(lambda: translate_via_mymemory(text, source_lang, target_lang))
+
+    for provider in providers:
+        try:
+            result = provider()
+            if result:
+                memo[key] = result
+                return result
+        except Exception:
+            continue
+
+    memo[key] = text
+    return text
+
+
+def populate_story_translations(
+    story: dict,
+    url_cache: dict[str, dict],
+    memo: dict[tuple[str, str, str], str],
+) -> None:
+    """Garantiza traducciones en ES, EN, PT y FR para cada fuente y para la historia principal."""
+    sources = story.get("sources", [])
+    for src in sources:
+        src_lang = src.get("sourceLang", "en")
+        title = src.get("title", "")
+        snippet = src.get("snippet", "")
+        sig = text_signature(title, snippet)
+
+        cached = url_cache.get(src.get("sourceUrl", ""))
+        cached_map = cached["translations"] if (cached and cached.get("sig") == sig) else {}
+
+        trans_map: dict[str, dict[str, str]] = {}
+        for lang in TARGET_LANGS:
+            if lang == src_lang:
+                trans_map[lang] = {"title": title, "snippet": snippet}
+            elif lang in cached_map and cached_map[lang].get("title"):
+                trans_map[lang] = {
+                    "title": cached_map[lang]["title"],
+                    "snippet": cached_map[lang].get("snippet", ""),
+                }
+            else:
+                trans_map[lang] = {
+                    "title": translate_text(title, src_lang, lang, memo),
+                    "snippet": translate_text(snippet, src_lang, lang, memo) if snippet else "",
+                }
+        src["translations"] = trans_map
+
+    # Para la historia principal, prioriza un medio nativo en ese idioma si existe;
+    # si no, usa la traducción de la fuente principal.
+    story_translations: dict[str, dict[str, str]] = {}
+    lead_source = sources[0] if sources else {}
+    for lang in TARGET_LANGS:
+        native = next((s for s in sources if s.get("sourceLang") == lang), None)
+        if native:
+            story_translations[lang] = {
+                "title": native.get("title", ""),
+                "snippet": native.get("snippet", ""),
+            }
+        else:
+            lead_t = (lead_source.get("translations") or {}).get(lang, {})
+            story_translations[lang] = {
+                "title": lead_t.get("title") or story.get("referenceTitle", ""),
+                "snippet": lead_t.get("snippet") or lead_source.get("snippet", ""),
+            }
+    story["translations"] = story_translations
+
+
 def main() -> int:
     if not SOURCES_FILE.exists():
         print(f"Missing {SOURCES_FILE}", file=sys.stderr)
@@ -308,6 +503,8 @@ def main() -> int:
     config = json.loads(SOURCES_FILE.read_text(encoding="utf-8"))
     sources = config.get("feeds", [])
     min_outlets = int(config.get("policy", {}).get("minIndependentOutlets", DEFAULT_MIN_OUTLETS))
+    url_cache = load_existing_translation_cache()
+    memo: dict[tuple[str, str, str], str] = {}
 
     all_items: list[dict] = []
     seen_urls: set[str] = set()
@@ -348,42 +545,35 @@ def main() -> int:
             dates = [s.get("publishedIso") for s in clean_sources if s.get("publishedIso")]
             latest_date = max(dates) if dates else ""
             ref_title = clean_sources[0]["title"]
-            # Elegir la categoría mayoritaria si hay varias
             cat_counts: dict[str, int] = defaultdict(int)
             for s in clean_sources:
                 cat_counts[s["category"]] += 1
             primary_cat = max(cat_counts.items(), key=lambda kv: kv[1])[0]
 
-            verified.append(
-                {
-                    "id": slugify(ref_title),
-                    "status": "verified",
-                    "publishable": True,
-                    "primaryCategory": primary_cat,
-                    "categories": categories,
-                    "independentOutletCount": len(unique_outlets),
-                    "outletGroups": unique_outlets,
-                    "languagesFound": langs,
-                    "latestPublishedAt": latest_date,
-                    "imageUrl": pick_best_image(clean_sources),
-                    "referenceTitle": ref_title,
-                    "sources": clean_sources,
-                }
-            )
+            story_obj = {
+                "id": slugify(ref_title),
+                "status": "verified",
+                "publishable": True,
+                "primaryCategory": primary_cat,
+                "categories": categories,
+                "independentOutletCount": len(unique_outlets),
+                "outletGroups": unique_outlets,
+                "languagesFound": langs,
+                "latestPublishedAt": latest_date,
+                "imageUrl": pick_best_image(clean_sources),
+                "referenceTitle": ref_title,
+                "sources": clean_sources,
+            }
+            populate_story_translations(story_obj, url_cache, memo)
+            verified.append(story_obj)
         else:
             for item in clean_sources:
                 item["publishable"] = False
                 item["reason"] = f"Menos de {min_outlets} medios independientes confirmando este hecho"
                 unverified.append(item)
 
-    verified.sort(
-        key=lambda c: (-c["independentOutletCount"], c.get("latestPublishedAt") or ""),
-        reverse=False,
-    )
-    # Sort secondary by newest date descending while keeping highest outlet count first
     verified.sort(key=lambda c: (c["independentOutletCount"], c.get("latestPublishedAt") or ""), reverse=True)
 
-    # Guarantee unique IDs
     used_ids: set[str] = set()
     for v in verified:
         base_id = v["id"]
@@ -401,7 +591,7 @@ def main() -> int:
         "policy": {
             "minIndependentOutlets": min_outlets,
             "noInvention": True,
-            "note": "SOLO contiene hechos confirmados por al menos 2 medios independientes (distinto outletGroup). Todo titular, fragmento e imagen proviene literalmente de los RSS originales.",
+            "readingLanguages": list(TARGET_LANGS),
         },
         "stats": {
             "feedsOk": ok_feeds,
@@ -429,7 +619,7 @@ def main() -> int:
     print(
         f"\nRESUMEN: {ok_feeds} feeds OK, {warn_feeds} con aviso | "
         f"{len(all_items)} titulares analizados | "
-        f"{len(verified)} historias VERIFICADAS (>={min_outlets} medios distintos) | "
+        f"{len(verified)} historias verificadas y traducidas a {', '.join(TARGET_LANGS)} | "
         f"{len(unverified)} en cuarentena (1 medio)."
     )
     return 0
