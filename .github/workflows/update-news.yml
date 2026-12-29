@@ -2,9 +2,9 @@ name: Update Verified RSS Inbox
 
 on:
   workflow_dispatch:
-  schedule:
-    # Descomenta la siguiente línea cuando quieras automatizar la verificación cada 12 horas:
-    # - cron: "0 */12 * * *"
+  # Descomenta las siguientes líneas cuando quieras automatizar la actualización cada 12 horas:
+  # schedule:
+  #   - cron: "0 */12 * * *"
 
 permissions:
   contents: write

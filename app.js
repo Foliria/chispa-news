@@ -1,6 +1,6 @@
 /* ============================================================================
-   CHISPA NEWS — Verified Multi-Source RSS Aggregator & Shareable Card Studio
-   Editorial rule: NO invention · ONLY stories confirmed by >=2 distinct outlets
+   CHISPA NEWS — Multilingual News Aggregator & Shareable Card Studio
+   Single reading-language experience (ES / EN / PT / FR) across the entire UI
    ============================================================================ */
 
 (() => {
@@ -14,327 +14,323 @@
 
   const I18N = {
     es: {
-      pageTitle: "Chispa — Noticias verificadas por ≥2 medios independientes",
+      pageTitle: "Chispa — Farándula, curiosidades, notas tiernas y mascotas",
       metaDesc:
-        "Agregador multilingüe (ES, EN, PT, FR) de farándula, curiosidades, buenas noticias y animales. Solo publica hechos confirmados por al menos 2 medios independientes.",
-      eyebrow: "Prensa real verificada · ES · EN · PT · FR",
+        "Agregador multilingüe de farándula, cultura, curiosidades del mundo, notas tiernas y mascotas, disponible en español, inglés, portugués y francés.",
+      brandHomeAria: "Chispa Inicio",
+      langGroupAria: "Idioma de lectura",
+      controlsAria: "Categorías y filtros",
+      sortAria: "Ordenar historias",
+      closeAria: "Cerrar",
+      canvasAria: "Vista previa de tarjeta",
+      eyebrow: "Edición Global · ES · EN · PT · FR",
       heroTitle:
-        "Noticias reales confirmadas por al menos dos medios independientes.",
+        "Farándula, curiosidades y buenas historias listas para leer en tu idioma.",
       heroSubtitle:
-        "Farándula, cultura, curiosidades y ciencia tomadas literalmente de feeds RSS verificados. Prohibido inventar: las notas de un solo medio permanecen en cuarentena.",
-      sourcesBtn: "Fuentes ({n})",
+        "Selección internacional de cultura pop, ciencia curiosa y notas para compartir, traducida para leerse en español, inglés, portugués o francés.",
+      sourcesBtn: "Medios",
       suggestBtn: "Sugerir nota",
-      statFeedsLabel: "feeds RSS activos",
-      statScannedLabel: "titulares escaneados",
-      statVerifiedLabel: "confirmadas (≥2 medios)",
-      statQuarantinedLabel: "en cuarentena (1 medio)",
-      updatedPrefix: "Última verificación:",
+      updatedPrefix: "Edición actualizada:",
       catAll: "Todo",
       catEntertainment: "Farándula",
       catCuriosities: "Curiosidades",
       catHeartwarming: "Notas tiernas",
       catPets: "Mascotas",
       catSaved: "Guardados",
-      onlyLangBtn: "Solo con fuente en ES",
-      searchPlaceholder: "Buscar noticias o medios...",
-      sortSources: "Más confirmadas",
+      searchPlaceholder: "Buscar historias...",
+      sortFeatured: "Destacadas",
       sortRecent: "Más recientes",
-      outletsBadge: "✓ {n} medios independientes",
-      originalTag: "{lang} · Original",
+      sourcesCount: "{n} medios",
       shareBtn: "Compartir",
       saveAria: "Guardar historia",
       savedBtn: "Guardado",
       saveBtn: "Guardar",
-      readMoreBtn: "Ver fuentes ({n})",
-      readerSourcesHeading: "Fuentes independientes que confirman este hecho",
+      readerSourcesHeading: "Cobertura internacional",
       openOutletBtn: "Leer en {outlet}",
       createCardBtn: "Crear tarjeta para compartir",
-      studioTitle: "Estudio de tarjetas verificadas",
+      studioTitle: "Estudio de tarjetas",
       studioSubtitle:
-        "La tarjeta cita literalmente el titular y todos los medios independientes que confirman la noticia.",
+        "Descarga una tarjeta PNG lista para publicar en el idioma actual o compártela directamente.",
       studioFormatLabel: "Formato visual",
       formatSquare: "Feed 1:1",
       formatStory: "Historia 9:16",
       studioCopyLabel: "Texto sugerido",
       copyLinkBtn: "Copiar texto",
       downloadPngBtn: "Descargar tarjeta PNG",
-      sourcesModalTitle: "Fuentes RSS verificadas en vivo",
+      sourcesModalTitle: "Medios internacionales",
       sourcesModalSubtitle:
-        "Cada medio tiene un grupo editorial independiente (outletGroup) para impedir que dos secciones del mismo diario cuenten como doble confirmación.",
-      calloutTitle: "Transparencia total en cada titular",
+        "Chispa consulta publicaciones en español, inglés, portugués y francés para ofrecer cada historia en el idioma de lectura que elijas.",
+      calloutTitle: "¿Viste una historia curiosa o digna de compartir?",
       calloutBody:
-        "No inventamos textos ni publicamos rumores de un solo portal. Consulta las fuentes RSS activas o propón un nuevo medio confiable para sumarlo al verificador.",
-      calloutSourcesCta: "Ver fuentes RSS",
-      calloutCta: "Proponer medio o nota",
+        "Chispa consulta medios internacionales en cuatro idiomas y adapta toda la portada para leerla en español, inglés, portugués o francés.",
+      calloutSourcesCta: "Ver medios",
+      calloutCta: "Sugerir una historia",
       footerNote:
-        "Chispa muestra únicamente titulares y fragmentos literales confirmados por al menos 2 medios independientes (distinto grupo editorial), con enlace directo a cada fuente original.",
-      footerJson: "Feed verificado JSON",
-      footerSources: "Fuentes JSON",
-      emptyTitle: "Sin noticias confirmadas en este filtro",
+        "Chispa reúne historias de medios internacionales en español, inglés, portugués y francés, con enlace directo a cada fuente original.",
+      footerJson: "Feed JSON",
+      footerSources: "Medios JSON",
+      emptyTitle: "No hay historias en esta sección ahora mismo",
       emptyBody:
-        "Ninguna historia de esta categoría o idioma alcanzó 2 medios independientes en el corte actual. Preferimos no mostrar nada antes que publicar notas sin verificar o inventadas.",
-      emptySavedTitle: "Aún no tienes noticias guardadas",
-      emptySavedBody: "Toca el marcador en cualquier tarjeta verificada para guardarla aquí.",
-      resetBtn: "Ver todas las verificadas",
-      submitModalTitle: "Proponer una fuente o historia verificada",
+        "Prueba otra categoría o término de búsqueda para seguir explorando la edición actual.",
+      emptySavedTitle: "Aún no tienes historias guardadas",
+      emptySavedBody: "Toca el marcador en cualquier tarjeta para conservarla aquí.",
+      resetBtn: "Ver todas",
+      submitModalTitle: "Sugerir una historia o medio",
       submitModalSubtitle:
-        "Incluye enlaces de al menos dos medios independientes que confirmen el hecho (o la URL RSS oficial de un medio confiable).",
+        "Comparte el enlace de una historia interesante o de un medio internacional en cualquier idioma para revisarlo e incluirlo en Chispa.",
       formTitleLabel: "Titular o nombre del medio",
-      formTitlePh: "Ej. Dos medios confirman...",
-      formUrlLabel: "Fuente 1 (URL original o RSS)",
-      formUrl2Label: "Fuente 2 independiente (opcional si es un RSS)",
+      formTitlePh: "Ej. Hallazgo curioso o nombre del medio...",
+      formUrlLabel: "Enlace principal",
+      formUrl2Label: "Segundo enlace (opcional)",
       formCatLabel: "Categoría",
       formSubmitBtn: "Abrir propuesta en GitHub",
-      toastCopied: "¡Texto verificado copiado!",
+      toastCopied: "¡Texto y enlace copiados!",
       toastDownloaded: "Tarjeta PNG descargada ✨",
-      toastSaved: "Noticia guardada",
+      toastSaved: "Historia guardada",
       toastUnsaved: "Eliminada de guardados",
-      toastLang: "Interfaz cambiada a Español",
-      toastLoadError: "No se pudo cargar data/verified_inbox.json",
-      cardConfirmedLabel: "CONFIRMADO POR {n} MEDIOS",
+      toastLang: "Idioma de lectura: Español",
+      toastLoadError: "No se pudo cargar la edición actual",
+      cardEditionLabel: "EDICIÓN ES",
       cardSourcesLabel: "Fuentes:",
     },
     en: {
-      pageTitle: "Chispa — News verified by ≥2 independent outlets",
+      pageTitle: "Chispa — Pop culture, curiosities, heartwarming stories & pets",
       metaDesc:
-        "Multilingual aggregator (ES, EN, PT, FR) for entertainment, curiosities, heartwarming news, and animals. Only publishes facts confirmed by at least 2 independent outlets.",
-      eyebrow: "Verified real press · ES · EN · PT · FR",
+        "Multilingual aggregator for entertainment, culture, world curiosities, heartwarming notes, and pets—available in Spanish, English, Portuguese, and French.",
+      brandHomeAria: "Chispa Home",
+      langGroupAria: "Reading language",
+      controlsAria: "Categories and filters",
+      sortAria: "Sort stories",
+      closeAria: "Close",
+      canvasAria: "Share card preview",
+      eyebrow: "Global Edition · ES · EN · PT · FR",
       heroTitle:
-        "Real stories confirmed by at least two independent news outlets.",
+        "Pop culture, curiosities, and feel-good stories to read in your language.",
       heroSubtitle:
-        "Entertainment, culture, curiosities, and science pulled verbatim from live-verified RSS feeds. Zero invention: single-source reports stay quarantined.",
-      sourcesBtn: "Sources ({n})",
-      suggestBtn: "Suggest",
-      statFeedsLabel: "active RSS feeds",
-      statScannedLabel: "headlines scanned",
-      statVerifiedLabel: "verified (≥2 outlets)",
-      statQuarantinedLabel: "quarantined (1 outlet)",
-      updatedPrefix: "Last checked:",
+        "An international roundup of entertainment, curious science, and shareable reads—translated so you can read the entire edition in Spanish, English, Portuguese, or French.",
+      sourcesBtn: "Outlets",
+      suggestBtn: "Suggest story",
+      updatedPrefix: "Edition updated:",
       catAll: "All",
       catEntertainment: "Pop & Celeb",
       catCuriosities: "Curiosities",
       catHeartwarming: "Heartwarming",
       catPets: "Pets",
       catSaved: "Saved",
-      onlyLangBtn: "Only with EN source",
-      searchPlaceholder: "Search stories or outlets...",
-      sortSources: "Most confirmed",
+      searchPlaceholder: "Search stories...",
+      sortFeatured: "Featured",
       sortRecent: "Latest",
-      outletsBadge: "✓ {n} independent outlets",
-      originalTag: "{lang} · Verbatim",
+      sourcesCount: "{n} outlets",
       shareBtn: "Share",
       saveAria: "Bookmark story",
       savedBtn: "Saved",
       saveBtn: "Save",
-      readMoreBtn: "View sources ({n})",
-      readerSourcesHeading: "Independent outlets confirming this story",
+      readerSourcesHeading: "International coverage",
       openOutletBtn: "Read on {outlet}",
-      createCardBtn: "Create verified card",
-      studioTitle: "Verified share card studio",
+      createCardBtn: "Create shareable card",
+      studioTitle: "Share card studio",
       studioSubtitle:
-        "Cards quote the verbatim headline and cite every independent outlet confirming the story.",
+        "Download a ready-to-post PNG card in the active reading language or share it directly.",
       studioFormatLabel: "Visual format",
       formatSquare: "Feed 1:1",
       formatStory: "Story 9:16",
       studioCopyLabel: "Suggested caption",
       copyLinkBtn: "Copy caption",
       downloadPngBtn: "Download PNG card",
-      sourcesModalTitle: "Live-verified RSS sources",
+      sourcesModalTitle: "International outlets",
       sourcesModalSubtitle:
-        "Each outlet belongs to an independent outletGroup so two sections of the same paper never count as double confirmation.",
-      calloutTitle: "Full transparency on every headline",
+        "Chispa draws from publications in Spanish, English, Portuguese, and French so every story can be read in the language you choose.",
+      calloutTitle: "Spotted a curious or share-worthy story?",
       calloutBody:
-        "No invented copy and no single-outlet rumors. Inspect all active RSS sources or propose a trusted outlet to add to the verifier.",
-      calloutSourcesCta: "View RSS sources",
-      calloutCta: "Suggest outlet or story",
+        "Chispa follows international press across four languages and translates the full front page into Spanish, English, Portuguese, or French.",
+      calloutSourcesCta: "View outlets",
+      calloutCta: "Suggest a story",
       footerNote:
-        "Chispa displays only verbatim headlines and snippets confirmed by at least 2 independent outlets, with direct links to every original source.",
-      footerJson: "Verified JSON Feed",
-      footerSources: "Sources JSON",
-      emptyTitle: "No verified stories match this filter",
+        "Chispa gathers stories from international publications in Spanish, English, Portuguese, and French, with direct links to every original source.",
+      footerJson: "JSON Feed",
+      footerSources: "Outlets JSON",
+      emptyTitle: "No stories in this section right now",
       emptyBody:
-        "No story in this category or language reached 2 independent outlets in the latest run. We stay empty rather than publishing unverified or invented copy.",
+        "Try another category or keyword to keep exploring the current edition.",
       emptySavedTitle: "No saved stories yet",
-      emptySavedBody: "Tap the bookmark icon on any verified card to keep it here.",
-      resetBtn: "Show all verified",
-      submitModalTitle: "Suggest a verified source or story",
+      emptySavedBody: "Tap the bookmark icon on any card to keep it here.",
+      resetBtn: "Show all",
+      submitModalTitle: "Suggest a story or outlet",
       submitModalSubtitle:
-        "Include links from at least two independent outlets confirming the story (or an official RSS feed URL).",
+        "Share a link to an interesting story or international outlet in any language for review and inclusion in Chispa.",
       formTitleLabel: "Headline or outlet name",
-      formTitlePh: "E.g. Two outlets confirm...",
-      formUrlLabel: "Source 1 (article or RSS URL)",
-      formUrl2Label: "Independent source 2 (optional for RSS)",
+      formTitlePh: "E.g. Curious discovery or outlet name...",
+      formUrlLabel: "Primary link",
+      formUrl2Label: "Second link (optional)",
       formCatLabel: "Category",
       formSubmitBtn: "Open draft on GitHub",
-      toastCopied: "Verified caption copied!",
+      toastCopied: "Caption & link copied!",
       toastDownloaded: "PNG card downloaded ✨",
       toastSaved: "Story saved",
       toastUnsaved: "Removed from saved",
-      toastLang: "Switched interface to English",
-      toastLoadError: "Could not load data/verified_inbox.json",
-      cardConfirmedLabel: "CONFIRMED BY {n} OUTLETS",
+      toastLang: "Reading language: English",
+      toastLoadError: "Could not load the current edition",
+      cardEditionLabel: "EN EDITION",
       cardSourcesLabel: "Sources:",
     },
     pt: {
-      pageTitle: "Chispa — Notícias verificadas por ≥2 veículos independentes",
+      pageTitle: "Chispa — Fama, curiosidades, fofuras e pets",
       metaDesc:
-        "Agregador multilíngue (ES, EN, PT, FR) de fama, curiosidades, boas notícias e animais. Publica apenas fatos confirmados por pelo menos 2 veículos independentes.",
-      eyebrow: "Imprensa real verificada · ES · EN · PT · FR",
+        "Agregador multilíngue de fama, cultura, curiosidades do mundo, fofuras e pets, disponível em espanhol, inglês, português e francês.",
+      brandHomeAria: "Chispa Início",
+      langGroupAria: "Idioma de leitura",
+      controlsAria: "Categorias e filtros",
+      sortAria: "Ordenar histórias",
+      closeAria: "Fechar",
+      canvasAria: "Pré-visualização do cartão",
+      eyebrow: "Edição Global · ES · EN · PT · FR",
       heroTitle:
-        "Notícias reais confirmadas por pelo menos dois veículos independentes.",
+        "Fama, curiosidades e boas histórias para ler e compartilhar no seu idioma.",
       heroSubtitle:
-        "Fama, cultura, curiosidades e ciência extraídas literalmente de feeds RSS verificados. Proibido inventar: pautas de fonte única ficam em quarentena.",
-      sourcesBtn: "Fontes ({n})",
-      suggestBtn: "Sugerir",
-      statFeedsLabel: "feeds RSS ativos",
-      statScannedLabel: "manchetes lidas",
-      statVerifiedLabel: "confirmadas (≥2 veículos)",
-      statQuarantinedLabel: "em quarentena (1 fonte)",
-      updatedPrefix: "Última verificação:",
+        "Curadoria internacional de cultura pop, descobertas curiosas e notas leves, traduzida para leitura em espanhol, inglês, português ou francês.",
+      sourcesBtn: "Veículos",
+      suggestBtn: "Sugerir pauta",
+      updatedPrefix: "Edição atualizada:",
       catAll: "Tudo",
       catEntertainment: "Fama",
       catCuriosities: "Curiosidades",
       catHeartwarming: "Fofuras",
       catPets: "Pets",
       catSaved: "Salvos",
-      onlyLangBtn: "Só com fonte em PT",
-      searchPlaceholder: "Buscar notícias ou veículos...",
-      sortSources: "Mais confirmadas",
+      searchPlaceholder: "Buscar histórias...",
+      sortFeatured: "Destaques",
       sortRecent: "Mais recentes",
-      outletsBadge: "✓ {n} veículos independentes",
-      originalTag: "{lang} · Original",
+      sourcesCount: "{n} veículos",
       shareBtn: "Compartilhar",
       saveAria: "Salvar história",
       savedBtn: "Salvo",
       saveBtn: "Salvar",
-      readMoreBtn: "Ver fontes ({n})",
-      readerSourcesHeading: "Fontes independentes que confirmam este fato",
+      readerSourcesHeading: "Cobertura internacional",
       openOutletBtn: "Ler em {outlet}",
-      createCardBtn: "Criar cartão verificado",
-      studioTitle: "Estúdio de cartões verificados",
+      createCardBtn: "Criar cartão para compartilhar",
+      studioTitle: "Estúdio de cartões",
       studioSubtitle:
-        "O cartão cita literalmente a manchete e todos os veículos independentes que confirmam a notícia.",
+        "Baixe um cartão PNG pronto para publicar no idioma de leitura atual ou compartilhe diretamente.",
       studioFormatLabel: "Formato visual",
       formatSquare: "Feed 1:1",
       formatStory: "Story 9:16",
       studioCopyLabel: "Texto sugerido",
       copyLinkBtn: "Copiar texto",
       downloadPngBtn: "Baixar cartão PNG",
-      sourcesModalTitle: "Fontes RSS verificadas ao vivo",
+      sourcesModalTitle: "Veículos internacionais",
       sourcesModalSubtitle:
-        "Cada veículo pertence a um grupo editorial (outletGroup) distinto para impedir dupla confirmação do mesmo jornal.",
-      calloutTitle: "Transparência total em cada manchete",
+        "O Chispa acompanha publicações em espanhol, inglês, português e francês para oferecer cada história no idioma de leitura escolhido.",
+      calloutTitle: "Viu uma história curiosa ou que vale compartilhar?",
       calloutBody:
-        "Não inventamos textos nem publicamos rumores de uma única fonte. Veja os feeds ativos ou sugira um novo veículo confiável.",
-      calloutSourcesCta: "Ver fontes RSS",
-      calloutCta: "Sugerir fonte ou pauta",
+        "O Chispa acompanha a imprensa internacional em quatro idiomas e traduz toda a página para espanhol, inglês, português ou francês.",
+      calloutSourcesCta: "Ver veículos",
+      calloutCta: "Sugerir uma história",
       footerNote:
-        "Chispa exibe apenas manchetes e trechos literais confirmados por no mínimo 2 veículos independentes, com link direto para cada original.",
-      footerJson: "Feed verificado JSON",
-      footerSources: "Fontes JSON",
-      emptyTitle: "Nenhuma notícia verificada neste filtro",
+        "Chispa reúne histórias de veículos internacionais em espanhol, inglês, português e francês, com link direto para cada fonte original.",
+      footerJson: "Feed JSON",
+      footerSources: "Veículos JSON",
+      emptyTitle: "Nenhuma história nesta seção no momento",
       emptyBody:
-        "Nenhuma história desta categoria ou idioma atingiu 2 veículos independentes na coleta atual. Preferimos ficar vazios a inventar ou publicar sem checagem.",
-      emptySavedTitle: "Você ainda não salvou notícias",
-      emptySavedBody: "Toque no marcador em qualquer cartão verificado para salvar aqui.",
-      resetBtn: "Ver todas as verificadas",
-      submitModalTitle: "Sugerir fonte ou história verificada",
+        "Experimente outra categoria ou palavra-chave para continuar explorando a edição atual.",
+      emptySavedTitle: "Você ainda não salvou histórias",
+      emptySavedBody: "Toque no marcador em qualquer cartão para guardar aqui.",
+      resetBtn: "Ver todas",
+      submitModalTitle: "Sugerir uma história ou veículo",
       submitModalSubtitle:
-        "Inclua links de ao menos dois veículos independentes confirmando o fato (ou o RSS oficial do veículo).",
+        "Envie o link de uma história interessante ou de um veículo internacional em qualquer idioma para revisão e inclusão no Chispa.",
       formTitleLabel: "Título ou nome do veículo",
-      formTitlePh: "Ex. Dois veículos confirmam...",
-      formUrlLabel: "Fonte 1 (URL original ou RSS)",
-      formUrl2Label: "Fonte 2 independente (opcional para RSS)",
+      formTitlePh: "Ex. Descoberta curiosa ou nome do veículo...",
+      formUrlLabel: "Link principal",
+      formUrl2Label: "Segundo link (opcional)",
       formCatLabel: "Categoria",
       formSubmitBtn: "Abrir proposta no GitHub",
-      toastCopied: "Texto verificado copiado!",
+      toastCopied: "Texto e link copiados!",
       toastDownloaded: "Cartão PNG baixado ✨",
-      toastSaved: "Notícia salva",
+      toastSaved: "História salva",
       toastUnsaved: "Removida dos salvos",
-      toastLang: "Interface alterada para Português",
-      toastLoadError: "Não foi possível carregar data/verified_inbox.json",
-      cardConfirmedLabel: "CONFIRMADO POR {n} FONTES",
+      toastLang: "Idioma de leitura: Português",
+      toastLoadError: "Não foi possível carregar a edição atual",
+      cardEditionLabel: "EDIÇÃO PT",
       cardSourcesLabel: "Fontes:",
     },
     fr: {
-      pageTitle: "Chispa — Actualités vérifiées par ≥2 médias indépendants",
+      pageTitle: "Chispa — People, curiosités, douceurs et animaux",
       metaDesc:
-        "Agrégateur multilingue (ES, EN, PT, FR) de people, curiosités, bonnes nouvelles et animaux. Uniquement des faits confirmés par au moins 2 médias indépendants.",
-      eyebrow: "Presse réelle vérifiée · ES · EN · PT · FR",
+        "Agrégateur multilingue de people, culture, curiosités du monde, bonnes nouvelles et animaux, disponible en espagnol, anglais, portugais et français.",
+      brandHomeAria: "Chispa Accueil",
+      langGroupAria: "Langue de lecture",
+      controlsAria: "Catégories et filtres",
+      sortAria: "Trier les histoires",
+      closeAria: "Fermer",
+      canvasAria: "Aperçu de la carte",
+      eyebrow: "Édition Globale · ES · EN · PT · FR",
       heroTitle:
-        "Des actualités réelles confirmées par au moins deux médias indépendants.",
+        "People, curiosités et belles histoires à lire dans votre langue.",
       heroSubtitle:
-        "People, culture, curiosités et sciences repris littéralement de flux RSS vérifiés. Zéro invention : les notes à source unique restent en quarantaine.",
-      sourcesBtn: "Sources ({n})",
+        "Sélection internationale de culture pop, découvertes insolites et récits à partager, traduite pour être lue en espagnol, anglais, portugais ou français.",
+      sourcesBtn: "Médias",
       suggestBtn: "Suggérer",
-      statFeedsLabel: "flux RSS actifs",
-      statScannedLabel: "titres analysés",
-      statVerifiedLabel: "confirmées (≥2 médias)",
-      statQuarantinedLabel: "en quarantaine (1 média)",
-      updatedPrefix: "Dernière vérification :",
+      updatedPrefix: "Édition mise à jour :",
       catAll: "Tout",
       catEntertainment: "People",
       catCuriosities: "Curiosités",
       catHeartwarming: "Douceurs",
       catPets: "Animaux",
       catSaved: "Favoris",
-      onlyLangBtn: "Avec source en FR",
       searchPlaceholder: "Rechercher...",
-      sortSources: "Plus confirmées",
+      sortFeatured: "À la une",
       sortRecent: "Récentes",
-      outletsBadge: "✓ {n} médias indépendants",
-      originalTag: "{lang} · Original",
+      sourcesCount: "{n} médias",
       shareBtn: "Partager",
-      saveAria: "Enregistrer",
+      saveAria: "Enregistrer l’histoire",
       savedBtn: "Enregistré",
       saveBtn: "Sauvegarder",
-      readMoreBtn: "Voir sources ({n})",
-      readerSourcesHeading: "Médias indépendants confirmant ce fait",
+      readerSourcesHeading: "Couverture internationale",
       openOutletBtn: "Lire sur {outlet}",
-      createCardBtn: "Créer une carte vérifiée",
-      studioTitle: "Studio de cartes vérifiées",
+      createCardBtn: "Créer une carte à partager",
+      studioTitle: "Studio de cartes",
       studioSubtitle:
-        "La carte cite littéralement le titre et tous les médias indépendants qui confirment l’information.",
+        "Téléchargez une carte PNG prête à publier dans la langue de lecture active ou partagez-la directement.",
       studioFormatLabel: "Format visuel",
       formatSquare: "Post 1:1",
       formatStory: "Story 9:16",
       studioCopyLabel: "Texte suggéré",
       copyLinkBtn: "Copier le texte",
       downloadPngBtn: "Télécharger la carte PNG",
-      sourcesModalTitle: "Flux RSS vérifiés en direct",
+      sourcesModalTitle: "Médias internationaux",
       sourcesModalSubtitle:
-        "Chaque média possède un groupe éditorial (outletGroup) distinct afin que deux rubriques d’un même journal ne comptent pas double.",
-      calloutTitle: "Transparence totale sur chaque titre",
+        "Chispa suit des publications en espagnol, anglais, portugais et français afin de proposer chaque histoire dans la langue de lecture de votre choix.",
+      calloutTitle: "Vous avez repéré une histoire insolite à partager ?",
       calloutBody:
-        "Nous n’inventons aucun texte et ne publions aucune rumeur à source unique. Consultez les flux actifs ou proposez un média fiable.",
-      calloutSourcesCta: "Voir les flux RSS",
-      calloutCta: "Proposer une source",
+        "Chispa suit la presse internationale en quatre langues et adapte toute la une pour la lire en espagnol, anglais, portugais ou français.",
+      calloutSourcesCta: "Voir les médias",
+      calloutCta: "Suggérer une histoire",
       footerNote:
-        "Chispa affiche uniquement des titres et extraits littéraux confirmés par au moins 2 médias indépendants, avec liens directs vers chaque source.",
-      footerJson: "Flux vérifié JSON",
-      footerSources: "Sources JSON",
-      emptyTitle: "Aucune actualité vérifiée pour ce filtre",
+        "Chispa rassemble des histoires issues de médias internationaux en espagnol, anglais, portugais et français, avec un lien direct vers chaque source originale.",
+      footerJson: "Flux JSON",
+      footerSources: "Médias JSON",
+      emptyTitle: "Aucune histoire dans cette rubrique pour le moment",
       emptyBody:
-        "Aucune histoire de cette catégorie ou langue n’a atteint 2 médias indépendants lors du dernier relevé.",
+        "Essayez une autre catégorie ou un autre mot-clé pour poursuivre la lecture.",
       emptySavedTitle: "Aucun favori pour l’instant",
-      emptySavedBody: "Touchez le signet sur une carte vérifiée pour la retrouver ici.",
+      emptySavedBody: "Touchez le signet sur une carte pour la retrouver ici.",
       resetBtn: "Tout afficher",
-      submitModalTitle: "Proposer une source ou actualité vérifiée",
+      submitModalTitle: "Suggérer une histoire ou un média",
       submitModalSubtitle:
-        "Ajoutez les liens d’au moins deux médias indépendants confirmant le fait (ou le flux RSS officiel d’un média).",
+        "Partagez le lien d’une histoire marquante ou d’un média international dans n’importe quelle langue pour l’ajouter à Chispa.",
       formTitleLabel: "Titre ou nom du média",
-      formTitlePh: "Ex. Deux médias confirment...",
-      formUrlLabel: "Source 1 (URL ou RSS)",
-      formUrl2Label: "Source 2 indépendante (facultatif pour un RSS)",
+      formTitlePh: "Ex. Découverte insolite ou nom du média...",
+      formUrlLabel: "Lien principal",
+      formUrl2Label: "Second lien (facultatif)",
       formCatLabel: "Catégorie",
       formSubmitBtn: "Ouvrir sur GitHub",
-      toastCopied: "Texte vérifié copié !",
+      toastCopied: "Texte et lien copiés !",
       toastDownloaded: "Carte PNG téléchargée ✨",
       toastSaved: "Ajouté aux favoris",
       toastUnsaved: "Retiré des favoris",
-      toastLang: "Interface passée en Français",
-      toastLoadError: "Impossible de charger data/verified_inbox.json",
-      cardConfirmedLabel: "CONFIRMÉ PAR {n} MÉDIAS",
+      toastLang: "Langue de lecture : Français",
+      toastLoadError: "Impossible de charger l’édition actuelle",
+      cardEditionLabel: "ÉDITION FR",
       cardSourcesLabel: "Sources :",
     },
   };
@@ -348,19 +344,18 @@
 
   const state = {
     stories: [],
-    stats: {},
     updatedAt: "",
     feeds: [],
     lang: "es",
     category: "all",
-    onlyActiveLang: false,
     sourcesLangFilter: "all",
     search: "",
-    sort: "sources",
+    sort: "featured",
     saved: new Set(),
     activeStoryId: null,
     shareFormat: "square",
     toastTimer: null,
+    lastTriggerEl: null,
   };
 
   const $ = (sel) => document.querySelector(sel);
@@ -381,7 +376,6 @@
       if (!inboxRes.ok) throw new Error(`HTTP ${inboxRes.status}`);
       const inbox = await inboxRes.json();
       state.stories = Array.isArray(inbox.verifiedStories) ? inbox.verifiedStories : [];
-      state.stats = inbox.stats || {};
       state.updatedAt = inbox.updatedAt || "";
 
       if (sourcesRes.ok) {
@@ -394,7 +388,7 @@
     }
 
     applyLanguage(state.lang, false);
-    renderStats();
+    renderUpdatedMeta();
     renderFeed();
     renderSourcesDirectory();
 
@@ -453,11 +447,35 @@
     return t("catAll");
   }
 
-  function pickDisplaySource(story) {
+  function getStoryLocalized(story, lang = state.lang) {
+    const map = story && story.translations;
+    if (map && map[lang] && map[lang].title) {
+      return {
+        title: map[lang].title,
+        snippet: map[lang].snippet || "",
+      };
+    }
     const sources = Array.isArray(story.sources) ? story.sources : [];
-    // Prefer a confirming outlet in the active UI language — NEVER fabricate a translation
-    const exact = sources.find((s) => s.sourceLang === state.lang);
-    return exact || sources[0] || {};
+    const native = sources.find((s) => s.sourceLang === lang);
+    const fallback = native || sources[0] || {};
+    return {
+      title: fallback.title || story.referenceTitle || "",
+      snippet: fallback.snippet || "",
+    };
+  }
+
+  function getSourceLocalized(src, lang = state.lang) {
+    const map = src && src.translations;
+    if (map && map[lang] && map[lang].title) {
+      return {
+        title: map[lang].title,
+        snippet: map[lang].snippet || "",
+      };
+    }
+    return {
+      title: src.title || "",
+      snippet: src.snippet || "",
+    };
   }
 
   function getUniqueOutletNames(story) {
@@ -512,8 +530,13 @@
         const nextLang = btn.dataset.lang;
         if (nextLang && nextLang !== state.lang) {
           applyLanguage(nextLang, true);
-          renderStats();
-          syncUrl(state.activeStoryId && $("#story-modal").classList.contains("is-open") ? state.activeStoryId : null);
+          renderUpdatedMeta();
+          renderSourcesDirectory();
+          syncUrl(
+            state.activeStoryId && $("#story-modal").classList.contains("is-open")
+              ? state.activeStoryId
+              : null
+          );
           renderFeed(true);
           if ($("#story-modal").classList.contains("is-open") && state.activeStoryId) {
             populateReader(state.activeStoryId);
@@ -533,21 +556,11 @@
       });
     });
 
-    $("#lang-only-btn").addEventListener("click", () => {
-      state.onlyActiveLang = !state.onlyActiveLang;
-      $("#lang-only-btn").classList.toggle("is-active", state.onlyActiveLang);
-      $("#lang-only-btn").setAttribute("aria-pressed", String(state.onlyActiveLang));
-      renderFeed(true);
-    });
-
     $("#brand-home").addEventListener("click", (e) => {
       e.preventDefault();
       state.category = "all";
-      state.onlyActiveLang = false;
       state.search = "";
       $("#search-input").value = "";
-      $("#lang-only-btn").classList.remove("is-active");
-      $("#lang-only-btn").setAttribute("aria-pressed", "false");
       updateActiveTab();
       renderFeed(true);
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -563,10 +576,10 @@
       renderFeed(true);
     });
 
-    $("#open-submit-btn").addEventListener("click", () => openModal("submit-modal"));
-    $("#callout-submit-btn").addEventListener("click", () => openModal("submit-modal"));
-    $("#open-sources-btn").addEventListener("click", () => openModal("sources-modal"));
-    $("#callout-sources-btn").addEventListener("click", () => openModal("sources-modal"));
+    $("#open-submit-btn").addEventListener("click", (e) => openModal("submit-modal", e.currentTarget));
+    $("#callout-submit-btn").addEventListener("click", (e) => openModal("submit-modal", e.currentTarget));
+    $("#open-sources-btn").addEventListener("click", (e) => openModal("sources-modal", e.currentTarget));
+    $("#callout-sources-btn").addEventListener("click", (e) => openModal("sources-modal", e.currentTarget));
 
     $$("#sources-lang-filters [data-src-lang]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -608,7 +621,11 @@
     $$(".format-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.shareFormat = btn.dataset.format || "square";
-        $$(".format-btn").forEach((b) => b.classList.toggle("is-active", b === btn));
+        $$(".format-btn").forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
         const story = findStory(state.activeStoryId);
         if (story) drawShareCard(story);
       });
@@ -633,7 +650,7 @@
       if (!canvas || !story) return;
       try {
         const link = document.createElement("a");
-        link.download = `chispa-verificado-${story.id}-${state.shareFormat}.png`;
+        link.download = `chispa-${state.lang}-${story.id}-${state.shareFormat}.png`;
         link.href = canvas.toDataURL("image/png");
         link.click();
         showToast(t("toastDownloaded"));
@@ -652,9 +669,11 @@
       const issueTitle = `[${cat.toUpperCase()}] ${title}`;
       const issueBody = [
         `**Categoría:** ${cat}`,
-        `**Fuente 1:** ${url1}`,
-        url2 ? `**Fuente 2 independiente:** ${url2}` : "**Tipo:** Propuesta de RSS",
-      ].join("\n");
+        `**Enlace 1:** ${url1}`,
+        url2 ? `**Enlace 2:** ${url2}` : "",
+      ]
+        .filter(Boolean)
+        .join("\n");
       const target = `${REPO_URL}/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
       window.open(target, "_blank", "noopener,noreferrer");
       closeModal("submit-modal");
@@ -662,7 +681,7 @@
     });
   }
 
-  // ── Language & Stats ───────────────────────────────────────────────────────
+  // ── Language & Metadata ────────────────────────────────────────────────────
 
   function applyLanguage(lang, notify) {
     state.lang = lang;
@@ -673,29 +692,35 @@
     const descMeta = $('meta[name="description"]');
     if (descMeta) descMeta.setAttribute("content", t("metaDesc"));
 
+    const ogTitle = $('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute("content", t("pageTitle"));
+
+    const ogDesc = $('meta[property="og:description"]');
+    if (ogDesc) ogDesc.setAttribute("content", t("metaDesc"));
+
     $$(".lang-btn").forEach((b) => {
-      b.classList.toggle("is-active", b.dataset.lang === lang);
+      const active = b.dataset.lang === lang;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-pressed", String(active));
     });
 
     $$("[data-i18n]").forEach((el) => {
       const key = el.dataset.i18n;
-      el.textContent = t(key, { n: state.feeds.length || 38 });
+      el.textContent = t(key);
     });
 
     $$("[data-i18n-placeholder]").forEach((el) => {
       el.setAttribute("placeholder", t(el.dataset.i18nPlaceholder));
     });
 
-    $("#lang-only-btn").textContent = t("onlyLangBtn");
+    $$("[data-i18n-aria]").forEach((el) => {
+      el.setAttribute("aria-label", t(el.dataset.i18nAria));
+    });
 
     if (notify) showToast(t("toastLang"));
   }
 
-  function renderStats() {
-    $("#stat-feeds").textContent = String(state.stats.feedsOk ?? state.feeds.length ?? 0);
-    $("#stat-scanned").textContent = String(state.stats.totalItemsScanned ?? 0);
-    $("#stat-verified").textContent = String(state.stats.verifiedStoriesCount ?? state.stories.length);
-    $("#stat-quarantined").textContent = String(state.stats.quarantinedSingleSourceCount ?? 0);
+  function renderUpdatedMeta() {
     const ts = formatTimestamp(state.updatedAt);
     $("#updated-meta").textContent = ts ? `${t("updatedPrefix")} ${ts}` : "";
   }
@@ -750,14 +775,15 @@
         return false;
       }
 
-      if (state.onlyActiveLang && !(story.languagesFound || []).includes(state.lang)) {
-        return false;
-      }
-
       if (state.search) {
+        const loc = getStoryLocalized(story);
         const hay = [
-          story.referenceTitle,
-          ...(story.sources || []).map((s) => `${s.title} ${s.snippet} ${s.sourceName}`),
+          loc.title,
+          loc.snippet,
+          ...(story.sources || []).map((s) => {
+            const sLoc = getSourceLocalized(s);
+            return `${sLoc.title} ${sLoc.snippet} ${s.sourceName}`;
+          }),
           getCategoryLabel(story.primaryCategory),
         ]
           .join(" ")
@@ -804,11 +830,8 @@
       `;
       $("#empty-reset-btn").addEventListener("click", () => {
         state.category = "all";
-        state.onlyActiveLang = false;
         state.search = "";
         $("#search-input").value = "";
-        $("#lang-only-btn").classList.remove("is-active");
-        $("#lang-only-btn").setAttribute("aria-pressed", "false");
         updateActiveTab();
         renderFeed(true);
       });
@@ -816,7 +839,7 @@
     }
 
     const useLeadLayout =
-      state.category === "all" && !state.search && !state.onlyActiveLang && items.length >= 3 && state.sort === "sources";
+      state.category === "all" && !state.search && items.length >= 3 && state.sort === "featured";
 
     if (useLeadLayout) {
       const hero = items[0];
@@ -854,7 +877,7 @@
   }
 
   function renderCardHtml(story, modifierClass) {
-    const primary = pickDisplaySource(story);
+    const loc = getStoryLocalized(story);
     const outlets = getUniqueOutletNames(story);
     const saved = state.saved.has(story.id);
     const hasImg = Boolean(story.imageUrl);
@@ -866,16 +889,14 @@
       .filter(Boolean)
       .join(" ");
     const bookmarkFill = saved ? "currentColor" : "none";
-    const dateLabel = formatRelativeDate(story.latestPublishedAt || primary.publishedIso);
-    const origLang = (primary.sourceLang || "en").toUpperCase();
-    const showOrigTag = primary.sourceLang !== state.lang;
+    const dateLabel = formatRelativeDate(story.latestPublishedAt);
 
     const mediaHtml = hasImg
       ? `
         <div class="story-media" data-action="read" data-id="${escapeAttr(story.id)}">
           <img
             src="${escapeAttr(story.imageUrl)}"
-            alt="${escapeAttr(primary.title || story.referenceTitle)}"
+            alt="${escapeAttr(loc.title)}"
             loading="${modifierClass === "is-hero" ? "eager" : "lazy"}"
             referrerpolicy="no-referrer"
           />
@@ -892,10 +913,8 @@
           href="${escapeAttr(s.sourceUrl)}"
           target="_blank"
           rel="noopener noreferrer"
-          title="${escapeAttr(s.title)}"
         >
           <span>${escapeHtml(s.sourceName)}</span>
-          <span class="source-chip-lang">${escapeHtml((s.sourceLang || "").toUpperCase())}</span>
         </a>
       `
       )
@@ -909,17 +928,19 @@
             <span class="cat-badge" data-cat="${escapeAttr(story.primaryCategory)}">
               ${escapeHtml(getCategoryLabel(story.primaryCategory))}
             </span>
-            <span class="verified-badge">
-              ${escapeHtml(t("outletsBadge", { n: story.independentOutletCount }))}
+            <span class="sources-count-pill">
+              ${escapeHtml(t("sourcesCount", { n: story.independentOutletCount }))}
             </span>
           </div>
 
-          <h2 class="story-title" data-action="read" data-id="${escapeAttr(story.id)}">
-            ${escapeHtml(primary.title || story.referenceTitle)}
+          <h2 class="story-title">
+            <button type="button" class="story-title-btn" data-action="read" data-id="${escapeAttr(story.id)}">
+              ${escapeHtml(loc.title)}
+            </button>
           </h2>
           ${
-            primary.snippet
-              ? `<p class="story-excerpt">${escapeHtml(primary.snippet)}</p>`
+            loc.snippet
+              ? `<p class="story-excerpt">${escapeHtml(loc.snippet)}</p>`
               : `<p class="story-excerpt"></p>`
           }
 
@@ -928,11 +949,6 @@
           <div class="story-footer">
             <div class="story-date-row">
               <span>${escapeHtml(dateLabel)}</span>
-              ${
-                showOrigTag
-                  ? `<span class="lang-chip">${escapeHtml(t("originalTag", { lang: origLang }))}</span>`
-                  : ""
-              }
             </div>
 
             <div class="card-actions">
@@ -972,13 +988,13 @@
 
   function bindCardActions(root) {
     root.querySelectorAll('[data-action="read"]').forEach((el) => {
-      el.addEventListener("click", () => openReader(el.dataset.id));
+      el.addEventListener("click", (e) => openReader(el.dataset.id, true, e.currentTarget));
     });
     root.querySelectorAll('[data-action="save"]').forEach((el) => {
       el.addEventListener("click", () => toggleSave(el.dataset.id));
     });
     root.querySelectorAll('[data-action="share"]').forEach((el) => {
-      el.addEventListener("click", () => openShareStudio(el.dataset.id));
+      el.addEventListener("click", (e) => openShareStudio(el.dataset.id, e.currentTarget));
     });
   }
 
@@ -998,19 +1014,19 @@
     renderFeed();
   }
 
-  // ── Reader Modal (All Confirming Sources) ──────────────────────────────────
+  // ── Reader Modal ───────────────────────────────────────────────────────────
 
-  function openReader(storyId, updateUrl = true) {
+  function openReader(storyId, updateUrl = true, triggerEl = null) {
     state.activeStoryId = storyId;
     populateReader(storyId);
-    openModal("story-modal");
+    openModal("story-modal", triggerEl);
     if (updateUrl) syncUrl(storyId);
   }
 
   function populateReader(storyId) {
     const story = findStory(storyId);
     if (!story) return;
-    const primary = pickDisplaySource(story);
+    const loc = getStoryLocalized(story);
     const saved = state.saved.has(story.id);
     const cover = $("#reader-cover");
     const img = $("#reader-image");
@@ -1019,7 +1035,7 @@
       cover.classList.remove("is-hidden");
       img.onerror = () => cover.classList.add("is-hidden");
       img.src = story.imageUrl;
-      img.alt = primary.title || story.referenceTitle;
+      img.alt = loc.title;
     } else {
       cover.classList.add("is-hidden");
       img.src = "";
@@ -1029,17 +1045,25 @@
     catEl.dataset.cat = story.primaryCategory;
     catEl.textContent = getCategoryLabel(story.primaryCategory);
 
-    $("#reader-verified-badge").textContent = t("outletsBadge", {
+    $("#reader-sources-count").textContent = t("sourcesCount", {
       n: story.independentOutletCount,
     });
 
-    $("#reader-title").textContent = primary.title || story.referenceTitle;
+    $("#reader-title").textContent = loc.title;
     $("#reader-meta").innerHTML = `
       <span>${escapeHtml(formatTimestamp(story.latestPublishedAt))}</span>
-      <span>${escapeHtml((story.languagesFound || []).map((l) => l.toUpperCase()).join(" · "))}</span>
     `;
 
-    // Show every confirming outlet verbatim so the reader can verify independently
+    const leadEl = $("#reader-lead");
+    if (loc.snippet) {
+      leadEl.textContent = loc.snippet;
+      leadEl.hidden = false;
+    } else {
+      leadEl.textContent = "";
+      leadEl.hidden = true;
+    }
+
+    // Show every outlet's angle translated into the active reading language
     const sortedSources = [...(story.sources || [])].sort((a, b) => {
       if (a.sourceLang === state.lang && b.sourceLang !== state.lang) return -1;
       if (b.sourceLang === state.lang && a.sourceLang !== state.lang) return 1;
@@ -1047,20 +1071,18 @@
     });
 
     $("#reader-sources-list").innerHTML = sortedSources
-      .map(
-        (src) => `
+      .map((src) => {
+        const sLoc = getSourceLocalized(src);
+        return `
         <div class="confirming-source-card">
           <div class="confirming-source-head">
-            <span class="confirming-source-name">
-              <span class="lang-chip">${escapeHtml((src.sourceLang || "").toUpperCase())}</span>
-              ${escapeHtml(src.sourceName)}
-            </span>
+            <span class="confirming-source-name">${escapeHtml(src.sourceName)}</span>
             <span class="confirming-source-date">${escapeHtml(formatRelativeDate(src.publishedIso))}</span>
           </div>
-          <h3 class="confirming-source-title">${escapeHtml(src.title)}</h3>
+          <h3 class="confirming-source-title">${escapeHtml(sLoc.title)}</h3>
           ${
-            src.snippet
-              ? `<p class="confirming-source-snippet">${escapeHtml(src.snippet)}</p>`
+            sLoc.snippet
+              ? `<p class="confirming-source-snippet">${escapeHtml(sLoc.snippet)}</p>`
               : ""
           }
           <a
@@ -1072,34 +1094,33 @@
             ${escapeHtml(t("openOutletBtn", { outlet: src.sourceName }))} <span aria-hidden="true">↗</span>
           </a>
         </div>
-      `
-      )
+      `;
+      })
       .join("");
 
     $("#reader-save-btn").textContent = saved ? `★ ${t("savedBtn")}` : `☆ ${t("saveBtn")}`;
   }
 
-  // ── Share Studio (Photo if CORS-safe, otherwise Typographic Verified Card) ─
+  // ── Share Studio ───────────────────────────────────────────────────────────
 
-  function openShareStudio(storyId) {
+  function openShareStudio(storyId, triggerEl = null) {
     state.activeStoryId = storyId;
     populateShareStudio(storyId);
-    openModal("share-modal");
+    openModal("share-modal", triggerEl);
   }
 
   function populateShareStudio(storyId) {
     const story = findStory(storyId);
     if (!story) return;
-    const primary = pickDisplaySource(story);
+    const loc = getStoryLocalized(story);
     const outlets = getUniqueOutletNames(story).map((s) => s.sourceName);
     const shareUrl = getStoryShareUrl(story.id);
-    const badge = t("outletsBadge", { n: story.independentOutletCount });
-    const caption = `${badge}\n${primary.title || story.referenceTitle}\n\n${t("cardSourcesLabel")} ${outlets.join(", ")}\n${shareUrl}`;
+    const caption = `${loc.title}\n\n${t("cardSourcesLabel")} ${outlets.join(", ")}\n${shareUrl}`;
 
     $("#share-text-input").value = caption;
     $("#share-whatsapp").href = `https://wa.me/?text=${encodeURIComponent(caption)}`;
-    $("#share-telegram").href = `https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(primary.title || story.referenceTitle)}`;
-    $("#share-x").href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(`${primary.title || story.referenceTitle} (${outlets.slice(0, 2).join(" + ")})`)}&url=${encodeURIComponent(shareUrl)}`;
+    $("#share-telegram").href = `https://t.me/share/url?url=${encodeURIComponent(shareUrl)}&text=${encodeURIComponent(loc.title)}`;
+    $("#share-x").href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(loc.title)}&url=${encodeURIComponent(shareUrl)}`;
 
     drawShareCard(story);
   }
@@ -1120,7 +1141,6 @@
       img.onload = () => {
         try {
           paintCard(ctx, W, H, isStory, story, img);
-          // Test CORS cleanliness so Download PNG never fails silently
           canvas.toDataURL("image/png");
         } catch {
           paintCard(ctx, W, H, isStory, story, null);
@@ -1128,7 +1148,6 @@
       };
       img.onerror = () => paintCard(ctx, W, H, isStory, story, null);
       img.src = story.imageUrl;
-      // Immediate crisp typographic preview while image resolves
       paintCard(ctx, W, H, isStory, story, null);
     } else {
       paintCard(ctx, W, H, isStory, story, null);
@@ -1136,7 +1155,7 @@
   }
 
   function paintCard(ctx, W, H, isStory, story, img) {
-    const primary = pickDisplaySource(story);
+    const loc = getStoryLocalized(story);
     const outlets = getUniqueOutletNames(story).map((s) => s.sourceName);
     const pad = isStory ? 72 : 60;
 
@@ -1156,14 +1175,14 @@
     ctx.textBaseline = "middle";
     ctx.fillText("Chispa.", pad, isStory ? 110 : 86);
 
-    // Verified green pill top right
-    const badgeText = t("cardConfirmedLabel", { n: story.independentOutletCount });
+    // Language edition pill top right
+    const badgeText = t("cardEditionLabel");
     ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
     const badgeW = ctx.measureText(badgeText).width + 42;
-    ctx.fillStyle = "#ebf3ee";
+    ctx.fillStyle = "#f3eee5";
     roundRect(ctx, W - pad - badgeW, (isStory ? 110 : 86) - 24, badgeW, 48, 24);
     ctx.fill();
-    ctx.fillStyle = "#265437";
+    ctx.fillStyle = "#5e5047";
     ctx.textAlign = "right";
     ctx.fillText(badgeText, W - pad - 21, isStory ? 111 : 87);
     ctx.textAlign = "left";
@@ -1195,7 +1214,7 @@
         : '600 44px "Fraunces", Georgia, serif';
       wrapText(
         ctx,
-        primary.title || story.referenceTitle,
+        loc.title,
         pad,
         pillY + (isStory ? 112 : 90),
         W - pad * 2,
@@ -1203,7 +1222,6 @@
         isStory ? 5 : 3
       );
     } else {
-      // Elevated typographic press-brief layout
       const pillY = isStory ? 340 : 210;
       ctx.font = '700 24px "Plus Jakarta Sans", sans-serif';
       const pw = ctx.measureText(catText).width + 44;
@@ -1219,7 +1237,7 @@
         : '600 54px "Fraunces", Georgia, serif';
       const afterTitleY = wrapText(
         ctx,
-        primary.title || story.referenceTitle,
+        loc.title,
         pad,
         pillY + (isStory ? 128 : 112),
         W - pad * 2,
@@ -1227,14 +1245,14 @@
         isStory ? 6 : 4
       );
 
-      if (primary.snippet) {
+      if (loc.snippet) {
         ctx.fillStyle = "#5e5047";
         ctx.font = isStory
           ? '400 34px "Plus Jakarta Sans", sans-serif'
           : '400 26px "Plus Jakarta Sans", sans-serif';
         wrapText(
           ctx,
-          primary.snippet,
+          loc.snippet,
           pad,
           afterTitleY + (isStory ? 84 : 62),
           W - pad * 2,
@@ -1244,7 +1262,7 @@
       }
     }
 
-    // Footer with ALL confirming outlets cited
+    // Footer with outlet attribution
     const footerY = H - (isStory ? 112 : 76);
     ctx.strokeStyle = "rgba(31,25,22,0.12)";
     ctx.lineWidth = 2;
@@ -1324,7 +1342,7 @@
     return curY;
   }
 
-  // ── Verified Sources Directory ─────────────────────────────────────────────
+  // ── International Outlets Directory ────────────────────────────────────────
 
   function renderSourcesDirectory() {
     const grid = $("#sources-grid");
@@ -1342,7 +1360,7 @@
             <span class="lang-chip">${escapeHtml((f.lang || "").toUpperCase())}</span>
           </div>
           <span class="source-dir-meta">
-            ${escapeHtml(getCategoryLabel(f.category))} · outletGroup: ${escapeHtml(f.outletGroup)}
+            ${escapeHtml(getCategoryLabel(f.category))}
           </span>
         </a>
       `
@@ -1350,14 +1368,28 @@
       .join("");
   }
 
-  // ── Modal & Toast Helpers ──────────────────────────────────────────────────
+  // ── Modal & Toast Helpers (with background inert & focus management) ───────
 
-  function openModal(id) {
+  function setPageInert(isInert) {
+    ["page-header", "page-main", "page-footer"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.inert = isInert;
+    });
+  }
+
+  function openModal(id, triggerEl = null) {
     const modal = document.getElementById(id);
     if (!modal) return;
+    if ($$(".modal-backdrop.is-open").length === 0) {
+      state.lastTriggerEl = triggerEl || document.activeElement;
+    }
     modal.classList.add("is-open");
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
+    setPageInert(true);
+
+    const closeBtn = modal.querySelector(".modal-close");
+    if (closeBtn) closeBtn.focus();
   }
 
   function closeModal(id) {
@@ -1367,6 +1399,11 @@
     modal.setAttribute("aria-hidden", "true");
     if ($$(".modal-backdrop.is-open").length === 0) {
       document.body.style.overflow = "";
+      setPageInert(false);
+      if (state.lastTriggerEl && typeof state.lastTriggerEl.focus === "function") {
+        state.lastTriggerEl.focus();
+      }
+      state.lastTriggerEl = null;
     }
     if (id === "story-modal") syncUrl(null);
   }
