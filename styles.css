@@ -15,6 +15,8 @@
   --line-strong: rgba(31, 25, 22, 0.16);
 
   /* Editorial category accents — used subtly on tags & kickers */
+  --cat-royalty: #6a3d7a;
+  --cat-royalty-bg: #f4ecf7;
   --cat-entertainment: #c24932;
   --cat-entertainment-bg: #faedea;
   --cat-curiosities: #1a696c;
@@ -488,6 +490,11 @@ a {
   font-weight: 700;
   letter-spacing: 0.055em;
   text-transform: uppercase;
+}
+
+.cat-badge[data-cat="royalty"] {
+  color: var(--cat-royalty);
+  background: var(--cat-royalty-bg);
 }
 
 .cat-badge[data-cat="entertainment"] {
@@ -1377,11 +1384,54 @@ textarea:focus-visible {
   padding-top: 48px;
 }
 
-.reader-lead {
-  margin: 0 0 22px;
+.reader-commentary {
+  margin: 0 0 26px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+
+.reader-commentary p {
+  margin: 0 0 15px;
   font-size: 1.02rem;
-  line-height: 1.65;
-  color: var(--ink-secondary);
+  line-height: 1.76;
+  color: var(--ink);
+}
+
+.reader-commentary p:last-child {
+  margin-bottom: 0;
+}
+
+.load-more-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.load-more-btn {
+  padding: 12px 26px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: all 0.2s var(--ease-out);
+}
+
+.load-more-btn:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.load-more-meta {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
 }
 
 .reader-section-label {
