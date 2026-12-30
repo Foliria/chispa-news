@@ -7,7 +7,7 @@
   "use strict";
 
   const REPO_URL = "https://github.com/Foliria/chispa-news";
-  const PAGE_SIZE = 18;
+  const DATA_VER = "20261230c";
   const STORAGE_KEYS = {
     lang: "chispa_lang",
     saved: "chispa_verified_saved_ids",
@@ -364,8 +364,7 @@
     category: "all",
     sourcesLangFilter: "all",
     search: "",
-    sort: "recent",
-    visibleLimit: PAGE_SIZE,
+    sort: "featured",
     saved: new Set(),
     activeStoryId: null,
     shareFormat: "square",
@@ -385,9 +384,9 @@
 
     try {
       const [archiveRes, inboxRes, sourcesRes] = await Promise.all([
-        fetch("./data/edition_archive.json", { cache: "no-cache" }).catch(() => null),
-        fetch("./data/verified_inbox.json", { cache: "no-cache" }).catch(() => null),
-        fetch("./data/sources.json", { cache: "no-cache" }).catch(() => null),
+        fetch(`./data/edition_archive.json?v=${DATA_VER}`, { cache: "no-store" }).catch(() => null),
+        fetch(`./data/verified_inbox.json?v=${DATA_VER}`, { cache: "no-store" }).catch(() => null),
+        fetch(`./data/sources.json?v=${DATA_VER}`, { cache: "no-store" }).catch(() => null),
       ]);
 
       const mergedById = new Map();
@@ -605,7 +604,6 @@
     $$(".tab-btn[data-cat]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.category = btn.dataset.cat || "all";
-        state.visibleLimit = PAGE_SIZE;
         updateActiveTab();
         renderFeed(true);
       });
@@ -615,7 +613,6 @@
       e.preventDefault();
       state.category = "all";
       state.search = "";
-      state.visibleLimit = PAGE_SIZE;
       $("#search-input").value = "";
       updateActiveTab();
       renderFeed(true);
@@ -624,13 +621,11 @@
 
     $("#search-input").addEventListener("input", (e) => {
       state.search = e.target.value.trim().toLowerCase();
-      state.visibleLimit = PAGE_SIZE;
       renderFeed();
     });
 
     $("#sort-select").addEventListener("change", (e) => {
       state.sort = e.target.value;
-      state.visibleLimit = PAGE_SIZE;
       renderFeed(true);
     });
 
@@ -822,6 +817,46 @@
 
   // ── Filtering & Rendering ──────────────────────────────────────────────────
 
+  function buildFeaturedOrder(list) {
+    const rankFn = (a, b) => {
+      const aImg = a.imageUrl ? 1 : 0;
+      const bImg = b.imageUrl ? 1 : 0;
+      if (bImg !== aImg) return bImg - aImg;
+      if ((b.independentOutletCount || 0) !== (a.independentOutletCount || 0)) {
+        return (b.independentOutletCount || 0) - (a.independentOutletCount || 0);
+      }
+      return (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || "");
+    };
+
+    if (state.category !== "all") {
+      return [...list].sort(rankFn);
+    }
+
+    const catOrder = ["royalty", "entertainment", "curiosities", "heartwarming", "pets"];
+    const buckets = new Map(catOrder.map((c) => [c, []]));
+    const others = [];
+
+    for (const s of [...list].sort(rankFn)) {
+      const bucket = buckets.get(s.primaryCategory);
+      if (bucket) bucket.push(s);
+      else others.push(s);
+    }
+
+    const interleaved = [];
+    let added = true;
+    while (added) {
+      added = false;
+      for (const c of catOrder) {
+        const b = buckets.get(c);
+        if (b && b.length > 0) {
+          interleaved.push(b.shift());
+          added = true;
+        }
+      }
+    }
+    return interleaved.concat(others);
+  }
+
   function getFilteredStories() {
     const list = state.stories.filter((story) => {
       if (state.category === "saved" && !state.saved.has(story.id)) return false;
@@ -854,18 +889,10 @@
       return true;
     });
 
-    const sorted = [...list];
     if (state.sort === "featured") {
-      sorted.sort((a, b) => {
-        if ((b.independentOutletCount || 0) !== (a.independentOutletCount || 0)) {
-          return (b.independentOutletCount || 0) - (a.independentOutletCount || 0);
-        }
-        return (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || "");
-      });
-    } else {
-      sorted.sort((a, b) => (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || ""));
+      return buildFeaturedOrder(list);
     }
-    return sorted;
+    return [...list].sort((a, b) => (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || ""));
   }
 
   function renderFeed(animate = false) {
@@ -891,7 +918,6 @@
       $("#empty-reset-btn").addEventListener("click", () => {
         state.category = "all";
         state.search = "";
-        state.visibleLimit = PAGE_SIZE;
         $("#search-input").value = "";
         updateActiveTab();
         renderFeed(true);
@@ -899,47 +925,29 @@
       return;
     }
 
-    const visibleItems = items.slice(0, state.visibleLimit);
-    const useLeadLayout = state.category === "all" && !state.search && visibleItems.length >= 3;
+    const useLeadLayout = state.category === "all" && !state.search && items.length >= 3;
 
-    let gridHtml = "";
     if (useLeadLayout) {
-      const hero = visibleItems[0];
-      const spotlight = visibleItems[1];
-      const rest = visibleItems.slice(2);
-      gridHtml = `
+      const hero = items[0];
+      const spotlight = items[1];
+      const rest = items.slice(2);
+      container.innerHTML = `
         <div class="lead-grid">
-          ${renderCardHtml(hero, "is-hero")}
-          ${renderCardHtml(spotlight, "is-spotlight")}
+          ${renderCardHtml(hero, "is-hero", false)}
+          ${renderCardHtml(spotlight, "is-spotlight", false)}
         </div>
         <div class="stories-grid">
-          ${rest.map((s) => renderCardHtml(s, "")).join("")}
+          ${rest.map((s, idx) => renderCardHtml(s, "", idx >= 4)).join("")}
         </div>
       `;
     } else {
-      const singleClass = visibleItems.length === 1 ? " is-single" : "";
-      gridHtml = `
+      const singleClass = items.length === 1 ? " is-single" : "";
+      container.innerHTML = `
         <div class="stories-grid${singleClass}">
-          ${visibleItems.map((s) => renderCardHtml(s, "")).join("")}
+          ${items.map((s, idx) => renderCardHtml(s, "", idx >= 6)).join("")}
         </div>
       `;
     }
-
-    const loadMoreHtml =
-      items.length > visibleItems.length
-        ? `
-        <div class="load-more-wrap">
-          <button type="button" class="load-more-btn" id="load-more-btn">
-            ${escapeHtml(t("loadMoreBtn"))}
-          </button>
-          <span class="load-more-meta">
-            ${escapeHtml(t("showingMeta", { shown: visibleItems.length, total: items.length }))}
-          </span>
-        </div>
-      `
-        : "";
-
-    container.innerHTML = gridHtml + loadMoreHtml;
 
     // Upgrade any broken external thumbnail gracefully to a clean typographic card
     container.querySelectorAll(".story-media img").forEach((img) => {
@@ -951,18 +959,10 @@
       });
     });
 
-    const loadMoreBtn = $("#load-more-btn");
-    if (loadMoreBtn) {
-      loadMoreBtn.addEventListener("click", () => {
-        state.visibleLimit += PAGE_SIZE;
-        renderFeed(false);
-      });
-    }
-
     bindCardActions(container);
   }
 
-  function renderCardHtml(story, modifierClass) {
+  function renderCardHtml(story, modifierClass, deferOffscreen = false) {
     const loc = getStoryLocalized(story);
     const outlets = getUniqueOutletNames(story);
     const saved = state.saved.has(story.id);
@@ -971,6 +971,7 @@
       "story-card",
       modifierClass,
       hasImg ? "" : "is-text-only",
+      deferOffscreen ? "is-deferred" : "",
     ]
       .filter(Boolean)
       .join(" ");
@@ -989,6 +990,14 @@
         </div>
       `
       : "";
+
+    const bodyText = loc.commentary || loc.snippet || "";
+    const commentaryParagraphs = bodyText
+      .split(/\n+/)
+      .map((p) => p.trim())
+      .filter(Boolean)
+      .map((p) => `<p>${escapeHtml(p)}</p>`)
+      .join("");
 
     const sourceChips = outlets
       .slice(0, 4)
@@ -1024,11 +1033,8 @@
               ${escapeHtml(loc.title)}
             </button>
           </h2>
-          ${
-            loc.snippet
-              ? `<p class="story-excerpt">${escapeHtml(loc.snippet)}</p>`
-              : `<p class="story-excerpt"></p>`
-          }
+
+          <div class="story-commentary">${commentaryParagraphs}</div>
 
           <div class="source-chips-row">${sourceChips}</div>
 

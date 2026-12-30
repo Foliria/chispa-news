@@ -585,6 +585,33 @@ def main() -> int:
         used_ids.add(cand)
         v["id"] = cand
 
+    # Preserve existing annual archive stories & editorial commentaries so verified_inbox never shrinks
+    archive_file = ROOT / "data" / "edition_archive.json"
+    preserved_by_id: dict[str, dict] = {}
+    for candidate_file in (VERIFIED_FILE, archive_file):
+        if candidate_file.exists():
+            try:
+                existing_data = json.loads(candidate_file.read_text(encoding="utf-8"))
+                for s in existing_data.get("verifiedStories", []):
+                    sid = s.get("id")
+                    if sid:
+                        prev = preserved_by_id.get(sid)
+                        has_comm = bool(((s.get("translations") or {}).get("es") or {}).get("commentary"))
+                        prev_comm = bool(((prev.get("translations") or {}).get("es") or {}).get("commentary")) if prev else False
+                        if not prev or (has_comm and not prev_comm):
+                            preserved_by_id[sid] = s
+            except Exception:
+                pass
+
+    for v in verified:
+        sid = v["id"]
+        if sid in preserved_by_id and (((preserved_by_id[sid].get("translations") or {}).get("es") or {}).get("commentary")):
+            continue
+        preserved_by_id[sid] = v
+
+    merged_verified = list(preserved_by_id.values())
+    merged_verified.sort(key=lambda c: (c.get("latestPublishedAt") or "", c.get("independentOutletCount") or 0), reverse=True)
+
     now = datetime.now(timezone.utc).isoformat()
     verified_payload = {
         "updatedAt": now,
@@ -597,10 +624,10 @@ def main() -> int:
             "feedsOk": ok_feeds,
             "feedsWarn": warn_feeds,
             "totalItemsScanned": len(all_items),
-            "verifiedStoriesCount": len(verified),
+            "verifiedStoriesCount": len(merged_verified),
             "quarantinedSingleSourceCount": len(unverified),
         },
-        "verifiedStories": verified,
+        "verifiedStories": merged_verified,
     }
 
     unverified_payload = {

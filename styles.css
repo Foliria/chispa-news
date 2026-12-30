@@ -1384,6 +1384,31 @@ textarea:focus-visible {
   padding-top: 48px;
 }
 
+.story-card.is-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 560px;
+}
+
+.story-commentary {
+  margin: 0 0 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.story-commentary p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.64;
+  color: var(--ink-secondary);
+}
+
+.story-card.is-hero .story-commentary p {
+  font-size: 0.98rem;
+  line-height: 1.68;
+}
+
 .reader-commentary {
   margin: 0 0 26px;
   padding-bottom: 22px;
@@ -1399,39 +1424,6 @@ textarea:focus-visible {
 
 .reader-commentary p:last-child {
   margin-bottom: 0;
-}
-
-.load-more-wrap {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  margin-top: 32px;
-}
-
-.load-more-btn {
-  padding: 12px 26px;
-  border-radius: var(--radius-pill);
-  border: 1px solid var(--line-strong);
-  background: var(--surface);
-  color: var(--ink);
-  font-size: 0.9rem;
-  font-weight: 700;
-  cursor: pointer;
-  box-shadow: var(--shadow-card);
-  transition: all 0.2s var(--ease-out);
-}
-
-.load-more-btn:hover {
-  border-color: var(--ink);
-  background: var(--ink);
-  color: #ffffff;
-  transform: translateY(-1px);
-}
-
-.load-more-meta {
-  font-size: 0.8rem;
-  color: var(--ink-muted);
 }
 
 .reader-section-label {
