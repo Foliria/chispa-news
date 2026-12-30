@@ -1,0 +1,5 @@
+# Chispa News — Archivo autorizado de vendedores digitales (IAB ads.txt v1.1)
+# Reemplaza pub-0000000000000000 por tu identificador real de editor de Google AdSense
+# y descomenta la línea inferior cuando actives la monetización en tu dominio:
+#
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

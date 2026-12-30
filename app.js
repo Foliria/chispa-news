@@ -71,7 +71,10 @@
       calloutCta: "Sugerir una historia",
       footerNote:
         "Chispa reúne historias de medios internacionales en español, inglés, portugués y francés, con enlace directo a cada fuente original.",
-      footerJson: "Edición JSON",
+      footerPrivacy: "Privacidad",
+      footerCookies: "Cookies",
+      footerAds: "Publicidad",
+      footerJson: "Feed JSON",
       footerSources: "Medios JSON",
       emptyTitle: "No hay historias en esta sección ahora mismo",
       emptyBody:
@@ -154,7 +157,10 @@
       calloutCta: "Suggest a story",
       footerNote:
         "Chispa gathers stories from international publications in Spanish, English, Portuguese, and French, with direct links to every original source.",
-      footerJson: "Edition JSON",
+      footerPrivacy: "Privacy",
+      footerCookies: "Cookies",
+      footerAds: "Advertising",
+      footerJson: "JSON Feed",
       footerSources: "Outlets JSON",
       emptyTitle: "No stories in this section right now",
       emptyBody:
@@ -237,7 +243,10 @@
       calloutCta: "Sugerir uma história",
       footerNote:
         "Chispa reúne histórias de veículos internacionais em espanhol, inglês, português e francês, com link direto para cada fonte original.",
-      footerJson: "Edição JSON",
+      footerPrivacy: "Privacidade",
+      footerCookies: "Cookies",
+      footerAds: "Publicidade",
+      footerJson: "Feed JSON",
       footerSources: "Veículos JSON",
       emptyTitle: "Nenhuma história nesta seção no momento",
       emptyBody:
@@ -320,7 +329,10 @@
       calloutCta: "Suggérer une histoire",
       footerNote:
         "Chispa rassemble des histoires issues de médias internationaux en espagnol, anglais, portugais et français, avec un lien direct vers chaque source originale.",
-      footerJson: "Édition JSON",
+      footerPrivacy: "Confidentialité",
+      footerCookies: "Cookies",
+      footerAds: "Publicité",
+      footerJson: "Flux JSON",
       footerSources: "Médias JSON",
       emptyTitle: "Aucune histoire dans cette rubrique pour le moment",
       emptyBody:
