@@ -7,6 +7,7 @@
   "use strict";
 
   const REPO_URL = "https://github.com/Foliria/chispa-news";
+  const PAGE_SIZE = 18;
   const STORAGE_KEYS = {
     lang: "chispa_lang",
     saved: "chispa_verified_saved_ids",
@@ -14,9 +15,9 @@
 
   const I18N = {
     es: {
-      pageTitle: "Chispa — Farándula, curiosidades, notas tiernas y mascotas",
+      pageTitle: "Chispa — Realeza, farándula, curiosidades, notas tiernas y mascotas",
       metaDesc:
-        "Agregador multilingüe de farándula, cultura, curiosidades del mundo, notas tiernas y mascotas, disponible en español, inglés, portugués y francés.",
+        "Agregador multilingüe de realeza, farándula, cultura, curiosidades del mundo, notas tiernas y mascotas, disponible en español, inglés, portugués y francés.",
       brandHomeAria: "Chispa Inicio",
       langGroupAria: "Idioma de lectura",
       controlsAria: "Categorías y filtros",
@@ -25,13 +26,14 @@
       canvasAria: "Vista previa de tarjeta",
       eyebrow: "Edición Global · ES · EN · PT · FR",
       heroTitle:
-        "Farándula, curiosidades y buenas historias listas para leer en tu idioma.",
+        "Realeza, farándula y curiosidades del mundo listas para leer en tu idioma.",
       heroSubtitle:
-        "Selección internacional de cultura pop, ciencia curiosa y notas para compartir, traducida para leerse en español, inglés, portugués o francés.",
+        "Selección internacional de cultura pop, casas reales, hallazgos curiosos y buenas historias con comentarios editoriales en español, inglés, portugués y francés.",
       sourcesBtn: "Medios",
       suggestBtn: "Sugerir nota",
-      updatedPrefix: "Edición actualizada:",
+      updatedPrefix: "Edición actualizada",
       catAll: "Todo",
+      catRoyalty: "Realeza",
       catEntertainment: "Farándula",
       catCuriosities: "Curiosidades",
       catHeartwarming: "Notas tiernas",
@@ -45,6 +47,8 @@
       saveAria: "Guardar historia",
       savedBtn: "Guardado",
       saveBtn: "Guardar",
+      loadMoreBtn: "Cargar más historias",
+      showingMeta: "Mostrando {shown} de {total} historias",
       readerSourcesHeading: "Cobertura internacional",
       openOutletBtn: "Leer en {outlet}",
       createCardBtn: "Crear tarjeta para compartir",
@@ -67,7 +71,7 @@
       calloutCta: "Sugerir una historia",
       footerNote:
         "Chispa reúne historias de medios internacionales en español, inglés, portugués y francés, con enlace directo a cada fuente original.",
-      footerJson: "Feed JSON",
+      footerJson: "Edición JSON",
       footerSources: "Medios JSON",
       emptyTitle: "No hay historias en esta sección ahora mismo",
       emptyBody:
@@ -88,15 +92,15 @@
       toastDownloaded: "Tarjeta PNG descargada ✨",
       toastSaved: "Historia guardada",
       toastUnsaved: "Eliminada de guardados",
-      toastLang: "Idioma de lectura: Español",
+      toastLang: "Idioma de lectura en Español",
       toastLoadError: "No se pudo cargar la edición actual",
       cardEditionLabel: "EDICIÓN ES",
-      cardSourcesLabel: "Fuentes:",
+      cardSourcesLabel: "Fuentes",
     },
     en: {
-      pageTitle: "Chispa — Pop culture, curiosities, heartwarming stories & pets",
+      pageTitle: "Chispa — Royalty, pop culture, curiosities, heartwarming stories & pets",
       metaDesc:
-        "Multilingual aggregator for entertainment, culture, world curiosities, heartwarming notes, and pets—available in Spanish, English, Portuguese, and French.",
+        "Multilingual aggregator for royalty, entertainment, culture, world curiosities, heartwarming notes, and pets—available in Spanish, English, Portuguese, and French.",
       brandHomeAria: "Chispa Home",
       langGroupAria: "Reading language",
       controlsAria: "Categories and filters",
@@ -105,13 +109,14 @@
       canvasAria: "Share card preview",
       eyebrow: "Global Edition · ES · EN · PT · FR",
       heroTitle:
-        "Pop culture, curiosities, and feel-good stories to read in your language.",
+        "Royalty, pop culture, and world curiosities ready to read in your language.",
       heroSubtitle:
-        "An international roundup of entertainment, curious science, and shareable reads—translated so you can read the entire edition in Spanish, English, Portuguese, or French.",
+        "An international edition of entertainment, royal houses, curious discoveries, and feel-good reads with full commentary in Spanish, English, Portuguese, and French.",
       sourcesBtn: "Outlets",
       suggestBtn: "Suggest story",
-      updatedPrefix: "Edition updated:",
+      updatedPrefix: "Edition updated",
       catAll: "All",
+      catRoyalty: "Royalty",
       catEntertainment: "Pop & Celeb",
       catCuriosities: "Curiosities",
       catHeartwarming: "Heartwarming",
@@ -125,6 +130,8 @@
       saveAria: "Bookmark story",
       savedBtn: "Saved",
       saveBtn: "Save",
+      loadMoreBtn: "Load more stories",
+      showingMeta: "Showing {shown} of {total} stories",
       readerSourcesHeading: "International coverage",
       openOutletBtn: "Read on {outlet}",
       createCardBtn: "Create shareable card",
@@ -147,7 +154,7 @@
       calloutCta: "Suggest a story",
       footerNote:
         "Chispa gathers stories from international publications in Spanish, English, Portuguese, and French, with direct links to every original source.",
-      footerJson: "JSON Feed",
+      footerJson: "Edition JSON",
       footerSources: "Outlets JSON",
       emptyTitle: "No stories in this section right now",
       emptyBody:
@@ -168,15 +175,15 @@
       toastDownloaded: "PNG card downloaded ✨",
       toastSaved: "Story saved",
       toastUnsaved: "Removed from saved",
-      toastLang: "Reading language: English",
+      toastLang: "Reading language set to English",
       toastLoadError: "Could not load the current edition",
       cardEditionLabel: "EN EDITION",
-      cardSourcesLabel: "Sources:",
+      cardSourcesLabel: "Sources",
     },
     pt: {
-      pageTitle: "Chispa — Fama, curiosidades, fofuras e pets",
+      pageTitle: "Chispa — Realeza, fama, curiosidades, fofuras e pets",
       metaDesc:
-        "Agregador multilíngue de fama, cultura, curiosidades do mundo, fofuras e pets, disponível em espanhol, inglês, português e francês.",
+        "Agregador multilíngue de realeza, fama, cultura, curiosidades do mundo, fofuras e pets, disponível em espanhol, inglês, português e francês.",
       brandHomeAria: "Chispa Início",
       langGroupAria: "Idioma de leitura",
       controlsAria: "Categorias e filtros",
@@ -185,13 +192,14 @@
       canvasAria: "Pré-visualização do cartão",
       eyebrow: "Edição Global · ES · EN · PT · FR",
       heroTitle:
-        "Fama, curiosidades e boas histórias para ler e compartilhar no seu idioma.",
+        "Realeza, fama e curiosidades do mundo prontas para ler no seu idioma.",
       heroSubtitle:
-        "Curadoria internacional de cultura pop, descobertas curiosas e notas leves, traduzida para leitura em espanhol, inglês, português ou francês.",
+        "Curadoria internacional de cultura pop, casas reais, descobertas curiosas e boas histórias com comentários editoriais em espanhol, inglês, português e francês.",
       sourcesBtn: "Veículos",
       suggestBtn: "Sugerir pauta",
-      updatedPrefix: "Edição atualizada:",
+      updatedPrefix: "Edição atualizada",
       catAll: "Tudo",
+      catRoyalty: "Realeza",
       catEntertainment: "Fama",
       catCuriosities: "Curiosidades",
       catHeartwarming: "Fofuras",
@@ -205,6 +213,8 @@
       saveAria: "Salvar história",
       savedBtn: "Salvo",
       saveBtn: "Salvar",
+      loadMoreBtn: "Carregar mais histórias",
+      showingMeta: "Mostrando {shown} de {total} histórias",
       readerSourcesHeading: "Cobertura internacional",
       openOutletBtn: "Ler em {outlet}",
       createCardBtn: "Criar cartão para compartilhar",
@@ -227,7 +237,7 @@
       calloutCta: "Sugerir uma história",
       footerNote:
         "Chispa reúne histórias de veículos internacionais em espanhol, inglês, português e francês, com link direto para cada fonte original.",
-      footerJson: "Feed JSON",
+      footerJson: "Edição JSON",
       footerSources: "Veículos JSON",
       emptyTitle: "Nenhuma história nesta seção no momento",
       emptyBody:
@@ -248,15 +258,15 @@
       toastDownloaded: "Cartão PNG baixado ✨",
       toastSaved: "História salva",
       toastUnsaved: "Removida dos salvos",
-      toastLang: "Idioma de leitura: Português",
+      toastLang: "Idioma de leitura em Português",
       toastLoadError: "Não foi possível carregar a edição atual",
       cardEditionLabel: "EDIÇÃO PT",
-      cardSourcesLabel: "Fontes:",
+      cardSourcesLabel: "Fontes",
     },
     fr: {
-      pageTitle: "Chispa — People, curiosités, douceurs et animaux",
+      pageTitle: "Chispa — Royauté, people, curiosités, douceurs et animaux",
       metaDesc:
-        "Agrégateur multilingue de people, culture, curiosités du monde, bonnes nouvelles et animaux, disponible en espagnol, anglais, portugais et français.",
+        "Agrégateur multilingue de royauté, people, culture, curiosités du monde, bonnes nouvelles et animaux, disponible en espagnol, anglais, portugais et français.",
       brandHomeAria: "Chispa Accueil",
       langGroupAria: "Langue de lecture",
       controlsAria: "Catégories et filtres",
@@ -265,13 +275,14 @@
       canvasAria: "Aperçu de la carte",
       eyebrow: "Édition Globale · ES · EN · PT · FR",
       heroTitle:
-        "People, curiosités et belles histoires à lire dans votre langue.",
+        "Royauté, people et curiosités du monde à lire dans votre langue.",
       heroSubtitle:
-        "Sélection internationale de culture pop, découvertes insolites et récits à partager, traduite pour être lue en espagnol, anglais, portugais ou français.",
+        "Sélection internationale de culture pop, familles royales, découvertes insolites et beaux récits accompagnés de commentaires éditoriaux en espagnol, anglais, portugais et français.",
       sourcesBtn: "Médias",
       suggestBtn: "Suggérer",
-      updatedPrefix: "Édition mise à jour :",
+      updatedPrefix: "Édition mise à jour",
       catAll: "Tout",
+      catRoyalty: "Royauté",
       catEntertainment: "People",
       catCuriosities: "Curiosités",
       catHeartwarming: "Douceurs",
@@ -285,6 +296,8 @@
       saveAria: "Enregistrer l’histoire",
       savedBtn: "Enregistré",
       saveBtn: "Sauvegarder",
+      loadMoreBtn: "Afficher plus d’histoires",
+      showingMeta: "Affichage de {shown} sur {total} histoires",
       readerSourcesHeading: "Couverture internationale",
       openOutletBtn: "Lire sur {outlet}",
       createCardBtn: "Créer une carte à partager",
@@ -307,7 +320,7 @@
       calloutCta: "Suggérer une histoire",
       footerNote:
         "Chispa rassemble des histoires issues de médias internationaux en espagnol, anglais, portugais et français, avec un lien direct vers chaque source originale.",
-      footerJson: "Flux JSON",
+      footerJson: "Édition JSON",
       footerSources: "Médias JSON",
       emptyTitle: "Aucune histoire dans cette rubrique pour le moment",
       emptyBody:
@@ -328,14 +341,15 @@
       toastDownloaded: "Carte PNG téléchargée ✨",
       toastSaved: "Ajouté aux favoris",
       toastUnsaved: "Retiré des favoris",
-      toastLang: "Langue de lecture : Français",
+      toastLang: "Langue de lecture en Français",
       toastLoadError: "Impossible de charger l’édition actuelle",
       cardEditionLabel: "ÉDITION FR",
-      cardSourcesLabel: "Sources :",
+      cardSourcesLabel: "Sources",
     },
   };
 
   const CAT_COLOR_MAP = {
+    royalty: { fg: "#6a3d7a", bg: "#f4ecf7" },
     entertainment: { fg: "#c24932", bg: "#faedea" },
     curiosities: { fg: "#1a696c", bg: "#eaf3f3" },
     heartwarming: { fg: "#a96311", bg: "#faf2e6" },
@@ -350,7 +364,8 @@
     category: "all",
     sourcesLangFilter: "all",
     search: "",
-    sort: "featured",
+    sort: "recent",
+    visibleLimit: PAGE_SIZE,
     saved: new Set(),
     activeStoryId: null,
     shareFormat: "square",
@@ -369,16 +384,54 @@
     $("#footer-year").textContent = String(new Date().getFullYear());
 
     try {
-      const [inboxRes, sourcesRes] = await Promise.all([
-        fetch("./data/verified_inbox.json", { cache: "no-cache" }),
-        fetch("./data/sources.json", { cache: "no-cache" }),
+      const [archiveRes, inboxRes, sourcesRes] = await Promise.all([
+        fetch("./data/edition_archive.json", { cache: "no-cache" }).catch(() => null),
+        fetch("./data/verified_inbox.json", { cache: "no-cache" }).catch(() => null),
+        fetch("./data/sources.json", { cache: "no-cache" }).catch(() => null),
       ]);
-      if (!inboxRes.ok) throw new Error(`HTTP ${inboxRes.status}`);
-      const inbox = await inboxRes.json();
-      state.stories = Array.isArray(inbox.verifiedStories) ? inbox.verifiedStories : [];
-      state.updatedAt = inbox.updatedAt || "";
 
-      if (sourcesRes.ok) {
+      const mergedById = new Map();
+      let latestUpdated = "";
+
+      if (archiveRes && archiveRes.ok) {
+        const archive = await archiveRes.json();
+        if (archive.updatedAt && archive.updatedAt > latestUpdated) {
+          latestUpdated = archive.updatedAt;
+        }
+        for (const s of archive.verifiedStories || archive.stories || []) {
+          if (s && s.id) mergedById.set(s.id, s);
+        }
+      }
+
+      if (inboxRes && inboxRes.ok) {
+        const inbox = await inboxRes.json();
+        if (inbox.updatedAt && inbox.updatedAt > latestUpdated) {
+          latestUpdated = inbox.updatedAt;
+        }
+        for (const s of inbox.verifiedStories || []) {
+          if (!s || !s.id) continue;
+          const existing = mergedById.get(s.id);
+          // Prefer whichever version has full editorial commentary
+          const existingHasComm = Boolean(
+            existing && existing.translations && existing.translations.es && existing.translations.es.commentary
+          );
+          const incomingHasComm = Boolean(
+            s.translations && s.translations.es && s.translations.es.commentary
+          );
+          if (!existing || (incomingHasComm && !existingHasComm)) {
+            mergedById.set(s.id, s);
+          }
+        }
+      }
+
+      if (mergedById.size === 0) {
+        throw new Error("No stories loaded");
+      }
+
+      state.stories = Array.from(mergedById.values());
+      state.updatedAt = latestUpdated;
+
+      if (sourcesRes && sourcesRes.ok) {
         const srcData = await sourcesRes.json();
         state.feeds = Array.isArray(srcData.feeds) ? srcData.feeds : [];
       }
@@ -440,6 +493,7 @@
   }
 
   function getCategoryLabel(cat) {
+    if (cat === "royalty") return t("catRoyalty");
     if (cat === "entertainment") return t("catEntertainment");
     if (cat === "curiosities") return t("catCuriosities");
     if (cat === "heartwarming") return t("catHeartwarming");
@@ -453,6 +507,7 @@
       return {
         title: map[lang].title,
         snippet: map[lang].snippet || "",
+        commentary: map[lang].commentary || "",
       };
     }
     const sources = Array.isArray(story.sources) ? story.sources : [];
@@ -461,6 +516,7 @@
     return {
       title: fallback.title || story.referenceTitle || "",
       snippet: fallback.snippet || "",
+      commentary: "",
     };
   }
 
@@ -514,8 +570,6 @@
         day: "numeric",
         month: "short",
         year: "numeric",
-        hour: "2-digit",
-        minute: "2-digit",
       }).format(date);
     } catch {
       return isoStr;
@@ -551,6 +605,7 @@
     $$(".tab-btn[data-cat]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.category = btn.dataset.cat || "all";
+        state.visibleLimit = PAGE_SIZE;
         updateActiveTab();
         renderFeed(true);
       });
@@ -560,6 +615,7 @@
       e.preventDefault();
       state.category = "all";
       state.search = "";
+      state.visibleLimit = PAGE_SIZE;
       $("#search-input").value = "";
       updateActiveTab();
       renderFeed(true);
@@ -568,11 +624,13 @@
 
     $("#search-input").addEventListener("input", (e) => {
       state.search = e.target.value.trim().toLowerCase();
+      state.visibleLimit = PAGE_SIZE;
       renderFeed();
     });
 
     $("#sort-select").addEventListener("change", (e) => {
       state.sort = e.target.value;
+      state.visibleLimit = PAGE_SIZE;
       renderFeed(true);
     });
 
@@ -668,9 +726,9 @@
       const cat = $("#sub-cat").value;
       const issueTitle = `[${cat.toUpperCase()}] ${title}`;
       const issueBody = [
-        `**Categoría:** ${cat}`,
-        `**Enlace 1:** ${url1}`,
-        url2 ? `**Enlace 2:** ${url2}` : "",
+        `**Categoría** ${cat}`,
+        `**Enlace 1** ${url1}`,
+        url2 ? `**Enlace 2** ${url2}` : "",
       ]
         .filter(Boolean)
         .join("\n");
@@ -722,7 +780,7 @@
 
   function renderUpdatedMeta() {
     const ts = formatTimestamp(state.updatedAt);
-    $("#updated-meta").textContent = ts ? `${t("updatedPrefix")} ${ts}` : "";
+    $("#updated-meta").textContent = ts ? `${t("updatedPrefix")} · ${ts}` : "";
   }
 
   function syncUrl(storyId = null) {
@@ -754,6 +812,7 @@
       state.stories.filter((s) => s.primaryCategory === cat || (s.categories || []).includes(cat)).length;
 
     $("#count-all").textContent = String(state.stories.length);
+    $("#count-royalty").textContent = String(catCount("royalty"));
     $("#count-entertainment").textContent = String(catCount("entertainment"));
     $("#count-curiosities").textContent = String(catCount("curiosities"));
     $("#count-heartwarming").textContent = String(catCount("heartwarming"));
@@ -780,6 +839,7 @@
         const hay = [
           loc.title,
           loc.snippet,
+          loc.commentary,
           ...(story.sources || []).map((s) => {
             const sLoc = getSourceLocalized(s);
             return `${sLoc.title} ${sLoc.snippet} ${s.sourceName}`;
@@ -795,15 +855,15 @@
     });
 
     const sorted = [...list];
-    if (state.sort === "recent") {
-      sorted.sort((a, b) => (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || ""));
-    } else {
+    if (state.sort === "featured") {
       sorted.sort((a, b) => {
-        if (b.independentOutletCount !== a.independentOutletCount) {
-          return b.independentOutletCount - a.independentOutletCount;
+        if ((b.independentOutletCount || 0) !== (a.independentOutletCount || 0)) {
+          return (b.independentOutletCount || 0) - (a.independentOutletCount || 0);
         }
         return (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || "");
       });
+    } else {
+      sorted.sort((a, b) => (b.latestPublishedAt || "").localeCompare(a.latestPublishedAt || ""));
     }
     return sorted;
   }
@@ -831,6 +891,7 @@
       $("#empty-reset-btn").addEventListener("click", () => {
         state.category = "all";
         state.search = "";
+        state.visibleLimit = PAGE_SIZE;
         $("#search-input").value = "";
         updateActiveTab();
         renderFeed(true);
@@ -838,14 +899,15 @@
       return;
     }
 
-    const useLeadLayout =
-      state.category === "all" && !state.search && items.length >= 3 && state.sort === "featured";
+    const visibleItems = items.slice(0, state.visibleLimit);
+    const useLeadLayout = state.category === "all" && !state.search && visibleItems.length >= 3;
 
+    let gridHtml = "";
     if (useLeadLayout) {
-      const hero = items[0];
-      const spotlight = items[1];
-      const rest = items.slice(2);
-      container.innerHTML = `
+      const hero = visibleItems[0];
+      const spotlight = visibleItems[1];
+      const rest = visibleItems.slice(2);
+      gridHtml = `
         <div class="lead-grid">
           ${renderCardHtml(hero, "is-hero")}
           ${renderCardHtml(spotlight, "is-spotlight")}
@@ -855,13 +917,29 @@
         </div>
       `;
     } else {
-      const singleClass = items.length === 1 ? " is-single" : "";
-      container.innerHTML = `
+      const singleClass = visibleItems.length === 1 ? " is-single" : "";
+      gridHtml = `
         <div class="stories-grid${singleClass}">
-          ${items.map((s) => renderCardHtml(s, "")).join("")}
+          ${visibleItems.map((s) => renderCardHtml(s, "")).join("")}
         </div>
       `;
     }
+
+    const loadMoreHtml =
+      items.length > visibleItems.length
+        ? `
+        <div class="load-more-wrap">
+          <button type="button" class="load-more-btn" id="load-more-btn">
+            ${escapeHtml(t("loadMoreBtn"))}
+          </button>
+          <span class="load-more-meta">
+            ${escapeHtml(t("showingMeta", { shown: visibleItems.length, total: items.length }))}
+          </span>
+        </div>
+      `
+        : "";
+
+    container.innerHTML = gridHtml + loadMoreHtml;
 
     // Upgrade any broken external thumbnail gracefully to a clean typographic card
     container.querySelectorAll(".story-media img").forEach((img) => {
@@ -872,6 +950,14 @@
         if (card) card.classList.add("is-text-only");
       });
     });
+
+    const loadMoreBtn = $("#load-more-btn");
+    if (loadMoreBtn) {
+      loadMoreBtn.addEventListener("click", () => {
+        state.visibleLimit += PAGE_SIZE;
+        renderFeed(false);
+      });
+    }
 
     bindCardActions(container);
   }
@@ -929,7 +1015,7 @@
               ${escapeHtml(getCategoryLabel(story.primaryCategory))}
             </span>
             <span class="sources-count-pill">
-              ${escapeHtml(t("sourcesCount", { n: story.independentOutletCount }))}
+              ${escapeHtml(t("sourcesCount", { n: story.independentOutletCount || outlets.length }))}
             </span>
           </div>
 
@@ -1046,7 +1132,7 @@
     catEl.textContent = getCategoryLabel(story.primaryCategory);
 
     $("#reader-sources-count").textContent = t("sourcesCount", {
-      n: story.independentOutletCount,
+      n: story.independentOutletCount || (story.sources || []).length,
     });
 
     $("#reader-title").textContent = loc.title;
@@ -1054,13 +1140,19 @@
       <span>${escapeHtml(formatTimestamp(story.latestPublishedAt))}</span>
     `;
 
-    const leadEl = $("#reader-lead");
-    if (loc.snippet) {
-      leadEl.textContent = loc.snippet;
-      leadEl.hidden = false;
+    const commentaryEl = $("#reader-commentary");
+    const bodyText = loc.commentary || loc.snippet || "";
+    const paragraphs = bodyText
+      .split(/\n+/)
+      .map((p) => p.trim())
+      .filter(Boolean);
+
+    if (paragraphs.length > 0) {
+      commentaryEl.innerHTML = paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("");
+      commentaryEl.hidden = false;
     } else {
-      leadEl.textContent = "";
-      leadEl.hidden = true;
+      commentaryEl.innerHTML = "";
+      commentaryEl.hidden = true;
     }
 
     // Show every outlet's angle translated into the active reading language
@@ -1115,7 +1207,7 @@
     const loc = getStoryLocalized(story);
     const outlets = getUniqueOutletNames(story).map((s) => s.sourceName);
     const shareUrl = getStoryShareUrl(story.id);
-    const caption = `${loc.title}\n\n${t("cardSourcesLabel")} ${outlets.join(", ")}\n${shareUrl}`;
+    const caption = `${loc.title}\n\n${t("cardSourcesLabel")} · ${outlets.join(", ")}\n${shareUrl}`;
 
     $("#share-text-input").value = caption;
     $("#share-whatsapp").href = `https://wa.me/?text=${encodeURIComponent(caption)}`;
@@ -1275,7 +1367,7 @@
     ctx.font = '600 22px "Plus Jakarta Sans", sans-serif';
     wrapText(
       ctx,
-      `${t("cardSourcesLabel")} ${outlets.join(" · ")}`,
+      `${t("cardSourcesLabel")} · ${outlets.join(" · ")}`,
       pad,
       footerY - 6,
       W - pad * 2 - 280,

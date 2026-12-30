@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chispa — Farándula, curiosidades, notas tiernas y mascotas</title>
+  <title>Chispa — Realeza, farándula, curiosidades, notas tiernas y mascotas</title>
   <meta
     name="description"
-    content="Agregador multilingüe de farándula, cultura, curiosidades del mundo, notas tiernas y mascotas, disponible en español, inglés, portugués y francés."
+    content="Agregador multilingüe de realeza, farándula, cultura, curiosidades del mundo, notas tiernas y mascotas, disponible en español, inglés, portugués y francés."
   />
-  <meta property="og:title" content="Chispa — Farándula, curiosidades y buenas historias" />
+  <meta property="og:title" content="Chispa — Realeza, farándula, curiosidades y buenas historias" />
   <meta
     property="og:description"
-    content="Selección internacional de cultura pop, curiosidades y buenas notas para leer y compartir en español, inglés, portugués o francés."
+    content="Selección internacional de realeza, cultura pop, curiosidades y buenas notas para leer y compartir en español, inglés, portugués o francés."
   />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#faf7f2" />
@@ -75,10 +75,10 @@
         Edición Global · ES · EN · PT · FR
       </p>
       <h1 class="masthead-title" data-i18n="heroTitle">
-        Farándula, curiosidades y buenas historias listas para leer en tu idioma.
+        Realeza, farándula y curiosidades del mundo listas para leer en tu idioma.
       </h1>
       <p class="masthead-subtitle" data-i18n="heroSubtitle">
-        Selección internacional de cultura pop, ciencia curiosa y notas para compartir, traducida para leerse en español, inglés, portugués o francés.
+        Selección internacional de cultura pop, casas reales, hallazgos curiosos y buenas historias con comentarios editoriales en español, inglés, portugués y francés.
       </p>
       <p class="updated-meta" id="updated-meta"></p>
     </section>
@@ -88,6 +88,10 @@
         <button type="button" class="tab-btn is-active" data-cat="all" role="tab" aria-selected="true" id="tab-all">
           <span data-i18n="catAll">Todo</span>
           <span class="tab-count" id="count-all">0</span>
+        </button>
+        <button type="button" class="tab-btn" data-cat="royalty" role="tab" aria-selected="false" id="tab-royalty">
+          <span data-i18n="catRoyalty">Realeza</span>
+          <span class="tab-count" id="count-royalty">0</span>
         </button>
         <button type="button" class="tab-btn" data-cat="entertainment" role="tab" aria-selected="false" id="tab-entertainment">
           <span data-i18n="catEntertainment">Farándula</span>
@@ -129,8 +133,8 @@
         </label>
 
         <select id="sort-select" class="sort-select" data-i18n-aria="sortAria" aria-label="Ordenar historias">
-          <option value="featured" data-i18n="sortFeatured">Destacadas</option>
           <option value="recent" data-i18n="sortRecent">Más recientes</option>
+          <option value="featured" data-i18n="sortFeatured">Destacadas</option>
         </select>
       </div>
     </nav>
@@ -164,7 +168,7 @@
       </p>
       <div class="footer-links">
         <a href="https://github.com/Foliria/chispa-news" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="data/verified_inbox.json" target="_blank" rel="noopener noreferrer" data-i18n="footerJson">Feed JSON</a>
+        <a href="data/edition_archive.json" target="_blank" rel="noopener noreferrer" data-i18n="footerJson">Edición JSON</a>
         <a href="data/sources.json" target="_blank" rel="noopener noreferrer" data-i18n="footerSources">Medios JSON</a>
         <span>© <span id="footer-year">2026</span> Foliria</span>
       </div>
@@ -190,7 +194,7 @@
         </div>
         <h2 class="reader-title" id="reader-title"></h2>
         <div class="reader-meta" id="reader-meta"></div>
-        <p class="reader-lead" id="reader-lead"></p>
+        <div class="reader-commentary" id="reader-commentary"></div>
 
         <p class="reader-section-label" data-i18n="readerSourcesHeading">
           Cobertura internacional
@@ -323,6 +327,7 @@
           <div class="form-field">
             <label for="sub-cat" data-i18n="formCatLabel">Categoría</label>
             <select id="sub-cat">
+              <option value="royalty" data-i18n="catRoyalty">Realeza</option>
               <option value="entertainment" data-i18n="catEntertainment">Farándula</option>
               <option value="curiosities" data-i18n="catCuriosities">Curiosidades</option>
               <option value="heartwarming" data-i18n="catHeartwarming">Notas tiernas</option>

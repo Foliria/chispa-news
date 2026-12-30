@@ -8,15 +8,16 @@
 
 ## ✨ Qué incluye la edición actual
 
-- **Lectura integral en un solo idioma a la vez (`ES` / `EN` / `PT` / `FR`)**: tanto la interfaz como **todos los titulares, extractos, lector multi-fuente y tarjetas compartibles** se muestran en el idioma de lectura seleccionado, con enlaces directos (`?lang=en&story=...`) y memoria en `localStorage`.
+- **Lectura integral en un solo idioma a la vez (`ES` / `EN` / `PT` / `FR`)**: tanto la interfaz como **todos los titulares, extractos, comentarios editoriales, lector multi-fuente y tarjetas compartibles** se muestran en el idioma de lectura seleccionado, con enlaces directos (`?lang=en&story=...`) y memoria en `localStorage`.
+- **Archivo editorial anual de más de 100 historias (`data/edition_archive.json`)**: cobertura del último año en **Realeza, Farándula, Curiosidades, Notas tiernas y Mascotas**, con comentarios fluidos de mínimo 100 palabras en español, inglés, portugués y francés, sin subtítulos ni uso de dos puntos.
 - **Estudio de tarjetas compartibles integrado (`<canvas>`)**: genera al instante una imagen **PNG lista para publicar** en formato **Feed (1:1)** o **Historia (9:16)** en el idioma activo, con atribución a las fuentes.
 - **Botones de circulación en un clic**: WhatsApp, Telegram, X/Twitter y copia rápida del texto + enlace.
-- **Lector multi-fuente**: muestra cada historia y la cobertura internacional traducidas al idioma activo, con enlaces directos a los artículos originales y favoritos guardados.
-- **Búsqueda, filtros por categoría y ordenamiento** (*Destacadas*, *Más recientes*).
+- **Lector editorial y cobertura internacional**: despliega el comentario completo en el idioma activo junto a los enlaces directos a las publicaciones originales y favoritos guardados.
+- **Búsqueda, filtros por categoría, paginación y ordenamiento** (*Más recientes*, *Destacadas*).
 - **Propuestas comunitarias sin backend**: el formulario de *Sugerir nota* abre un borrador prellenado en GitHub Issues de este repositorio.
 - **Pipeline RSS con verificación interna y traducción automática**: incluye `data/sources.json`, `scripts/fetch_feeds.py` (sin dependencias externas) y el flujo de GitHub Actions `.github/workflows/update-news.yml`.
 
-> **Política editorial interna:** `scripts/fetch_feeds.py` consulta medios en los 4 idiomas, filtra silenciosamente solo hechos confirmados por **al menos 2 medios independientes** (distinto `outletGroup`, sin inventar datos) y traduce cada historia a `es`, `en`, `pt` y `fr` en **`data/verified_inbox.json`** para que la portada ofrezca una experiencia de lectura uniforme en un solo idioma a la vez.
+> **Política editorial interna:** todas las historias del archivo y del feed RSS provienen de hechos confirmados por **al menos 2 medios independientes** (distinto `outletGroup`, sin inventar datos) y se traducen a `es`, `en`, `pt` y `fr` para ofrecer una lectura uniforme en un solo idioma a la vez.
 
 ---
 
@@ -26,9 +27,10 @@
 chispa-news/
 ├── index.html                        # Estructura semántica, SEO y modales
 ├── styles.css                        # Sistema de diseño editorial (Vanilla CSS)
-├── app.js                            # Lectura multilingüe integral, filtros y estudio PNG
+├── app.js                            # Lectura multilingüe integral, paginación y estudio PNG
 ├── data/
-│   ├── verified_inbox.json           # Historias publicadas traducidas a ES, EN, PT y FR
+│   ├── edition_archive.json          # Edición anual con 115 historias y comentarios en 4 idiomas
+│   ├── verified_inbox.json           # Corte RSS reciente traducido a ES, EN, PT y FR
 │   └── sources.json                  # 38 feeds RSS internacionales
 ├── scripts/
 │   └── fetch_feeds.py                # Recolector RSS, verificador ≥2 medios y traductor
