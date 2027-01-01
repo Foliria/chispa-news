@@ -7,7 +7,7 @@
   "use strict";
 
   const REPO_URL = "https://github.com/Foliria/chispa-news";
-  const DATA_VER = "20261230c";
+  const DATA_VER = "20261231b";
   const STORAGE_KEYS = {
     lang: "chispa_lang",
     saved: "chispa_verified_saved_ids",
