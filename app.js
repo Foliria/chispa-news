@@ -1396,7 +1396,7 @@
     ctx.fillStyle = "#c24932";
     ctx.textAlign = "right";
     ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
-    ctx.fillText("foliria.github.io/chispa-news", W - pad, footerY - 6);
+    ctx.fillText("chispanews.online", W - pad, footerY - 6);
     ctx.textAlign = "left";
   }
 

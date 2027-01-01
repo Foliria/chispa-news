@@ -2,7 +2,7 @@
 
 **Chispa** es un medio de agregación ligero, visual y ético enfocado en **farándula, curiosidades del mundo, notas tiernas y mascotas**, diseñado para circular fácilmente entre idiomas (**Español, Inglés, Portugués y Francés**).
 
-🌐 **Página publicada (GitHub Pages):** `https://foliria.github.io/chispa-news/`
+🌐 **Página publicada (GitHub Pages):** `https://chispanews.online/`
 
 ---
 
