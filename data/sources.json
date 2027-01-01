@@ -2,10 +2,26 @@
   "policy": {
     "minIndependentOutlets": 2,
     "noInvention": true,
-    "lastVerified": "2026-12-29",
-    "note": "Solo se incluyen feeds verificados en vivo (HTTP 200, XML válido y publicaciones activas de diciembre 2026). El campo outletGroup evita que dos secciones del mismo medio cuenten como doble confirmación."
+    "lastVerified": "2026-12-30",
+    "note": "Solo se incluyen feeds verificados en vivo (HTTP 200, XML válido y publicaciones activas al 30 de diciembre de 2026), con amplia cobertura de medios latinoamericanos e internacionales. El campo outletGroup evita que dos secciones del mismo medio cuenten como doble confirmación."
   },
   "feeds": [
+    {
+      "name": "Caras Argentina",
+      "outletGroup": "carasar",
+      "category": "royalty",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://caras.perfil.com/feed"
+    },
+    {
+      "name": "Caras Brasil",
+      "outletGroup": "carasbr",
+      "category": "royalty",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://caras.com.br/rss"
+    },
     {
       "name": "BBC Entertainment & Arts",
       "outletGroup": "bbc",
@@ -84,34 +100,6 @@
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada"
     },
     {
-      "name": "Infobae Entretenimiento",
-      "outletGroup": "infobae",
-      "category": "entertainment",
-      "lang": "es",
-      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/entretenimiento/"
-    },
-    {
-      "name": "La Nación Espectáculos",
-      "outletGroup": "lanacion",
-      "category": "entertainment",
-      "lang": "es",
-      "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/espectaculos/"
-    },
-    {
-      "name": "Clarín Espectáculos",
-      "outletGroup": "clarin",
-      "category": "entertainment",
-      "lang": "es",
-      "url": "https://www.clarin.com/rss/espectaculos/"
-    },
-    {
-      "name": "El Tiempo Cultura",
-      "outletGroup": "eltiempo",
-      "category": "entertainment",
-      "lang": "es",
-      "url": "https://www.eltiempo.com/rss/cultura.xml"
-    },
-    {
       "name": "20minutos Gente",
       "outletGroup": "20minutos",
       "category": "entertainment",
@@ -119,11 +107,196 @@
       "url": "https://www.20minutos.es/rss/gente/"
     },
     {
+      "name": "Infobae Entretenimiento",
+      "outletGroup": "infobae",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/entretenimiento/"
+    },
+    {
+      "name": "Infobae Cultura",
+      "outletGroup": "infobae",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/cultura/"
+    },
+    {
+      "name": "La Nación Espectáculos",
+      "outletGroup": "lanacion",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/espectaculos/"
+    },
+    {
+      "name": "Clarín Espectáculos",
+      "outletGroup": "clarin",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.clarin.com/rss/espectaculos/"
+    },
+    {
+      "name": "Billboard Argentina",
+      "outletGroup": "billboardar",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://billboard.ar/feed/"
+    },
+    {
+      "name": "Indie Hoy",
+      "outletGroup": "indiehoy",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://indiehoy.com/feed/"
+    },
+    {
+      "name": "El Tiempo Cultura",
+      "outletGroup": "eltiempo",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.eltiempo.com/rss/cultura.xml"
+    },
+    {
+      "name": "El Colombiano Entretenimiento",
+      "outletGroup": "elcolombiano",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.elcolombiano.com/rss/entretenimiento.xml"
+    },
+    {
+      "name": "Semana Gente",
+      "outletGroup": "semana",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.semana.com/arc/outboundfeeds/rss/category/gente/?outputType=xml"
+    },
+    {
+      "name": "Radiónica Cultura",
+      "outletGroup": "radionica",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.radionica.rocks/rss.xml"
+    },
+    {
+      "name": "La Jornada Espectáculos",
+      "outletGroup": "lajornada",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.jornada.com.mx/rss/espectaculos.xml?v=1"
+    },
+    {
+      "name": "La Jornada Cultura",
+      "outletGroup": "lajornada",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.jornada.com.mx/rss/cultura.xml?v=1"
+    },
+    {
+      "name": "Cine PREMIERE",
+      "outletGroup": "cinepremiere",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.cinepremiere.com.mx/feed"
+    },
+    {
+      "name": "La Tercera Culto",
+      "outletGroup": "latercera",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.latercera.com/arc/outboundfeeds/rss/category/culto/?outputType=xml"
+    },
+    {
+      "name": "El Comercio Luces",
+      "outletGroup": "elcomerciope",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://elcomercio.pe/arc/outboundfeeds/rss/category/luces/?outputType=xml"
+    },
+    {
+      "name": "La República Espectáculos",
+      "outletGroup": "larepublicape",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://larepublica.pe/rss/espectaculos.xml"
+    },
+    {
+      "name": "El País Uruguay TvShow",
+      "outletGroup": "elpaisuy",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.elpais.com.uy/rss/tvshow"
+    },
+    {
+      "name": "El Universo Entretenimiento",
+      "outletGroup": "eluniverso",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.eluniverso.com/arc/outboundfeeds/rss-subsection/entretenimiento/?outputType=xml"
+    },
+    {
+      "name": "La Nación Costa Rica Viva",
+      "outletGroup": "lanacioncr",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.nacion.com/arc/outboundfeeds/rss/category/viva/?outputType=xml"
+    },
+    {
+      "name": "Diario Libre Revista",
+      "outletGroup": "diariolibre",
+      "category": "entertainment",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.diariolibre.com/rss/revista.xml"
+    },
+    {
       "name": "Folha Ilustrada",
       "outletGroup": "folha",
       "category": "entertainment",
       "lang": "pt",
+      "region": "latam",
       "url": "https://feeds.folha.uol.com.br/ilustrada/rss091.xml"
+    },
+    {
+      "name": "G1 Pop & Arte",
+      "outletGroup": "globo",
+      "category": "entertainment",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://g1.globo.com/rss/g1/pop-arte/"
+    },
+    {
+      "name": "Veja Cultura",
+      "outletGroup": "abril",
+      "category": "entertainment",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://veja.abril.com.br/cultura/feed/"
+    },
+    {
+      "name": "Metrópoles Entretenimento",
+      "outletGroup": "metropoles",
+      "category": "entertainment",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://www.metropoles.com/entretenimento/feed"
     },
     {
       "name": "Público Cultura",
@@ -221,14 +394,88 @@
       "outletGroup": "eltiempo",
       "category": "curiosities",
       "lang": "es",
+      "region": "latam",
       "url": "https://www.eltiempo.com/rss/vida.xml"
+    },
+    {
+      "name": "El Colombiano Tendencias",
+      "outletGroup": "elcolombiano",
+      "category": "curiosities",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.elcolombiano.com/rss/tendencias.xml"
+    },
+    {
+      "name": "ENTER.CO Ciencia y Cultura Geek",
+      "outletGroup": "enterco",
+      "category": "curiosities",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.enter.co/feed/"
+    },
+    {
+      "name": "Infobae Tendencias",
+      "outletGroup": "infobae",
+      "category": "curiosities",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/tendencias/"
+    },
+    {
+      "name": "La Nación Lifestyle",
+      "outletGroup": "lanacion",
+      "category": "curiosities",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/category/lifestyle/"
+    },
+    {
+      "name": "La Jornada Ciencias",
+      "outletGroup": "lajornada",
+      "category": "curiosities",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.jornada.com.mx/rss/ciencias.xml?v=1"
+    },
+    {
+      "name": "FayerWayer Curiosidades",
+      "outletGroup": "fayerwayer",
+      "category": "curiosities",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.fayerwayer.com/arc/outboundfeeds/rss/?outputType=xml"
     },
     {
       "name": "Folha Ciência",
       "outletGroup": "folha",
       "category": "curiosities",
       "lang": "pt",
+      "region": "latam",
       "url": "https://feeds.folha.uol.com.br/ciencia/rss091.xml"
+    },
+    {
+      "name": "G1 Ciência",
+      "outletGroup": "globo",
+      "category": "curiosities",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://g1.globo.com/rss/g1/ciencia/"
+    },
+    {
+      "name": "Superinteressante",
+      "outletGroup": "abril",
+      "category": "curiosities",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://super.abril.com.br/feed/"
+    },
+    {
+      "name": "Metrópoles Ciência",
+      "outletGroup": "metropoles",
+      "category": "curiosities",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://www.metropoles.com/ciencia/feed"
     },
     {
       "name": "Le Monde Sciences",
@@ -259,6 +506,22 @@
       "url": "https://reasonstobecheerful.world/feed/"
     },
     {
+      "name": "Infobae Historias",
+      "outletGroup": "infobae",
+      "category": "heartwarming",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/historias/"
+    },
+    {
+      "name": "Só Notícia Boa",
+      "outletGroup": "sonoticiaboa",
+      "category": "heartwarming",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://www.sonoticiaboa.com.br/feed/"
+    },
+    {
       "name": "The Guardian Animals",
       "outletGroup": "guardian",
       "category": "pets",
@@ -271,6 +534,22 @@
       "category": "pets",
       "lang": "en",
       "url": "https://www.theguardian.com/environment/wildlife/rss"
+    },
+    {
+      "name": "Infobae Perros y Gatos",
+      "outletGroup": "infobae",
+      "category": "pets",
+      "lang": "es",
+      "region": "latam",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/perros-y-gatos/"
+    },
+    {
+      "name": "Metrópoles Bichos",
+      "outletGroup": "metropoles",
+      "category": "pets",
+      "lang": "pt",
+      "region": "latam",
+      "url": "https://www.metropoles.com/colunas/e-o-bicho/feed"
     }
   ]
 }

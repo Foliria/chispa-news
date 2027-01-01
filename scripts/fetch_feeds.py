@@ -34,6 +34,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -203,7 +204,7 @@ def fetch_xml(url: str, timeout: int = 12) -> bytes:
 
 def parse_feed(xml_bytes: bytes, source: dict) -> list[dict]:
     items: list[dict] = []
-    root = ET.fromstring(xml_bytes)
+    root = ET.fromstring(xml_bytes.lstrip())
 
     entries = root.findall(".//item")
     is_atom = False
@@ -328,23 +329,25 @@ def text_signature(title: str, snippet: str) -> str:
 
 
 def load_existing_translation_cache() -> dict[str, dict]:
-    """Reutiliza traducciones previas de data/verified_inbox.json por sourceUrl."""
+    """Reutiliza traducciones previas de verified_inbox.json y edition_archive.json por sourceUrl."""
     cache: dict[str, dict] = {}
-    if not VERIFIED_FILE.exists():
-        return cache
-    try:
-        prev = json.loads(VERIFIED_FILE.read_text(encoding="utf-8"))
-        for story in prev.get("verifiedStories", []):
-            for src in story.get("sources", []):
-                url = src.get("sourceUrl")
-                trans = src.get("translations")
-                if url and isinstance(trans, dict):
-                    cache[url] = {
-                        "sig": text_signature(src.get("title", ""), src.get("snippet", "")),
-                        "translations": trans,
-                    }
-    except Exception:
-        pass
+    archive_file = ROOT / "data" / "edition_archive.json"
+    for candidate in (archive_file, VERIFIED_FILE):
+        if not candidate.exists():
+            continue
+        try:
+            prev = json.loads(candidate.read_text(encoding="utf-8"))
+            for story in prev.get("verifiedStories", []):
+                for src in story.get("sources", []):
+                    url = src.get("sourceUrl")
+                    trans = src.get("translations")
+                    if url and isinstance(trans, dict):
+                        cache[url] = {
+                            "sig": text_signature(src.get("title", ""), src.get("snippet", "")),
+                            "translations": trans,
+                        }
+        except Exception:
+            pass
     return cache
 
 
@@ -511,24 +514,32 @@ def main() -> int:
     ok_feeds = 0
     warn_feeds = 0
 
-    for src in sources:
+    def _fetch_one(src: dict) -> tuple[str, list[dict] | None, Exception | None]:
         url = src.get("url")
         name = src.get("name", url)
         try:
             xml_bytes = fetch_xml(url)
-            parsed = parse_feed(xml_bytes, src)
-            added = 0
-            for item in parsed:
-                if item["sourceUrl"] in seen_urls:
-                    continue
-                seen_urls.add(item["sourceUrl"])
-                all_items.append(item)
-                added += 1
-            ok_feeds += 1
-            print(f"[OK] {name}: {added} titulares")
+            return name, parse_feed(xml_bytes, src), None
         except (urllib.error.URLError, ET.ParseError, TimeoutError, OSError) as exc:
+            return name, None, exc
+
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        results = list(pool.map(_fetch_one, sources))
+
+    for name, parsed, exc in results:
+        if exc is not None or parsed is None:
             warn_feeds += 1
             print(f"[WARN] {name}: {exc}", file=sys.stderr)
+            continue
+        added = 0
+        for item in parsed:
+            if item["sourceUrl"] in seen_urls:
+                continue
+            seen_urls.add(item["sourceUrl"])
+            all_items.append(item)
+            added += 1
+        ok_feeds += 1
+        print(f"[OK] {name}: {added} titulares")
 
     clusters = cluster_items(all_items)
     verified: list[dict] = []
@@ -564,13 +575,16 @@ def main() -> int:
                 "referenceTitle": ref_title,
                 "sources": clean_sources,
             }
-            populate_story_translations(story_obj, url_cache, memo)
             verified.append(story_obj)
         else:
             for item in clean_sources:
                 item["publishable"] = False
                 item["reason"] = f"Menos de {min_outlets} medios independientes confirmando este hecho"
                 unverified.append(item)
+
+    if verified:
+        with ThreadPoolExecutor(max_workers=8) as trans_pool:
+            list(trans_pool.map(lambda st: populate_story_translations(st, url_cache, memo), verified))
 
     verified.sort(key=lambda c: (c["independentOutletCount"], c.get("latestPublishedAt") or ""), reverse=True)
 
