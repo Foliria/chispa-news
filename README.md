@@ -2,7 +2,7 @@
 
 **Chispa** es un medio de agregación ligero, visual y ético enfocado en **farándula, curiosidades del mundo, notas tiernas y mascotas**, diseñado para circular fácilmente entre idiomas (**Español, Inglés, Portugués y Francés**).
 
-🌐 **Página publicada (GitHub Pages):** `https://foliria.github.io/chispa-news/`
+🌐 **Página publicada (GitHub Pages):** `https://chispanews.online/`
 
 ---
 
@@ -31,7 +31,7 @@ chispa-news/
 ├── data/
 │   ├── edition_archive.json          # Edición anual con 115 historias y comentarios en 4 idiomas
 │   ├── verified_inbox.json           # Corte RSS reciente traducido a ES, EN, PT y FR
-│   └── sources.json                  # 38 feeds RSS internacionales
+│   └── sources.json                  # 72 feeds RSS internacionales y latinoamericanos
 ├── scripts/
 │   └── fetch_feeds.py                # Recolector RSS, verificador ≥2 medios y traductor
 └── .github/workflows/
@@ -48,7 +48,7 @@ Ejecuta localmente:
 python3 scripts/fetch_feeds.py
 ```
 
-El script consulta los **38 feeds RSS internacionales** en `data/sources.json` (ES, EN, PT y FR) y aplica tres pasos:
+El script consulta los **72 feeds RSS internacionales y latinoamericanos** en `data/sources.json` (ES, EN, PT y FR) y aplica tres pasos:
 1. **Fidelidad editorial:** conserva únicamente titular, enlace, fecha, imagen del RSS y fragmento limpio publicado por cada medio.
 2. **Doble confirmación interna:** cruza titulares entre medios con distinto `outletGroup`, escribe solo las historias con **≥2 medios independientes** en **`data/verified_inbox.json`** y deja en cuarentena **`data/unverified_candidates.json`** (ignorado por Git).
 3. **Traducción a los 4 idiomas de lectura:** reutiliza traducciones en caché por URL, prioriza titulares nativos cuando existen en un idioma y traduce el resto a `es`, `en`, `pt` y `fr` (admite `DEEPL_API_KEY` opcional o traducción pública automática).

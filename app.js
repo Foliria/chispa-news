@@ -7,7 +7,7 @@
   "use strict";
 
   const REPO_URL = "https://github.com/Foliria/chispa-news";
-  const DATA_VER = "20261230c";
+  const DATA_VER = "20261231b";
   const STORAGE_KEYS = {
     lang: "chispa_lang",
     saved: "chispa_verified_saved_ids",
@@ -1396,7 +1396,7 @@
     ctx.fillStyle = "#c24932";
     ctx.textAlign = "right";
     ctx.font = '700 22px "Plus Jakarta Sans", sans-serif';
-    ctx.fillText("foliria.github.io/chispa-news", W - pad, footerY - 6);
+    ctx.fillText("chispanews.online", W - pad, footerY - 6);
     ctx.textAlign = "left";
   }
 
